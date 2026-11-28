@@ -70,3 +70,10 @@ Logs go to `logs/`. Stop everything: remove the claude_trade lines from `crontab
 
 GitHub Actions workflows in `.github/workflows` are a manual backup runner (no schedules, so they
 never double-trade with goku).
+
+## Strategy lab (`lab/`, nightly, no orders)
+An agent proposes 1-3 crypto strategy plugins a night (`LAB.md`); code backtests them with costs,
+walk-forward folds, a random-entry baseline and a deflated Sharpe that rises with every idea tried,
+then runs a once-only locked holdout. Survivors go to shadow (signals only), then paper, then
+promotion, and are retired when the edge fades. Everything is logged in `lablog/research.jsonl`
+(hash-chained, append-only). See [`docs/lab.md`](docs/lab.md).

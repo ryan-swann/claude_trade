@@ -26,6 +26,7 @@ You own this day-trading strategy and improve it a little every day. Paper money
    `CRYPTO_BOUNDS`. Also note entries the news filter skipped (`skipped: news filter`) and news exits.
 7. Never edit `agent/alpaca.py`, the endpoints, `BOUNDS`, or the hard limits in `agent/config.py`, nor
    the crypto hard limits and `CRYPTO_BOUNDS` in `agent/crypto.py`.
+   Don't edit the strategy lab (`lab/`, `lablog/`, `LAB.md`) either; it runs its own gates.
 8. Commit with the message `review: <today>` and push to `main`.
 
 The runner has already pulled `main` before starting you; don't run `git pull`.
