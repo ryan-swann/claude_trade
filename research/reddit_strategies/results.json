@@ -1,0 +1,218 @@
+{
+ "T1a first 30m direction, hold 10:00->close": {
+  "n": 427,
+  "win": 0.47540983606557374,
+  "gross_bps": -7.1855014758038225,
+  "net_bps": -11.185501475803816,
+  "t": -1.1406803077580605,
+  "total_net_pct": -47.7620913016823,
+  "note": ""
+ },
+ "T1b first 60m direction, hold 10:30->close": {
+  "n": 427,
+  "win": 0.45433255269320844,
+  "gross_bps": -2.362607156886282,
+  "net_bps": -6.362607156886273,
+  "t": -0.738195160064094,
+  "total_net_pct": -27.168332559904385,
+  "note": ""
+ },
+ "T1c same, only when 1H EMA100 agrees": {
+  "n": 176,
+  "win": 0.5227272727272727,
+  "gross_bps": 3.5046597621807662,
+  "net_bps": -0.49534023781922915,
+  "t": -0.030805585881710014,
+  "total_net_pct": -0.8717988185618433,
+  "note": ""
+ },
+ "T1d Gao: first 30m (from prev close) -> last 30m": {
+  "n": 420,
+  "win": 0.3523809523809524,
+  "gross_bps": -6.851634010732247,
+  "net_bps": -10.851634010732246,
+  "t": -3.980217025678665,
+  "total_net_pct": -45.57686284507543,
+  "note": ""
+ },
+ "T2a ORB 15m + VWAP (agent-like, no rvol)": {
+  "n": 309,
+  "win": 0.44336569579288027,
+  "gross_bps": -3.6306523524385725,
+  "net_bps": -7.6306523524385685,
+  "t": -0.8809055787038698,
+  "total_net_pct": -23.578715769035178,
+  "note": "same days as T2b"
+ },
+ "T2b ORB + 1H EMA100 direction filter": {
+  "n": 153,
+  "win": 0.477124183006536,
+  "gross_bps": 13.025121310532885,
+  "net_bps": 9.025121310532889,
+  "t": 0.709476389058325,
+  "total_net_pct": 13.80843560511532,
+  "note": ""
+ },
+ "T3a 9:45 reversal: fade 9:30-9:45, hold to 10:30": {
+  "n": 427,
+  "win": 0.47540983606557374,
+  "gross_bps": 5.124356898000158,
+  "net_bps": 1.1243568980001621,
+  "t": 0.18718630470533518,
+  "total_net_pct": 4.8010039544606915,
+  "note": ""
+ },
+ "T3b 9:45 reversal, hold to 11:00": {
+  "n": 427,
+  "win": 0.4918032786885246,
+  "gross_bps": 1.2618777483678032,
+  "net_bps": -2.738122251632193,
+  "t": -0.3655809212532579,
+  "total_net_pct": -11.691782014469466,
+  "note": ""
+ },
+ "T4a parabolic short: 5 green + red engulf, 30m": {
+  "n": 109,
+  "win": 0.43119266055045874,
+  "gross_bps": 7.676954610870431,
+  "net_bps": 3.6769546108704336,
+  "t": 0.6444406862851348,
+  "total_net_pct": 4.007880525848773,
+  "note": ""
+ },
+ "T4b mirror long: 5 red + green engulf, 30m": {
+  "n": 120,
+  "win": 0.2916666666666667,
+  "gross_bps": -8.691350504474292,
+  "net_bps": -12.691350504474295,
+  "t": -3.5753454165249035,
+  "total_net_pct": -15.229620605369155,
+  "note": ""
+ },
+ "T5a RSI>=85 then first red bar -> short 30m": {
+  "n": 60,
+  "win": 0.16666666666666666,
+  "gross_bps": -15.389548980488184,
+  "net_bps": -19.389548980488186,
+  "t": -2.4754987647103595,
+  "total_net_pct": -11.633729388292911,
+  "note": "(90 almost never prints on 5m megacaps)"
+ },
+ "T5b RSI<=15 then first green bar -> long 30m": {
+  "n": 101,
+  "win": 0.40594059405940597,
+  "gross_bps": 1.3356866477986622,
+  "net_bps": -2.664313352201337,
+  "t": -0.3237467105665464,
+  "total_net_pct": -2.69095648572335,
+  "note": ""
+ },
+ "T6a sweep above prev-day high, close back below -> short 60m": {
+  "n": 96,
+  "win": 0.40625,
+  "gross_bps": 4.82077190477268,
+  "net_bps": 0.8207719047726846,
+  "t": 0.062270291987057594,
+  "total_net_pct": 0.7879410285817772,
+  "note": ""
+ },
+ "T6b sweep below prev-day low, close back above -> long 60m": {
+  "n": 121,
+  "win": 0.35537190082644626,
+  "gross_bps": -18.787234831622705,
+  "net_bps": -22.7872348316227,
+  "t": -2.484713645867967,
+  "total_net_pct": -27.572554146263467,
+  "note": ""
+ },
+ "T7a VWAP touch in trend (any), 30m": {
+  "n": 838,
+  "win": 0.3221957040572792,
+  "gross_bps": 0.6904728745943508,
+  "net_bps": -3.30952712540565,
+  "t": -2.797633292540001,
+  "total_net_pct": -27.733837310899347,
+  "note": ""
+ },
+ "T7b VWAP touch w/ 2x wick + 1.5x vol, 30m": {
+  "n": 14,
+  "win": 0.42857142857142855,
+  "gross_bps": 6.806155081956875,
+  "net_bps": 2.806155081956872,
+  "t": 0.3833095022887847,
+  "total_net_pct": 0.3928617114739621,
+  "note": ""
+ },
+ "T8 rip&dip: break PM high, dip, reclaim -> long 60m": {
+  "n": 59,
+  "win": 0.4406779661016949,
+  "gross_bps": -11.351840069931875,
+  "net_bps": -15.351840069931871,
+  "t": -1.029188536386707,
+  "total_net_pct": -9.057585641259804,
+  "note": ""
+ },
+ "T9 premarket VWAP reclaim on 2x vol -> exit 9:40": {
+  "n": 169,
+  "win": 0.4378698224852071,
+  "gross_bps": -3.524402631518276,
+  "net_bps": -7.524402631518276,
+  "t": -0.7847525341714237,
+  "total_net_pct": -12.716240447265886,
+  "note": "extra 6bp ext-hours cost"
+ },
+ "T10 AH pump >1% then volume halves -> short, cover next open": {
+  "n": 28,
+  "win": 0.5357142857142857,
+  "gross_bps": -56.17807540419605,
+  "net_bps": -60.17807540419604,
+  "t": -0.48290228505198934,
+  "total_net_pct": -16.849861113174892,
+  "note": ""
+ },
+ "T11a close grab -> long, exit next open": {
+  "n": 23,
+  "win": 0.4782608695652174,
+  "gross_bps": -107.70469984409071,
+  "net_bps": -111.70469984409073,
+  "t": -2.0023256410659984,
+  "total_net_pct": -25.692080964140867,
+  "note": ""
+ },
+ "T11b close grab -> long, exit next close": {
+  "n": 23,
+  "win": 0.4782608695652174,
+  "gross_bps": -128.0953513214935,
+  "net_bps": -132.09535132149352,
+  "t": -1.6892242905413846,
+  "total_net_pct": -30.381930803943508,
+  "note": ""
+ },
+ "T12a big gap (>=3%): fade the post-gap direction 9:35->close": {
+  "n": 54,
+  "win": 0.4074074074074074,
+  "gross_bps": -20.716127830279536,
+  "net_bps": -24.71612783027954,
+  "t": -0.5031633261348509,
+  "total_net_pct": -13.34670902835095,
+  "note": ""
+ },
+ "T12b gap down >=3%: first bounce after a flush -> long to close": {
+  "n": 20,
+  "win": 0.3,
+  "gross_bps": 66.061073063518,
+  "net_bps": 62.061073063518,
+  "t": 0.862354275015111,
+  "total_net_pct": 12.4122146127036,
+  "note": ""
+ },
+ "T13 absorption bar -> trade with prior 30m trend, 30m": {
+  "n": 19,
+  "win": 0.47368421052631576,
+  "gross_bps": 7.502924486988766,
+  "net_bps": 3.5029244869887655,
+  "t": 0.8154255478458766,
+  "total_net_pct": 0.6655556525278655,
+  "note": ""
+ }
+}
