@@ -53,6 +53,10 @@ move is big enough.
 - Gross exposure at most 200% of equity. No new entries after a 4% down day, or below $25k equity (PDT rule).
 - Tuning is clamped to `BOUNDS`, e.g. position size at most 30%, stop between 0.5% and 5%.
 
+## Research notes
+- [`docs/books/`](docs/books/README.md): notes on trading books, each an index of first principles linking to
+  one-concept pages, plus what applies to this system and suggested (not yet made) changes.
+
 ## Running on goku
 ```
 cd ~/Projects && git clone https://github.com/ryan-swann/claude_trade && cd claude_trade
