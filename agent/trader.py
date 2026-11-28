@@ -1,11 +1,13 @@
 """Intraday trading tick, end-of-day flatten, and the daily review data dump."""
 import fcntl
 import json
+import time
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import config
 from .alpaca import Alpaca
+from .newsfilter import blocking_news, headline_rows, symbol_news
 from .risk import bracket_prices, entries_allowed, load_universe, should_flatten, size_entry
 from .strategy import features, signal
 
@@ -61,12 +63,34 @@ def _todays_agent_orders(api):
             and o["status"] not in ("canceled", "rejected", "expired")]
 
 
-def flatten(api, reason="end-of-day flatten", dry_run=False):
-    positions = api.positions()
+def _is_crypto(x):
+    return x.get("asset_class") == "crypto" or "/" in str(x.get("symbol", ""))
+
+
+def flatten(api, reason="end-of-day flatten", dry_run=False, include_crypto=False):
+    """Close stock positions and cancel stock orders. The crypto sleeve holds overnight, so it is
+    left alone unless include_crypto (the manual "stop everything" flatten)."""
+    if include_crypto:
+        from . import crypto
+        crypto.flatten(api, reason, dry_run)
+    positions = [p for p in api.positions() if not _is_crypto(p)]
     if not dry_run:
-        api.trade("DELETE", "/v2/orders")
-        if positions:
-            api.trade("DELETE", "/v2/positions", params={"cancel_orders": "true"})
+        for o in api.orders(status="open"):
+            if not _is_crypto(o):
+                try:
+                    api.cancel_order(o["id"])
+                except RuntimeError:
+                    pass
+        for p in positions:
+            for attempt in range(4):  # canceled bracket legs can hold the shares for a moment
+                try:
+                    api.close_position(p["symbol"])
+                    break
+                except RuntimeError as e:
+                    if attempt == 3:
+                        print(f"close {p['symbol']} failed: {e}")
+                    else:
+                        time.sleep(1.5)
     for p in positions:
         journal({"symbol": p["symbol"], "action": "flatten", "qty": p["qty"], "side": p["side"],
                  "unrealized_pl": p.get("unrealized_pl"), "result": reason, "dry_run": dry_run})
@@ -80,8 +104,10 @@ def write_status(api, clock, note=""):
         eq, last = float(acct["equity"]), float(acct["last_equity"])
         st = {"last_tick": datetime.now(timezone.utc).isoformat(), "market_open": clock.get("is_open"),
               "equity": eq, "day_pl": round(eq - last, 2), "day_pl_pct": round((eq - last) / last, 4) if last else 0,
-              "positions": [{k: p.get(k) for k in ("symbol", "side", "qty", "avg_entry_price", "unrealized_pl")}
-                            for p in positions], "note": note}
+              "positions": [{k: p.get(k) for k in ("symbol", "side", "qty", "avg_entry_price", "unrealized_pl",
+                                                   "asset_class")} for p in positions],
+              "stock_positions": sum(1 for p in positions if not _is_crypto(p)),
+              "crypto_positions": sum(1 for p in positions if _is_crypto(p)), "note": note}
         (config.ROOT / "status.json").write_text(json.dumps(st, indent=2))
     except Exception as e:  # never let the heartbeat break trading
         print(f"status write failed: {e}")
@@ -178,8 +204,9 @@ def enter(api, *, symbol, side, price, kind, signal_text, features=None, catalys
     P = P or config.P
     with order_lock():
         account = api.account()
-        positions = api.positions()
-        orders = _todays_agent_orders(api)
+        all_positions = api.positions()
+        positions = [p for p in all_positions if not _is_crypto(p)]
+        orders = [o for o in _todays_agent_orders(api) if not _is_crypto(o)]
         entry = {"symbol": symbol, "action": side, "kind": kind, "signal": signal_text,
                  "features": features, "catalyst": catalyst, "dry_run": dry_run}
         if symbol in {p["symbol"] for p in positions} or symbol in {o["symbol"] for o in orders}:
@@ -192,7 +219,15 @@ def enter(api, *, symbol, side, price, kind, signal_text, features=None, catalys
             journal(entry)
             return entry
         entries_today = sum(1 for o in orders if o.get("order_class") == "bracket")
-        qty, reason = size_entry(side, account=account, positions=positions, entries_today=entries_today,
+        news = symbol_news(api, [symbol], hours=12) if P.get("news_filter", True) else []
+        entry["headlines"] = headline_rows(news)
+        bad = blocking_news(side, news, since=datetime.now(timezone.utc) - timedelta(hours=12),
+                            exclude_headline=(catalyst or {}).get("headline"))
+        if bad:
+            entry["result"] = f"skipped: news filter ({bad.get('headline')})"
+            journal(entry)
+            return entry
+        qty, reason = size_entry(side, account=account, positions=all_positions, entries_today=entries_today,
                                  price=price, tradable=asset.get("tradable"),
                                  shortable=asset.get("shortable") and asset.get("easy_to_borrow"), P=P)
         if not qty:
@@ -258,6 +293,43 @@ def time_stops(api, dry_run=False):
                      "result": f"time stop after {age:.0f} min", "dry_run": dry_run})
 
 
+def news_exits(api, dry_run=False):
+    """Close a held stock when bad news (longs) or takeover news (shorts) breaks after we entered."""
+    if not config.P.get("news_filter", True):
+        return
+    held = {p["symbol"]: p for p in api.positions() if not _is_crypto(p)}
+    if not held:
+        return
+    filled = {}
+    for o in _todays_agent_orders(api):
+        if o["symbol"] in held and o.get("filled_at") and o.get("order_class") == "bracket":
+            filled[o["symbol"]] = o
+    news = symbol_news(api, list(held), hours=8)
+    for sym, p in held.items():
+        o = filled.get(sym)
+        if not o:
+            continue
+        side = "buy" if p.get("side") == "long" else "short"
+        since = datetime.fromisoformat(o["filled_at"].replace("Z", "+00:00"))
+        bad = blocking_news(side, [n for n in news if sym in (n.get("symbols") or [])], since=since)
+        if not bad:
+            continue
+        if not dry_run:
+            for leg in o.get("legs") or []:
+                if leg["status"] in ("new", "accepted", "held", "pending_new"):
+                    try:
+                        api.cancel_order(leg["id"])
+                    except RuntimeError:
+                        pass
+            try:
+                api.close_position(sym)
+            except RuntimeError as e:
+                print(f"news exit {sym} failed: {e}")
+                continue
+        journal({"symbol": sym, "action": "exit", "kind": "news-exit", "result": f"news exit: {bad.get('headline')}",
+                 "headlines": headline_rows([bad]), "dry_run": dry_run})
+
+
 def _tick(api, clock, dry_run=False):
     P = config.P
     if not clock.get("is_open"):
@@ -268,19 +340,20 @@ def _tick(api, clock, dry_run=False):
         return
     # Safety net: anything still open from a previous day gets closed first.
     todays = {o["symbol"] for o in _todays_agent_orders(api)}
-    for p in [p for p in api.positions() if p["symbol"] not in todays]:
+    for p in [p for p in api.positions() if p["symbol"] not in todays and not _is_crypto(p)]:
         if not dry_run:
             api.close_position(p["symbol"])
         journal({"symbol": p["symbol"], "action": "flatten", "result": "closed overnight leftover",
                  "dry_run": dry_run})
     time_stops(api, dry_run)
+    news_exits(api, dry_run)
     cancel_stale_entries(api, dry_run)
     ok, why = entries_allowed(clock, P)
     if not ok:
         print(f"no new entries: {why}")
         return
 
-    held = {p["symbol"] for p in api.positions()}
+    held = {p["symbol"] for p in api.positions() if not _is_crypto(p)}
     watch = merged_bias()
     cands = list(watch)
     for s in api.movers(20) + api.most_actives(20):
@@ -366,11 +439,12 @@ def review_data():
                        "exit_reason": how, "pl": None if pl is None else round(pl, 2),
                        "signal": j.get("signal"), "catalyst_reason": cat.get("reason"),
                        "catalyst_source": cat.get("source"), "headline": cat.get("headline"),
-                       "claude_score": cat.get("score") or cat.get("conviction")})
+                       "claude_score": cat.get("score") or cat.get("conviction"),
+                       "headlines": j.get("headlines") or []})
 
     eq, last = float(acct["equity"]), float(acct["last_equity"])
     out = {"date": _today_et(), "equity": eq, "last_equity": last, "day_pl": round(eq - last, 2),
-           "day_pl_pct": (eq - last) / last if last else 0, "open_positions": len(api.positions()),
+           "day_pl_pct": (eq - last) / last if last else 0, "open_positions": sum(1 for p in api.positions() if not _is_crypto(p)),
            "params": config.P, "trades": trades, "fills": fills}
     config.JOURNAL_DIR.mkdir(exist_ok=True)
     (config.JOURNAL_DIR / f"{_today_et()}-results.json").write_text(json.dumps(out, indent=2))
@@ -390,6 +464,14 @@ def review_data():
             lines.append(f"- Claude ({x['claude_score']}): {x['catalyst_reason']}")
         if x["headline"] or x["catalyst_source"]:
             lines.append(f"- Source: {x['headline'] or ''} {x['catalyst_source'] or ''}".rstrip())
+        for h in x["headlines"]:
+            lines.append(f"- News {t(h.get('time'))}: {h.get('headline')}" + (f" [{h['flag']}]" if h.get("flag") else ""))
+        lines.append("")
+    skipped = [r for r in jrows if str(r.get("result", "")).startswith("skipped: news filter")]
+    exits = [r for r in jrows if r.get("kind") == "news-exit"]
+    if skipped or exits:
+        lines += ["## News filter", f"- {len(skipped)} entries skipped on bad news, {len(exits)} positions closed on news"]
+        lines += [f"- {r['symbol']}: {r['result']}" for r in (skipped + exits)[:10]]
         lines.append("")
     (config.JOURNAL_DIR / f"{_today_et()}-trades.md").write_text("\n".join(lines))
     print(f"Wrote results and trades report: day P/L ${eq - last:,.2f}, {len(trades)} trades")
