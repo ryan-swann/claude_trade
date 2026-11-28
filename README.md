@@ -54,8 +54,8 @@ move is big enough.
 - Tuning is clamped to `BOUNDS`, e.g. position size at most 30%, stop between 0.5% and 5%.
 
 ## Research notes
-- `docs/elements-of-quantitative-investing.md`: first principles from Paleologo's *The Elements of
-  Quantitative Investing*, what applies to this system, and suggested (not yet made) changes.
+- [`docs/books/`](docs/books/README.md): notes on trading books, each an index of first principles linking to
+  one-concept pages, plus what applies to this system and suggested (not yet made) changes.
 
 ## Running on goku
 ```
