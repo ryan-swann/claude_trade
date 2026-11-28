@@ -6,3 +6,6 @@ CRON_TZ=America/New_York
 */2 9-15 * * 1-5      $HOME/Projects/claude_trade/scripts/goku_run.sh tick
 10 16 * * 1-5         $HOME/Projects/claude_trade/scripts/goku_run.sh review-data
 25 16 * * 1-5         $HOME/Projects/claude_trade/scripts/goku_agent.sh REVIEW.md
+# Crypto sleeve: every 5 minutes, 24/7 (weekends and nights too); daily report before the 4:45 PM recap.
+1-59/5 * * * *        $HOME/Projects/claude_trade/scripts/goku_run.sh crypto-tick
+40 16 * * *           $HOME/Projects/claude_trade/scripts/goku_run.sh crypto-review

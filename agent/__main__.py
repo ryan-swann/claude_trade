@@ -12,6 +12,11 @@ w = sub.add_parser("newswatch", help="fast news path (long-running, market hours
 w.add_argument("--dry-run", action="store_true")
 sub.add_parser("premarket", help="collect overnight news and filings")
 sub.add_parser("review-data", help="dump today's fills and P/L for the review")
+c = sub.add_parser("crypto-tick", help="crypto sleeve: refresh crypto news, then one trading pass (24/7)")
+c.add_argument("--dry-run", action="store_true")
+cf = sub.add_parser("crypto-flatten", help="cancel crypto orders and sell all coins")
+cf.add_argument("--dry-run", action="store_true")
+sub.add_parser("crypto-review", help="write today's crypto report for the recap")
 a = p.parse_args()
 
 if a.cmd == "tick":
@@ -20,7 +25,7 @@ if a.cmd == "tick":
 elif a.cmd == "flatten":
     from .alpaca import Alpaca
     from .trader import flatten
-    flatten(Alpaca(), "manual flatten", a.dry_run)
+    flatten(Alpaca(), "manual flatten", a.dry_run, include_crypto=True)
 elif a.cmd == "news":
     from .news import fresh
     fresh(a.minutes)
@@ -35,6 +40,22 @@ elif a.cmd == "newswatch":
 elif a.cmd == "premarket":
     from .premarket import premarket
     premarket()
+elif a.cmd == "crypto-tick":
+    from . import crypto
+    from .alpaca import Alpaca
+    try:
+        from .crypto_news import update
+        update(Alpaca(), a.dry_run)
+    except Exception as e:  # news must never stop the risk checks and exits below
+        print(f"crypto news update failed: {e}")
+    crypto.tick(a.dry_run)
+elif a.cmd == "crypto-flatten":
+    from .alpaca import Alpaca
+    from .crypto import flatten as cflat
+    cflat(Alpaca(), "manual crypto flatten", a.dry_run)
+elif a.cmd == "crypto-review":
+    from .crypto import review
+    review()
 else:
     from .trader import review_data
     review_data()

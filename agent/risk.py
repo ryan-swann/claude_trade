@@ -49,7 +49,7 @@ def size_entry(side, *, account, positions, entries_today, price, tradable, shor
         return 0, "not shortable / not easy to borrow"
     if equity < config.PDT_MIN_EQUITY:
         return 0, "equity below $25k pattern-day-trader minimum"
-    if len(positions) >= P["max_positions"]:
+    if sum(1 for p in positions if p.get("asset_class") != "crypto") >= P["max_positions"]:
         return 0, "max positions reached"
     if entries_today >= P["max_entries_per_day"]:
         return 0, "daily entry limit reached"
