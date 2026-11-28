@@ -1,0 +1,53 @@
+name: lab-guard
+# Fails any PR or push that loosens a protected risk limit, edits the paper/live guards, or rewrites
+# the research log. Changing a pinned limit needs a human-reviewed PR labelled `limits-change-approved`.
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Pick the base to compare against
+        id: base
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "ref=origin/${{ github.base_ref }}" >> "$GITHUB_OUTPUT"
+          elif git cat-file -e "${{ github.event.before }}" 2>/dev/null; then
+            echo "ref=${{ github.event.before }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "ref=" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Protected limits and append-only logs
+        if: ${{ !contains(github.event.pull_request.labels.*.name, 'limits-change-approved') }}
+        run: python -m lab guard ${{ steps.base.outputs.ref && format('--base {0}', steps.base.outputs.ref) || '' }}
+      - name: Logs only (limits change approved by a human)
+        if: ${{ contains(github.event.pull_request.labels.*.name, 'limits-change-approved') }}
+        run: python -c "from lab.guard import check_logs; import sys; p=check_logs('${{ steps.base.outputs.ref }}'); print(p); sys.exit(1 if p else 0)"
+      - name: Loop commits stay in scope
+        if: github.event_name == 'push'
+        run: |
+          # Commits made by the nightly lab runner ("lab night: ..." / "lab shadow: ...") may only touch
+          # lab/strategies/, lablog/ and journal/*-lab.*.
+          base="${{ steps.base.outputs.ref }}"
+          [ -z "$base" ] && exit 0
+          bad=0
+          for c in $(git rev-list "$base..HEAD"); do
+            msg=$(git log -1 --format=%s "$c")
+            case "$msg" in "lab night:"*|"lab shadow:"*) ;; *) continue ;; esac
+            for f in $(git diff-tree --no-commit-id --name-only -r "$c"); do
+              case "$f" in lab/strategies/*.py|lablog/*|journal/*-lab.md|journal/*-lab.json) ;;
+                *) echo "::error::$c ($msg) touched $f"; bad=1 ;; esac
+            done
+          done
+          exit $bad
