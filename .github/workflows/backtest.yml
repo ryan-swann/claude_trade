@@ -13,8 +13,8 @@ permissions:
   contents: read
   pull-requests: write
 env:
-  BACKTEST_DATA_DIR: ${{ github.workspace }}/../bt-data
-  BACKTEST_OUT: ${{ github.workspace }}/../bt-out
+  BACKTEST_DATA_DIR: /home/runner/bt-data
+  BACKTEST_OUT: /home/runner/bt-out
 jobs:
   backtest:
     runs-on: ubuntu-latest
