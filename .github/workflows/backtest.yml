@@ -1,0 +1,93 @@
+name: backtest
+# Verifiability for strategy changes (no orders, no trading keys: Alpaca crypto market data is public).
+# - PRs touching strategy code or settings: replay the live crypto sleeve on the last year for the PR and
+#   for the base branch, run the out-of-sample gate on crypto setting changes, and post the numbers.
+# - Nightly: full-history replay plus the candidate study, saved as an artifact.
+on:
+  pull_request:
+    paths: ["agent/crypto.py", "params.json", "backtest/**", "lab/strategies/**", "requirements.txt"]
+  schedule:
+    - cron: "30 7 * * *"        # 07:30 UTC, after the lab's 2 AM New York run
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: write
+env:
+  BACKTEST_DATA_DIR: /home/runner/bt-data
+  BACKTEST_OUT: /home/runner/bt-out
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt pytest
+      - name: Month stamp for the data cache
+        id: month
+        run: echo "m=$(date -u +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - name: Restore cached bars (finished months never change)
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.BACKTEST_DATA_DIR }}
+          key: alpaca-crypto-1m-v1-${{ steps.month.outputs.m }}-${{ github.run_id }}
+          restore-keys: |
+            alpaca-crypto-1m-v1-${{ steps.month.outputs.m }}-
+            alpaca-crypto-1m-v1-
+      - name: Download bars
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            S="$(date -u -d '14 months ago' +%Y-%m-01)"
+            python -m backtest.data download --start "$S"
+            python -c "from backtest import data; data.spread_samples(start='$S')"
+          else
+            python -m backtest.data download && python -m backtest.data spreads
+          fi
+          python -m backtest.data manifest
+      - name: Harness tests
+        run: python -m pytest -q tests/test_backtest.py
+      - name: PR backtest (this branch vs base)
+        if: github.event_name == 'pull_request'
+        run: |
+          START=$(date -u -d '13 months ago' +%F); END=$(date -u -d '1 month ago' +%F)
+          python -m backtest live --start "$START" --end "$END" --costs base,high --params params.json \
+            --draws 50 --out "$BACKTEST_OUT/head.json"
+          git worktree add ../base "origin/${{ github.base_ref }}"
+          if [ -d ../base/backtest ]; then
+            (cd ../base && python -m backtest live --start "$START" --end "$END" --costs base,high \
+              --params params.json --draws 50 --out "$BACKTEST_OUT/base.json") || true
+          fi
+          python -m backtest gate --base "git:origin/${{ github.base_ref }}" --new params.json \
+            > "$BACKTEST_OUT/gate.txt" 2>&1; echo "gate=$?" >> "$GITHUB_ENV"; cat "$BACKTEST_OUT/gate.txt"
+          python -m backtest.report pr --head "$BACKTEST_OUT/head.json" --base "$BACKTEST_OUT/base.json" \
+            --gate "$BACKTEST_OUT/gate.txt" > "$BACKTEST_OUT/comment.md"
+      - name: Post results on the PR
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh pr comment ${{ github.event.pull_request.number }} --body-file "$BACKTEST_OUT/comment.md" --edit-last \
+            || gh pr comment ${{ github.event.pull_request.number }} --body-file "$BACKTEST_OUT/comment.md"
+      - name: Fail if crypto settings got worse out of sample
+        if: github.event_name == 'pull_request'
+        run: '[ "$gate" = "0" ] || { echo "::error::crypto setting change failed the out-of-sample gate"; exit 1; }'
+      - name: Nightly full replay and candidate study
+        if: github.event_name != 'pull_request'
+        run: |
+          python -m backtest live --params params.json --trades --out "$BACKTEST_OUT/live-research.json"
+          python -m backtest live --params params.json --start 2026-11-01 --end "$(date -u +%F)" --costs base \
+            --out "$BACKTEST_OUT/live-forward.json"
+          python -m backtest candidates --costs zero,base --max-spread 0.003 --no-holdout \
+            --out "$BACKTEST_OUT/candidates.json"
+          python -m backtest.verify || echo "::warning::replay does not match the live crypto journal"
+          { python -m backtest.report live "$BACKTEST_OUT/live-research.json"; echo;
+            python -m backtest.report live "$BACKTEST_OUT/live-forward.json"; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: backtest-results
+          path: ${{ env.BACKTEST_OUT }}
