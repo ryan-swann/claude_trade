@@ -41,7 +41,9 @@ jobs:
       - name: Download bars
         run: |
           if [ "${{ github.event_name }}" = "pull_request" ]; then
-            python -m backtest.data download --start "$(date -u -d '14 months ago' +%Y-%m-01)"
+            S="$(date -u -d '14 months ago' +%Y-%m-01)"
+            python -m backtest.data download --start "$S"
+            python -c "from backtest import data; data.spread_samples(start='$S')"
           else
             python -m backtest.data download && python -m backtest.data spreads
           fi
