@@ -22,4 +22,16 @@ PY
 fi
 TOOLS="Read,Write,Bash(.venv/bin/python -m agent:*),Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(git log:*),Bash(git diff:*)"
 [ "$1" = "REVIEW.md" ] && TOOLS="$TOOLS,Edit,Bash(.venv/bin/python -m pytest:*)"
+BEFORE=$(git rev-parse HEAD)
 { echo "=== $(date -Is) $1"; claude -p "Today is $(TZ=America/New_York date +%F) (New York). $(cat "$1")" --model "$MODEL" --allowedTools "$TOOLS"; } >> logs/agent.log 2>&1
+# Out-of-sample gate: the reviewer's crypto setting changes must not do worse on the year before the days it
+# read (backtest/gate.py). On a failure (or an error) the old crypto_* values are put back. Fails closed.
+if [ "$1" = "REVIEW.md" ]; then
+  if ! .venv/bin/python -m backtest gate --base "git:$BEFORE" --new params.json >> logs/gate.log 2>&1; then
+    .venv/bin/python -m backtest.gate revert --base "git:$BEFORE" --new params.json >> logs/gate.log 2>&1
+    if ! git diff --quiet -- params.json; then
+      git add params.json && git commit -q -m "gate: undo crypto setting changes that failed the out-of-sample backtest" \
+        && git push -q >> logs/gate.log 2>&1
+    fi
+  fi
+fi
