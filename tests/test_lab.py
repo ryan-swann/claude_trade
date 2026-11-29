@@ -195,10 +195,11 @@ def test_budget_and_crash_logging(lab_dirs, monkeypatch):
     sd, led = lab_dirs
     (sd / "broken.py").write_text(GOOD.format(name="broken", extra="").replace("df[\"c\"] > ema", "df['nope'] > ema"))
     monkeypatch.setattr(loop, "bars_for", lambda s, end: {"BTC/USD": bars(600, start="2026-03-01")})
-    r = loop.backtest("broken", led, NOW)
+    now = datetime.now(timezone.utc)   # the budget counts rows by the date they were logged
+    r = loop.backtest("broken", led, now)
     assert not r["ok"] and led.rows()[-1]["event"] == "crash" and loop.trials(led) == {}
     monkeypatch.setattr(L, "MAX_BACKTESTS_PER_NIGHT", 1)
-    assert "budget" in loop.backtest("broken", led, NOW)["error"]
+    assert "budget" in loop.backtest("broken", led, now)["error"]
 
 
 def test_holdout_is_used_once(lab_dirs, monkeypatch):
