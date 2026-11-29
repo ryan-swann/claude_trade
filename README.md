@@ -53,6 +53,12 @@ move is big enough.
 - Gross exposure at most 200% of equity. No new entries after a 4% down day, or below $25k equity (PDT rule).
 - Tuning is clamped to `BOUNDS`, e.g. position size at most 30%, stop between 0.5% and 5%.
 
+## Backtesting
+- [`docs/backtesting.md`](docs/backtesting.md): offline replay of the live crypto sleeve on 1-minute history
+  (`python -m backtest live`), candidate studies with walk-forward, random baselines and a holdout, and the
+  out-of-sample gate on the reviewer's crypto setting changes. PRs that touch strategy code get the numbers
+  as a comment (`.github/workflows/backtest.yml`).
+
 ## Research notes
 - [`docs/books/`](docs/books/README.md): notes on trading books, each an index of first principles linking to
   one-concept pages, plus what applies to this system and suggested (not yet made) changes.
