@@ -1,10 +1,10 @@
 {
-  "last_tick": "2026-11-29T07:31:03.044893+00:00",
-  "equity": 99978.48,
-  "exposure": 7138.25,
-  "exposure_pct": 0.0714,
+  "last_tick": "2026-11-29T08:01:03.228754+00:00",
+  "equity": 99958.95,
+  "exposure": 7118.72,
+  "exposure_pct": 0.0712,
   "cap_pct": 0.1,
-  "day_pl": 24.71,
+  "day_pl": 5.17,
   "loss_limit_hit": false,
   "positions": [
     {
@@ -18,8 +18,8 @@
       "symbol": "SOLUSD",
       "qty": "70.264432664",
       "avg_entry_price": "70.800343787",
-      "market_value": "4981.045632",
-      "unrealized_pl": "6.299643"
+      "market_value": "4961.512119",
+      "unrealized_pl": "-13.23387"
     }
   ],
   "note": ""
