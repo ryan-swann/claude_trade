@@ -6,10 +6,13 @@ Alpaca's crypto data endpoint (read only; the lab never calls the trading endpoi
 """
 import hashlib
 import os
+import random
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pandas as pd
+import requests
 
 from . import limits
 
@@ -75,31 +78,68 @@ def fingerprint(bars_by_symbol, start, end):
     return h.hexdigest()[:16]
 
 
-def fetch(api, symbols=limits.SYMBOLS, start=limits.RESEARCH_START, now=None):
-    """Extend each coin's cache up to the last closed 15-minute bar. Returns {symbol: rows added}."""
+RETRY_STATUSES = ("-> 429", "-> 500", "-> 502", "-> 503", "-> 504")
+
+
+def _get(api, params, sleep=time.sleep, tries=7, base=1.0, cap=60.0):
+    """One bars page, retrying rate limits (429) and server errors with exponential backoff + jitter."""
+    for attempt in range(tries):
+        try:
+            return api.data("/v1beta3/crypto/us/bars", params=params)
+        except RuntimeError as e:
+            transient = any(code in str(e) for code in RETRY_STATUSES)
+            if not transient or attempt == tries - 1:
+                raise
+            sleep(min(cap, base * 2 ** attempt) * random.uniform(0.8, 1.2))
+        except requests.RequestException:   # dropped connection or timeout
+            if attempt == tries - 1:
+                raise
+            sleep(min(cap, base * 2 ** attempt) * random.uniform(0.8, 1.2))
+
+
+def _save(sym, have, rows, now):
+    new = _frame([{k: r[k] for k in ("t", "o", "h", "l", "c", "v")} for r in rows])
+    new = new[new.index + timedelta(minutes=15) <= now]       # closed bars only
+    df = pd.concat([have, new]) if len(have) else new
+    df = df[~df.index.duplicated(keep="last")].sort_index()
+    out = df.reset_index().rename(columns={"index": "t"})
+    out["t"] = out["t"].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    out.to_csv(cache_path(sym), index=False)
+    return df, len(new)
+
+
+def fetch(api, symbols=limits.SYMBOLS, start=limits.RESEARCH_START, now=None, sleep=time.sleep, pages_per_save=5):
+    """Extend each coin's cache up to the last closed 15-minute bar. Returns {symbol: rows added}.
+
+    Resumable: each coin starts after its last cached bar, and progress is saved every few pages, so a
+    run cut short (rate limit, timeout, goku restart) loses at most a few pages and the next run picks
+    up from there. One coin failing doesn't stop the others; it is reported as "error: ...".
+    """
     data_dir().mkdir(parents=True, exist_ok=True)
     now = now or datetime.now(timezone.utc)
     added = {}
     for sym in symbols:
         have = load_symbol(sym)
         since = (have.index.max() + timedelta(minutes=15)) if len(have) else pd.Timestamp(start, tz="UTC")
-        rows, token = [], None
-        while True:
-            params = {"symbols": sym, "timeframe": BASE_TF, "start": since.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                      "end": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "limit": 10000}
-            if token:
-                params["page_token"] = token
-            res = api.data("/v1beta3/crypto/us/bars", params=params)
-            rows.extend((res.get("bars") or {}).get(sym, []))
-            token = res.get("next_page_token")
-            if not token:
-                break
-        new = _frame([{k: r[k] for k in ("t", "o", "h", "l", "c", "v")} for r in rows])
-        new = new[new.index + timedelta(minutes=15) <= now]       # closed bars only
-        df = pd.concat([have, new])
-        df = df[~df.index.duplicated(keep="last")].sort_index()
-        out = df.reset_index().rename(columns={"index": "t"})
-        out["t"] = out["t"].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-        out.to_csv(cache_path(sym), index=False)
-        added[sym] = len(new)
+        rows, token, pages, total = [], None, 0, 0
+        try:
+            while True:
+                params = {"symbols": sym, "timeframe": BASE_TF, "start": since.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                          "end": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "limit": 10000}
+                if token:
+                    params["page_token"] = token
+                res = _get(api, params, sleep=sleep)
+                rows.extend((res.get("bars") or {}).get(sym, []))
+                token, pages = res.get("next_page_token"), pages + 1
+                if rows and (not token or pages % pages_per_save == 0):
+                    have, n = _save(sym, have, rows, now)
+                    total, rows = total + n, []
+                if not token:
+                    break
+            added[sym] = total
+        except Exception as e:
+            if rows:
+                have, n = _save(sym, have, rows, now)
+                total += n
+            added[sym] = f"error after {total} new rows (resumes next run): {str(e)[:120]}"
     return added
