@@ -1,25 +1,25 @@
 {
-  "last_tick": "2026-11-29T13:01:02.975587+00:00",
-  "equity": 99938.08,
-  "exposure": 7097.85,
-  "exposure_pct": 0.071,
+  "last_tick": "2026-11-29T13:26:03.157256+00:00",
+  "equity": 99999.03,
+  "exposure": 7158.8,
+  "exposure_pct": 0.0716,
   "cap_pct": 0.1,
-  "day_pl": -15.69,
+  "day_pl": 45.26,
   "loss_limit_hit": false,
   "positions": [
     {
       "symbol": "LINKUSD",
       "qty": "232.427475",
       "avg_entry_price": "9.202",
-      "market_value": "2139.994626",
-      "unrealized_pl": "1.197001"
+      "market_value": "2165.905641",
+      "unrealized_pl": "27.108016"
     },
     {
       "symbol": "SOLUSD",
       "qty": "70.264432664",
       "avg_entry_price": "70.800343787",
-      "market_value": "4957.858369",
-      "unrealized_pl": "-16.88762"
+      "market_value": "4992.894323",
+      "unrealized_pl": "18.148334"
     }
   ],
   "note": ""
