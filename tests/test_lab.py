@@ -198,7 +198,9 @@ def test_budget_and_crash_logging(lab_dirs, monkeypatch):
     r = loop.backtest("broken", led, NOW)
     assert not r["ok"] and led.rows()[-1]["event"] == "crash" and loop.trials(led) == {}
     monkeypatch.setattr(L, "MAX_BACKTESTS_PER_NIGHT", 1)
-    assert "budget" in loop.backtest("broken", led, NOW)["error"]
+    # The ledger stamps rows with the wall clock, so the budget is counted for today's real date
+    # (a fixed NOW broke this test once the date passed 2026-11-28).
+    assert "budget" in loop.backtest("broken", led)["error"]
 
 
 def test_holdout_is_used_once(lab_dirs, monkeypatch):
