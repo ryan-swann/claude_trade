@@ -1,8 +1,8 @@
 {
-  "last_tick": "2026-11-30T17:36:06.215421+00:00",
+  "last_tick": "2026-11-30T17:38:05.975083+00:00",
   "market_open": true,
-  "equity": 99296.2,
-  "day_pl": -675.4,
+  "equity": 99294.81,
+  "day_pl": -676.79,
   "day_pl_pct": -0.0068,
   "positions": [
     {
@@ -10,7 +10,7 @@
       "side": "long",
       "qty": "278",
       "avg_entry_price": "71.45",
-      "unrealized_pl": "-40.31",
+      "unrealized_pl": "-41.7",
       "asset_class": "us_equity"
     }
   ],
