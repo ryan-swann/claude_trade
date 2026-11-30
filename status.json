@@ -1,16 +1,16 @@
 {
-  "last_tick": "2026-11-30T18:00:13.125536+00:00",
+  "last_tick": "2026-11-30T18:02:05.658692+00:00",
   "market_open": true,
-  "equity": 99314.27,
-  "day_pl": -657.33,
-  "day_pl_pct": -0.0066,
+  "equity": 99297.59,
+  "day_pl": -674.01,
+  "day_pl_pct": -0.0067,
   "positions": [
     {
       "symbol": "ASH",
       "side": "long",
       "qty": "278",
       "avg_entry_price": "71.45",
-      "unrealized_pl": "-22.24",
+      "unrealized_pl": "-38.92",
       "asset_class": "us_equity"
     }
   ],
