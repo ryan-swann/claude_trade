@@ -26,6 +26,11 @@ def signal(f, P, bias=None):
         return None, 0.0, "not enough bars"
     if f["rvol"] < P["min_rvol"]:
         return None, 0.0, f"rvol {f['rvol']:.1f} < {P['min_rvol']}"
+    # A near-flat opening range is usually a stock pinned to a deal price: no room to reach the target.
+    min_range = min(max(float(P.get("min_or_range_pct", 0.0)), 0.0), 0.02)
+    rng = (f["or_high"] - f["or_low"]) / f["open"] if f["open"] else 0.0
+    if rng < min_range:
+        return None, 0.0, f"opening range {rng:.2%} < {min_range:.2%}"
     buf = P["breakout_buffer_pct"]
     side = None
     if f["last"] > f["or_high"] * (1 + buf) and f["last"] > f["vwap"]:
