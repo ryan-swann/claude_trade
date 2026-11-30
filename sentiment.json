@@ -1,0 +1,23 @@
+{
+  "updated": "2026-11-30T14:03:21.736358+00:00",
+  "symbols": {
+    "ZBIO": {
+      "bias": "short",
+      "score": 0.85,
+      "reason": "Phase 2 SunStone trial of obexelimab missed its primary endpoint in SLE; a clear negative for a single-asset biotech.",
+      "source": "https://www.finanzen.ch/nachrichten/aktien/zenas-biopharma-obexelimab-misses-primary-endpoint-in-phase-2-sle-trial-1036808522",
+      "headline": "Zenas BioPharma Announces Topline Results from Phase 2 SunStone Trial of Obexelimab in Systemic Lupus Erythematosus",
+      "via": "news-fast",
+      "expires": "2026-11-30T15:32:29.007825+00:00"
+    },
+    "PHAT": {
+      "bias": "long",
+      "score": 0.7,
+      "reason": "Phase 2 EoE study met primary and key secondary endpoints; clear positive clinical catalyst.",
+      "source": "https://www.marketscreener.com/news/phathom-pharmaceuticals-potential-eosinophilic-esophagitis-treatment-meets-primary-secondary-endpo-ce7851dedf8aff24",
+      "headline": "Phathom Pharmaceuticals' Potential Eosinophilic Esophagitis Treatment Meets Primary, Secondary Endpoints",
+      "via": "news-fast",
+      "expires": "2026-11-30T15:33:21.736358+00:00"
+    }
+  }
+}
