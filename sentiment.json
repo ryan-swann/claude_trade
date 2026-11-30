@@ -1,50 +1,14 @@
 {
-  "updated": "2026-11-30T14:23:40.793330+00:00",
+  "updated": "2026-11-30T16:02:26.467831+00:00",
   "symbols": {
-    "ZBIO": {
+    "ABT": {
       "bias": "short",
-      "score": 0.85,
-      "reason": "Phase 2 SunStone trial of obexelimab missed its primary endpoint in SLE; a clear negative for a single-asset biotech.",
-      "source": "https://www.finanzen.ch/nachrichten/aktien/zenas-biopharma-obexelimab-misses-primary-endpoint-in-phase-2-sle-trial-1036808522",
-      "headline": "Zenas BioPharma Announces Topline Results from Phase 2 SunStone Trial of Obexelimab in Systemic Lupus Erythematosus",
-      "via": "news-fast",
-      "expires": "2026-11-30T15:32:29.007825+00:00"
-    },
-    "PHAT": {
-      "bias": "long",
       "score": 0.7,
-      "reason": "Phase 2 EoE study met primary and key secondary endpoints; clear positive clinical catalyst.",
-      "source": "https://www.marketscreener.com/news/phathom-pharmaceuticals-potential-eosinophilic-esophagitis-treatment-meets-primary-secondary-endpo-ce7851dedf8aff24",
-      "headline": "Phathom Pharmaceuticals' Potential Eosinophilic Esophagitis Treatment Meets Primary, Secondary Endpoints",
+      "reason": "Cuts FY2026 sales-growth guidance to about 6% from 6.5-7.5%; a clear guidance cut.",
+      "source": "https://www.barchart.com/story/news/9052870/how-is-abbott-s-stock-performance-compared-to-other-healthcare-stocks",
+      "headline": "Abbott Laboratories Lowers Fiscal 2026 Sales-Growth Forecast",
       "via": "news-fast",
-      "expires": "2026-11-30T15:33:21.736358+00:00"
-    },
-    "EXYN": {
-      "bias": "short",
-      "score": 0.8,
-      "reason": "8-K: prior financials unreliable, restatement, and substantial going-concern doubt.",
-      "source": "https://www.newswire.ca/news-releases/source-rock-royalties-announces-third-quarter-2026-results-826367799.html",
-      "headline": "Source Rock Royalties Ltd. Reports Third Quarter 2026 Financial Results",
-      "via": "news-fast",
-      "expires": "2026-11-30T15:34:51.904003+00:00"
-    },
-    "ASH": {
-      "bias": "long",
-      "score": 0.75,
-      "reason": "Definitive all-cash buyout by Clariant at $74/share, 29% premium; fixed price pulls stock up.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1674862/000119312526481015/0001193125-26-481015-index.htm",
-      "headline": "8-K - ASHLAND INC. (0001674862) (Filer)",
-      "via": "news-fast",
-      "expires": "2026-11-30T15:48:11.847403+00:00"
-    },
-    "KNTK": {
-      "bias": "long",
-      "score": 0.75,
-      "reason": "Definitive agreement: Targa to acquire Kinetik, ~$13.3B cash-and-stock; target premium likely.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526481020/0001193125-26-481020-index.htm",
-      "headline": "8-K - Kinetik Holdings Inc. (0001692787) (Filer)",
-      "via": "news-fast",
-      "expires": "2026-11-30T15:53:40.793330+00:00"
+      "expires": "2026-11-30T17:32:26.467831+00:00"
     }
   }
 }
