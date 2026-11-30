@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:03:21.736358+00:00",
+  "updated": "2026-11-30T14:04:51.904003+00:00",
   "symbols": {
     "ZBIO": {
       "bias": "short",
@@ -18,6 +18,15 @@
       "headline": "Phathom Pharmaceuticals' Potential Eosinophilic Esophagitis Treatment Meets Primary, Secondary Endpoints",
       "via": "news-fast",
       "expires": "2026-11-30T15:33:21.736358+00:00"
+    },
+    "EXYN": {
+      "bias": "short",
+      "score": 0.8,
+      "reason": "8-K: prior financials unreliable, restatement, and substantial going-concern doubt.",
+      "source": "https://www.newswire.ca/news-releases/source-rock-royalties-announces-third-quarter-2026-results-826367799.html",
+      "headline": "Source Rock Royalties Ltd. Reports Third Quarter 2026 Financial Results",
+      "via": "news-fast",
+      "expires": "2026-11-30T15:34:51.904003+00:00"
     }
   }
 }
