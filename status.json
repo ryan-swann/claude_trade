@@ -1,20 +1,11 @@
 {
-  "last_tick": "2026-11-30T14:06:03.040856+00:00",
+  "last_tick": "2026-11-30T14:10:02.683999+00:00",
   "market_open": false,
-  "equity": 99845.49,
-  "day_pl": -126.11,
-  "day_pl_pct": -0.0013,
-  "positions": [
-    {
-      "symbol": "ETHUSD",
-      "side": "long",
-      "qty": "2.953259347",
-      "avg_entry_price": "1670.93",
-      "unrealized_pl": "-89.454226",
-      "asset_class": "crypto"
-    }
-  ],
+  "equity": 99802.02,
+  "day_pl": -169.58,
+  "day_pl_pct": -0.0017,
+  "positions": [],
   "stock_positions": 0,
-  "crypto_positions": 1,
+  "crypto_positions": 0,
   "note": ""
 }
