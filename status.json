@@ -1,28 +1,20 @@
 {
-  "last_tick": "2026-11-30T14:56:05.197477+00:00",
+  "last_tick": "2026-11-30T14:58:04.303563+00:00",
   "market_open": true,
-  "equity": 99533.83,
-  "day_pl": -437.77,
-  "day_pl_pct": -0.0044,
+  "equity": 99328.17,
+  "day_pl": -643.43,
+  "day_pl_pct": -0.0064,
   "positions": [
     {
       "symbol": "ASH",
       "side": "long",
       "qty": "278",
       "avg_entry_price": "71.45",
-      "unrealized_pl": "-1.39",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "SMMT",
-      "side": "long",
-      "qty": "1089",
-      "avg_entry_price": "18.31",
-      "unrealized_pl": "-266.805",
+      "unrealized_pl": "-8.34",
       "asset_class": "us_equity"
     }
   ],
-  "stock_positions": 2,
+  "stock_positions": 1,
   "crypto_positions": 0,
   "note": ""
 }
