@@ -137,3 +137,4 @@
 {"seen_at": "2026-11-30T14:30:14.628019+00:00", "stage": "expired", "symbol": "PHAT", "id": "n133048166"}
 {"seen_at": "2026-11-30T14:30:14.628224+00:00", "stage": "expired", "symbol": "EXYN", "id": "n133048783"}
 {"seen_at": "2026-11-30T14:30:14.628415+00:00", "stage": "expired", "symbol": "ASH", "id": "eber=0001193125-26-481015"}
+{"seen_at": "2026-11-30T14:31:15.715225+00:00", "stage": "entry", "symbol": "KNTK", "result": "skipped: spread 13.69% > 0.50%", "latency_s": 515}
