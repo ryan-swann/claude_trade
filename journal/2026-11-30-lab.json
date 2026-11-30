@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-30",
+  "trials_total": 5,
+  "tried": 5,
+  "crashes": 0,
+  "submitted": [
+    "selloff_reversal_1h"
+  ],
+  "moves": [
+    {
+      "strategy": "selloff_reversal_1h",
+      "from": "submitted",
+      "to": "rejected",
+      "reasons": [
+        "no strategy file /home/rswann/Projects/claude_trade/lab/strategies/selloff_reversal_1h.py"
+      ]
+    }
+  ],
+  "roster": {
+    "shadow": [],
+    "paper": [],
+    "promoted": []
+  },
+  "allocations": {},
+  "violations": [
+    [
+      "lab/strategies/selloff_reversal_1h.py",
+      "research/backtest.log"
+    ]
+  ],
+  "holdout_used": "0/40"
+}

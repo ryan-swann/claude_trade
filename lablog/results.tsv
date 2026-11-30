@@ -1,3 +1,6 @@
 ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-11-29T07:03:44Z	selloff_reversal_1h	258fd667cd6d4f35	400	0.00708	0.994	0.005	rejected	v1: 2.5 sigma 24h drop, first up hour, 6/6 bracket, 48h
 2026-11-29T07:03:51Z	weekly_high_trend_4h	ea6aa39085048209	762	-0.00459	0.000	0.423	discard	v1: 7d high breakout above 30d mean, 6/15 bracket, 72h
+2026-11-30T07:01:13Z	capitulation_bounce_1h	000ab908eb038eaa	779	0.00598	0.680	0.005	discard	v1: rebuild of selloff_reversal_1h (file went missing); 2.5 sd 24h fall, 6/6 bracket, 48h
+2026-11-30T07:01:29Z	capitulation_bounce_1h	1f0aa9a8c463308a	227	0.00573	0.561	0.005	discard	v2: also require close above prior hour high (selling paused)
+2026-11-30T07:01:44Z	capitulation_bounce_1h	822ab89bb960dbac	247	0.00696	0.699	0.005	discard	v3: drop v2 turn filter; require above 90d mean before the fall
