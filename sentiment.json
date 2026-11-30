@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:18:11.847403+00:00",
+  "updated": "2026-11-30T14:23:40.793330+00:00",
   "symbols": {
     "ZBIO": {
       "bias": "short",
@@ -36,6 +36,15 @@
       "headline": "8-K - ASHLAND INC. (0001674862) (Filer)",
       "via": "news-fast",
       "expires": "2026-11-30T15:48:11.847403+00:00"
+    },
+    "KNTK": {
+      "bias": "long",
+      "score": 0.75,
+      "reason": "Definitive agreement: Targa to acquire Kinetik, ~$13.3B cash-and-stock; target premium likely.",
+      "source": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526481020/0001193125-26-481020-index.htm",
+      "headline": "8-K - Kinetik Holdings Inc. (0001692787) (Filer)",
+      "via": "news-fast",
+      "expires": "2026-11-30T15:53:40.793330+00:00"
     }
   }
 }
