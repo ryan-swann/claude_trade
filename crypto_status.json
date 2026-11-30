@@ -1,25 +1,25 @@
 {
-  "last_tick": "2026-11-30T02:51:03.479708+00:00",
-  "equity": 99954.81,
-  "exposure": 9985.09,
+  "last_tick": "2026-11-30T03:01:03.554642+00:00",
+  "equity": 99953.74,
+  "exposure": 9984.02,
   "exposure_pct": 0.0999,
   "cap_pct": 0.1,
-  "day_pl": 8.06,
+  "day_pl": 6.99,
   "loss_limit_hit": false,
   "positions": [
     {
       "symbol": "ETHUSD",
       "qty": "2.953259347",
       "avg_entry_price": "1670.93",
-      "market_value": "4944.642125",
-      "unrealized_pl": "9.952484"
+      "market_value": "4933.272076",
+      "unrealized_pl": "-1.417565"
     },
     {
       "symbol": "SOLUSD",
       "qty": "70.264432664",
       "avg_entry_price": "70.800343787",
-      "market_value": "5040.447183",
-      "unrealized_pl": "65.701194"
+      "market_value": "5050.747949",
+      "unrealized_pl": "76.00196"
     }
   ],
   "note": ""
