@@ -1,18 +1,18 @@
 {
-  "last_tick": "2026-12-01T13:56:03.484290+00:00",
-  "equity": 99298.72,
-  "exposure": 9847.68,
-  "exposure_pct": 0.0992,
+  "last_tick": "2026-12-01T14:01:03.279556+00:00",
+  "equity": 99282.8,
+  "exposure": 9831.76,
+  "exposure_pct": 0.099,
   "cap_pct": 0.1,
-  "day_pl": 20.97,
+  "day_pl": 5.05,
   "loss_limit_hit": false,
   "positions": [
     {
       "symbol": "BTCUSD",
       "qty": "0.079597507",
       "avg_entry_price": "61056.05",
-      "market_value": "4823.608924",
-      "unrealized_pl": "-36.300443"
+      "market_value": "4807.689423",
+      "unrealized_pl": "-52.219944"
     },
     {
       "symbol": "SOLUSD",
