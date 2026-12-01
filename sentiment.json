@@ -1,23 +1,14 @@
 {
-  "updated": "2026-12-01T14:04:39.161709+00:00",
+  "updated": "2026-12-01T18:04:19.971012+00:00",
   "symbols": {
-    "CADL": {
+    "HIK": {
       "bias": "short",
-      "score": 0.75,
-      "reason": "FDA deems BLA insufficient to support filing over biopsy collection concerns; negative regulatory setback",
-      "source": "https://www.globenewswire.com/news-release/2026/11/30/3411798/0/en/candel-therapeutics-provides-regulatory-update-on-aglatimagene-besadenovec-for-localized-prostate-cancer.html",
-      "headline": "Candel Therapeutics Provides Regulatory Update on Aglatimagene Besadenovec",
-      "via": "news-fast",
-      "expires": "2026-12-01T15:34:39.160754+00:00"
-    },
-    "TARA": {
-      "bias": "long",
       "score": 0.7,
-      "reason": "Positive interim pivotal Phase 2 STARBORN-1 data; 100% of evaluable patients achieved clinical success",
-      "source": "https://easternherald.com/press-release/100-of-evaluable-patients-achieved-clinical-success-in-interim-analysis-of-the-starborn-1-trial-of-tara-002-in-lymphatic-malformations/",
-      "headline": "Protara Therapeutics Announces Positive Interim STARBORN-1 Trial Results",
+      "reason": "BofA downgrades Hikma from Buy to Underperform and cuts price target; two-notch move.",
+      "source": "https://www.marketscreener.com/news/bofa-downgrades-hikma-pharma-to-underperform-reduces-pt-ce7851dfdf89f025",
+      "headline": "BofA Downgrades Hikma Pharmaceuticals to Underperform",
       "via": "news-fast",
-      "expires": "2026-12-01T15:34:39.161709+00:00"
+      "expires": "2026-12-01T19:34:19.971012+00:00"
     }
   }
 }
