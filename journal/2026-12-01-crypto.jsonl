@@ -1,0 +1,2 @@
+{"time": "2026-12-01T07:46:03.524288+00:00", "symbol": "LINK/USD", "action": "exit", "qty": 230.472375, "entry": 9.2187, "price": 9.15577, "pl": -25.09, "result": "stop (resting order filled)", "order_id": "8830b2be-85cc-44f0-aeb6-aff2096ecd50", "filled_at": "2026-12-01T07:41:08.829995Z"}
+{"time": "2026-12-01T07:46:03.641508+00:00", "symbol": "SOL/USD", "action": "stop", "qty": "68.59183065", "stop": "70.2440", "result": "placed", "dry_run": false}
