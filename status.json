@@ -1,9 +1,9 @@
 {
-  "last_tick": "2026-12-01T19:24:05.196672+00:00",
+  "last_tick": "2026-12-01T19:26:05.954282+00:00",
   "market_open": true,
-  "equity": 98952.19,
-  "day_pl": -469.62,
-  "day_pl_pct": -0.0047,
+  "equity": 98949.47,
+  "day_pl": -472.34,
+  "day_pl_pct": -0.0048,
   "positions": [
     {
       "symbol": "BTCUSD",
@@ -18,7 +18,7 @@
       "side": "long",
       "qty": "68.59183065",
       "avg_entry_price": "72.045191816",
-      "unrealized_pl": "115.63267",
+      "unrealized_pl": "112.916433",
       "asset_class": "crypto"
     }
   ],
