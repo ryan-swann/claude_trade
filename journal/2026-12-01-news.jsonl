@@ -635,3 +635,4 @@
 {"seen_at": "2026-12-01T20:03:06.146881+00:00", "stage": "new", "id": "n134318365", "symbols": ["KOF"], "headline": "JPMorgan Lowers Price Target for Coca-Cola FEMSA", "created_at": "2026-12-01T20:02:18Z", "src": "alpaca-news"}
 {"seen_at": "2026-12-01T20:03:06.147193+00:00", "stage": "new", "id": "n134318366", "symbols": ["MS"], "headline": "Morgan Stanley Adjusts Price Target on Dyne Therapeutics", "created_at": "2026-12-01T20:02:26Z", "src": "alpaca-news"}
 {"seen_at": "2026-12-01T20:03:06.147429+00:00", "stage": "new", "id": "n134318367", "symbols": ["SCHW"], "headline": "Charles Schwab Foundation and Boys & Girls Clubs of America Extend Partnership", "created_at": "2026-12-01T20:02:56Z", "src": "alpaca-news"}
+{"seen_at": "2026-12-01T20:30:05.652447+00:00", "stage": "new", "id": "eber=0001437749-26-038555", "symbols": ["RGCO"], "headline": "8-K - RGC RESOURCES INC (0001069533) (Filer)", "created_at": "2026-12-01T15:29:16-05:00", "src": "edgar-8k"}
