@@ -1,0 +1,160 @@
+{
+  "entries": 1,
+  "exits": 1,
+  "wins": 0,
+  "losses": 1,
+  "realized_pl": -25.09,
+  "unrealized_pl": 15.22,
+  "day_pl": -9.87,
+  "est_fees": 17.46,
+  "open": [
+    {
+      "symbol": "BTCUSD",
+      "unrealized_pl": -62.965608,
+      "market_value": 4796.943759
+    },
+    {
+      "symbol": "SOLUSD",
+      "unrealized_pl": 78.18153,
+      "market_value": 5019.893126
+    }
+  ],
+  "news_scored": 0,
+  "news_calls": [],
+  "date": "2026-12-01",
+  "equity": 98872.72,
+  "cap_pct": 0.1,
+  "params": {
+    "crypto_enabled": true,
+    "crypto_symbols": [
+      "BTC/USD",
+      "ETH/USD",
+      "SOL/USD",
+      "XRP/USD",
+      "DOGE/USD",
+      "LINK/USD",
+      "AVAX/USD",
+      "LTC/USD"
+    ],
+    "crypto_position_pct": 0.05,
+    "crypto_max_positions": 2,
+    "crypto_max_entries_per_day": 6,
+    "crypto_stop_pct": 0.025,
+    "crypto_tp_pct": 0.05,
+    "crypto_max_hold_hours": 24,
+    "crypto_breakout_bars": 24,
+    "crypto_min_vol_mult": 1.5,
+    "crypto_ema_bars": 96,
+    "crypto_news_min_score": 0.7,
+    "crypto_news_confirm_pct": 0.005,
+    "crypto_max_spread_pct": 0.003,
+    "crypto_cooldown_hours": 4,
+    "crypto_max_llm_calls": 96
+  },
+  "rows": [
+    {
+      "time": "2026-12-01T07:46:03.524288+00:00",
+      "symbol": "LINK/USD",
+      "action": "exit",
+      "qty": 230.472375,
+      "entry": 9.2187,
+      "price": 9.15577,
+      "pl": -25.09,
+      "result": "stop (resting order filled)",
+      "order_id": "8830b2be-85cc-44f0-aeb6-aff2096ecd50",
+      "filled_at": "2026-12-01T07:41:08.829995Z"
+    },
+    {
+      "time": "2026-12-01T07:46:03.641508+00:00",
+      "symbol": "SOL/USD",
+      "action": "stop",
+      "qty": "68.59183065",
+      "stop": "70.2440",
+      "result": "placed",
+      "dry_run": false
+    },
+    {
+      "time": "2026-12-01T09:06:03.748244+00:00",
+      "symbol": "BTC/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 7.5x, 4h +0.95%, score 8.2",
+      "features": {
+        "last": 61056.5,
+        "prior_high": 60913.705584,
+        "ema": 59787.31091,
+        "vol_mult": 7.511872,
+        "mom_4h": 0.009457
+      },
+      "catalyst": null,
+      "headlines": [
+        {
+          "time": "2026-12-01T08:03:06Z",
+          "headline": "Ace Digital AS Announces Option to Acquire 90% of MediaB Inc.",
+          "url": "https://mfn.se/a/ace-digital/aced-ace-digital-as-option-to-acquire-90-of-mediab-inc-newsb-launching-in-december",
+          "flag": "takeover"
+        },
+        {
+          "time": "2026-12-01T01:01:36Z",
+          "headline": "BTC Digital Receives Nasdaq Minimum Bid Price Deficiency Notice",
+          "url": "https://www.prnewswire.com/news-releases/btc-digital-ltd-receives-nasdaq-minimum-bid-price-deficiency-notice-302952894.html",
+          "flag": null
+        }
+      ],
+      "dry_run": false,
+      "qty": 0.079797,
+      "price": 61065.614,
+      "limit": "61126.68",
+      "spread_pct": 0.00022,
+      "target": "64118.89",
+      "stop": "59538.97",
+      "est_fees": 24.36,
+      "result": "submitted",
+      "order_id": "1e236805-3fe0-456f-b5c2-ddd373c4b3c1",
+      "client_order_id": "agent-crypto-entry-BTCUSD-1796115963"
+    },
+    {
+      "time": "2026-12-01T09:06:03.748728+00:00",
+      "symbol": "ETH/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 3.0x, 4h +0.96%, score 3.3",
+      "features": {
+        "last": 1712.742,
+        "prior_high": 1710.229,
+        "ema": 1670.888848,
+        "vol_mult": 3.025917,
+        "mom_4h": 0.009586
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "result": "rejected: max crypto positions reached"
+    },
+    {
+      "time": "2026-12-01T09:06:06.867881+00:00",
+      "symbol": "BTC/USD",
+      "action": "stop",
+      "qty": "0.079597507",
+      "stop": "59529.65",
+      "result": "placed",
+      "dry_run": false
+    },
+    {
+      "time": "2026-12-01T18:51:03.054749+00:00",
+      "symbol": "XRP/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 1.7x, 4h +0.53%, score 1.8",
+      "features": {
+        "last": 0.959974,
+        "prior_high": 0.958795,
+        "ema": 0.949298,
+        "vol_mult": 1.690908,
+        "mom_4h": 0.005321
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "result": "skipped: spread too wide",
+      "spread_pct": 0.00362
+    }
+  ]
+}
