@@ -1,5 +1,7 @@
 """Opening-range breakout on stocks in play (catalyst / movers), confirmed by VWAP and volume."""
 
+MAX_VWAP_EXT = 0.08
+
 
 def features(bars, avg_daily_volume, minutes_elapsed, or_minutes):
     """bars: today's 5-minute bars [{o,h,l,c,v}] oldest first."""
@@ -39,6 +41,10 @@ def signal(f, P, bias=None):
         side = "short"
     if not side:
         return None, 0.0, "no breakout"
+    # Chasing a move already stretched far from VWAP tends to buy the top (ABTC 12-01: +10.8% over VWAP, stopped in 35 s).
+    vw = f["vwap"]
+    if vw and abs(f["last"] - vw) / vw > MAX_VWAP_EXT:
+        return None, 0.0, f"extended {abs(f['last'] - vw) / vw:.1%} from VWAP"
     if side == "short" and not P.get("allow_shorts", True):
         return None, 0.0, "shorts disabled"
     want = "long" if side == "buy" else "short"
