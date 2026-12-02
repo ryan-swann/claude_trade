@@ -306,3 +306,4 @@
 {"seen_at": "2026-12-02T16:03:13.166757+00:00", "stage": "new", "id": "n135024675", "symbols": ["AMZN"], "headline": "Amazon Unveils Trainium3SR AI Inference Chip", "created_at": "2026-12-02T16:02:34Z", "src": "alpaca-news"}
 {"seen_at": "2026-12-02T16:03:13.166949+00:00", "stage": "new", "id": "n135024676", "symbols": ["MA"], "headline": "HSBC India Launches Apple Pay for Mastercard Credit Cards", "created_at": "2026-12-02T16:02:48Z", "src": "alpaca-news"}
 {"seen_at": "2026-12-02T16:03:13.167117+00:00", "stage": "new", "id": "n135024677", "symbols": ["MCD"], "headline": "Tigress Financial Adjusts McDonald's Price Target", "created_at": "2026-12-02T16:02:48Z", "src": "alpaca-news"}
+{"seen_at": "2026-12-02T16:13:33.551593+00:00", "stage": "new", "id": "eber=0001140361-26-046491", "symbols": ["AES"], "headline": "8-K - AES CORP (0000874761) (Filer)", "created_at": "2026-12-02T11:11:56-05:00", "src": "edgar-8k"}
