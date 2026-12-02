@@ -182,3 +182,5 @@
 {"seen_at": "2026-12-02T14:24:43.498725+00:00", "stage": "new", "id": "eber=0001104659-26-133632", "symbols": ["CHRS"], "headline": "8-K - Coherus Oncology, Inc. (0001512762) (Filer)", "created_at": "2026-12-02T09:24:11-05:00", "src": "edgar-8k"}
 {"seen_at": "2026-12-02T14:24:43.498983+00:00", "stage": "new", "id": "eber=0000790051-26-000059", "symbols": ["CSL"], "headline": "8-K - CARLISLE COMPANIES INC (0000790051) (Filer)", "created_at": "2026-12-02T09:23:14-05:00", "src": "edgar-8k"}
 {"seen_at": "2026-12-02T14:24:49.531375+00:00", "stage": "scored", "id": "eber=0001104659-26-133632", "symbol": "CHRS", "bias": "long", "score": 0.3, "reason": "8-K: $30M non-dilutive cash settlement with Intas, releasing $5.9M obligation; modest, small-cap relevance.", "headline": "8-K - Coherus Oncology, Inc. (0001512762) (Filer)", "created_at": "2026-12-02T09:24:11-05:00", "src": "edgar-8k"}
+{"seen_at": "2026-12-02T14:30:18.645015+00:00", "stage": "expired", "symbol": "CBRL", "id": "n134909440"}
+{"seen_at": "2026-12-02T14:30:18.645269+00:00", "stage": "expired", "symbol": "CXM", "id": "n134910109"}
