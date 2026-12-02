@@ -1,10 +1,18 @@
 {
-  "last_tick": "2026-12-02T15:02:03.554603+00:00",
+  "last_tick": "2026-12-02T15:04:03.376601+00:00",
   "market_open": true,
-  "equity": 98701.11,
-  "day_pl": -72.25,
-  "day_pl_pct": -0.0007,
+  "equity": 98682.0,
+  "day_pl": -91.36,
+  "day_pl_pct": -0.0009,
   "positions": [
+    {
+      "symbol": "AMGN",
+      "side": "long",
+      "qty": "39",
+      "avg_entry_price": "484",
+      "unrealized_pl": "-19.11",
+      "asset_class": "us_equity"
+    },
     {
       "symbol": "SOLUSD",
       "side": "long",
@@ -14,7 +22,7 @@
       "asset_class": "crypto"
     }
   ],
-  "stock_positions": 0,
+  "stock_positions": 1,
   "crypto_positions": 1,
   "note": ""
 }
