@@ -1,10 +1,10 @@
 {
-  "last_tick": "2026-12-02T04:31:03.520932+00:00",
+  "last_tick": "2026-12-02T05:01:03.611270+00:00",
   "equity": 98773.79,
   "exposure": 0,
   "exposure_pct": 0.0,
   "cap_pct": 0.1,
-  "day_pl": -132.5,
+  "day_pl": 0,
   "loss_limit_hit": false,
   "positions": [],
   "note": ""
