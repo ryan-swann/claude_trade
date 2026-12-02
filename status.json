@@ -1,16 +1,16 @@
 {
-  "last_tick": "2026-12-02T14:52:03.980537+00:00",
+  "last_tick": "2026-12-02T14:54:03.473097+00:00",
   "market_open": true,
-  "equity": 98663.19,
-  "day_pl": -110.17,
-  "day_pl_pct": -0.0011,
+  "equity": 98701.11,
+  "day_pl": -72.25,
+  "day_pl_pct": -0.0007,
   "positions": [
     {
       "symbol": "SOLUSD",
       "side": "long",
       "qty": "67.104432465",
       "avg_entry_price": "73.260060733",
-      "unrealized_pl": "-97.842338",
+      "unrealized_pl": "-59.928334",
       "asset_class": "crypto"
     }
   ],
