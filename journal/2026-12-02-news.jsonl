@@ -280,3 +280,4 @@
 {"seen_at": "2026-12-02T15:33:12.673508+00:00", "stage": "new", "id": "n134994742", "symbols": ["OR"], "headline": "UBS Upgrades Sales Consensus for L'Or\u00e9al Following Capital Markets Day", "created_at": "2026-12-02T15:32:06Z", "src": "alpaca-news"}
 {"seen_at": "2026-12-02T15:45:20.914942+00:00", "stage": "new", "id": "eber=0001493152-26-054918", "symbols": ["DXR"], "headline": "8-K - DAXOR CORP (0000027367) (Filer)", "created_at": "2026-12-02T10:44:34-05:00", "src": "edgar-8k"}
 {"seen_at": "2026-12-02T15:50:33.816321+00:00", "stage": "new", "id": "eber=0001493152-26-054920", "symbols": ["BIXT"], "headline": "8-K - BIOXYTRAN, INC (0001445815) (Filer)", "created_at": "2026-12-02T10:49:55-05:00", "src": "edgar-8k"}
+{"seen_at": "2026-12-02T15:54:43.657930+00:00", "stage": "new", "id": "eber=0001140361-26-046489", "symbols": ["AES"], "headline": "8-K - AES CORP (0000874761) (Filer)", "created_at": "2026-12-02T10:53:25-05:00", "src": "edgar-8k"}
