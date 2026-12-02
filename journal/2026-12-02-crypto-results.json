@@ -1,0 +1,104 @@
+{
+  "entries": 1,
+  "exits": 0,
+  "wins": 0,
+  "losses": 0,
+  "realized_pl": 0,
+  "unrealized_pl": -68.37,
+  "day_pl": -68.37,
+  "est_fees": 12.31,
+  "open": [
+    {
+      "symbol": "SOLUSD",
+      "unrealized_pl": -68.370071,
+      "market_value": 4847.704727
+    }
+  ],
+  "news_scored": 0,
+  "news_calls": [],
+  "date": "2026-12-02",
+  "equity": 98668.09,
+  "cap_pct": 0.1,
+  "params": {
+    "crypto_enabled": true,
+    "crypto_symbols": [
+      "BTC/USD",
+      "ETH/USD",
+      "SOL/USD",
+      "XRP/USD",
+      "DOGE/USD",
+      "LINK/USD",
+      "AVAX/USD",
+      "LTC/USD"
+    ],
+    "crypto_position_pct": 0.05,
+    "crypto_max_positions": 2,
+    "crypto_max_entries_per_day": 6,
+    "crypto_stop_pct": 0.025,
+    "crypto_tp_pct": 0.05,
+    "crypto_max_hold_hours": 24,
+    "crypto_breakout_bars": 24,
+    "crypto_min_vol_mult": 1.5,
+    "crypto_ema_bars": 96,
+    "crypto_news_min_score": 0.7,
+    "crypto_news_confirm_pct": 0.005,
+    "crypto_max_spread_pct": 0.003,
+    "crypto_cooldown_hours": 4,
+    "crypto_max_llm_calls": 96
+  },
+  "rows": [
+    {
+      "time": "2026-12-02T05:26:03.094812+00:00",
+      "symbol": "DOGE/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 878.2x, 4h +1.51%, score 1010.6",
+      "features": {
+        "last": 0.059352,
+        "prior_high": 0.05934,
+        "ema": 0.05893,
+        "vol_mult": 878.157391,
+        "mom_4h": 0.015084
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "result": "skipped: spread too wide",
+      "spread_pct": 0.00331
+    },
+    {
+      "time": "2026-12-02T08:01:03.131126+00:00",
+      "symbol": "SOL/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 2.0x, 4h +0.87%, score 2.1",
+      "features": {
+        "last": 73.22135,
+        "prior_high": 73.020193,
+        "ema": 72.662846,
+        "vol_mult": 1.957415,
+        "mom_4h": 0.008656
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "qty": 67.272614,
+      "price": 73.23,
+      "limit": "73.3032",
+      "spread_pct": 0.00043,
+      "target": "76.8915",
+      "stop": "71.3993",
+      "est_fees": 24.63,
+      "result": "submitted",
+      "order_id": "1ec69198-fbce-43a2-af2b-d6d173c89b15",
+      "client_order_id": "agent-crypto-entry-SOLUSD-1796198463"
+    },
+    {
+      "time": "2026-12-02T08:01:06.392021+00:00",
+      "symbol": "SOL/USD",
+      "action": "stop",
+      "qty": "67.104432465",
+      "stop": "71.4286",
+      "result": "placed",
+      "dry_run": false
+    }
+  ]
+}
