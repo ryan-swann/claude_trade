@@ -1,23 +1,14 @@
 {
-  "updated": "2026-12-02T14:03:27.996170+00:00",
+  "updated": "2026-12-02T17:32:22.644100+00:00",
   "symbols": {
-    "CBRL": {
-      "bias": "long",
-      "score": 0.7,
-      "reason": "Q1 FY2027 results beat expectations and full-year revenue guidance was raised.",
-      "source": "https://www.prnewswire.com/news-releases/cracker-barrel-reports-first-quarter-fiscal-2027-results-and-increases-fiscal-2027-outlook-302954520.html",
-      "headline": "Cracker Barrel Reports First Quarter Fiscal 2027 Results and Increases Fiscal 2027 Outlook",
-      "via": "news-fast",
-      "expires": "2026-12-02T15:32:32.044758+00:00"
-    },
-    "CXM": {
+    "JSG": {
       "bias": "short",
       "score": 0.7,
-      "reason": "Fiscal Q3 2027 earnings decline and lowered full-year guidance, a clear negative guidance surprise.",
-      "source": "https://www.marketscreener.com/news/sprinklr-fiscal-q3-adjusted-earnings-revenue-fall-lowers-fiscal-2027-guidance-ce7851dcdc89f221",
-      "headline": "Sprinklr Reports Fiscal Q3 2027 Results and Lowers Full-Year Guidance",
+      "reason": "Guidance cut: FY27 profit about 10% below expectations; 2026 profit at low end of consensus.",
+      "source": "https://www.investegate.co.uk/announcement/rns/johnson-service-group--jsg/trading-update-and-fy27-outlook/9903759",
+      "headline": "Johnson Service Group Issues Trading Update and FY27 Outlook",
       "via": "news-fast",
-      "expires": "2026-12-02T15:33:27.996170+00:00"
+      "expires": "2026-12-02T19:02:22.644100+00:00"
     }
   }
 }
