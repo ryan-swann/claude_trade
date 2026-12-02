@@ -308,3 +308,4 @@
 {"seen_at": "2026-12-02T16:03:13.167117+00:00", "stage": "new", "id": "n135024677", "symbols": ["MCD"], "headline": "Tigress Financial Adjusts McDonald's Price Target", "created_at": "2026-12-02T16:02:48Z", "src": "alpaca-news"}
 {"seen_at": "2026-12-02T16:13:33.551593+00:00", "stage": "new", "id": "eber=0001140361-26-046491", "symbols": ["AES"], "headline": "8-K - AES CORP (0000874761) (Filer)", "created_at": "2026-12-02T11:11:56-05:00", "src": "edgar-8k"}
 {"seen_at": "2026-12-02T16:17:48.602031+00:00", "stage": "new", "id": "eber=0001477932-26-007366", "symbols": ["NXNT"], "headline": "8-K - Nexscient, Inc. (0001976663) (Filer)", "created_at": "2026-12-02T11:16:59-05:00", "src": "edgar-8k"}
+{"seen_at": "2026-12-02T16:26:20.227745+00:00", "stage": "new", "id": "eber=0001140361-26-046493", "symbols": ["TECH"], "headline": "8-K - BIO-TECHNE Corp (0000842023) (Filer)", "created_at": "2026-12-02T11:25:30-05:00", "src": "edgar-8k"}
