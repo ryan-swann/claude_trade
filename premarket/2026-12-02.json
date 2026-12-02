@@ -1,0 +1,1374 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T13:35:16.512511+00:00",
+  "news": [
+    {
+      "time": "2026-12-02T13:02:04Z",
+      "symbols": [
+        "ADBE"
+      ],
+      "headline": "Barclays Adjusts Adobe Price Target",
+      "summary": "Barclays has revised its price target for Adobe Inc. shares, lowering the target from $295 to $255.",
+      "url": "https://www.marketscreener.com/news/barclays-adjusts-price-target-on-adobe-to-255-from-295-ce7851dcdd8ef52c"
+    },
+    {
+      "time": "2026-12-02T13:02:01Z",
+      "symbols": [
+        "JNJ"
+      ],
+      "headline": "Goldman Sachs Adjusts Price Target on Johnson & Johnson",
+      "summary": "Goldman Sachs has updated its price target for Johnson & Johnson, increasing it from $280 to $282.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-johnson-johnson-to-282-from-280-ce7851dcdd80f425"
+    },
+    {
+      "time": "2026-12-02T13:01:31Z",
+      "symbols": [
+        "BAC"
+      ],
+      "headline": "Eikon Therapeutics to Participate in KOL Event Hosted by Bank of America",
+      "summary": "Eikon Therapeutics announced that its Chief Medical Officer will participate in a key opinion leader event hosted by Bank of America on December 4, 2026, to discuss the therapeutic landscape for non-small cell lung cancer.",
+      "url": "https://www.morningstar.com/news/globe-newswire/9888316/eikon-therapeutics-to-participate-in-kol-event-on-the-current-non-small-cell-lung-cancer-therapeutic-landscape-hosted-by-bank-of-america"
+    },
+    {
+      "time": "2026-12-02T12:31:45Z",
+      "symbols": [
+        "JPM"
+      ],
+      "headline": "JPMorgan Chase Downgrades Moog Inc. to Neutral",
+      "summary": "JPMorgan Chase has downgraded its rating on Moog Inc. to Neutral, according to a report from December 2, 2026.",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/moog-inc-jpmorgan-chase-senkt-seine-meinung-und-wechselt-zu-neutral-ce7851dcdd8cf42c"
+    },
+    {
+      "time": "2026-12-02T12:31:36Z",
+      "symbols": [
+        "VZ"
+      ],
+      "headline": "Verizon to Provide 5G Connectivity for Meta's New Muse Charm AI Wearable",
+      "summary": "Verizon has been selected as the 5G connectivity provider for Meta's newly unveiled Muse Charm AI wearable device, which includes a 12-month free data service offer.",
+      "url": "https://wjno.iheart.com/content/2026-12-02-meta-launches-muse-charm-ai-device-for-299/"
+    },
+    {
+      "time": "2026-12-02T12:31:32Z",
+      "symbols": [
+        "MRK"
+      ],
+      "headline": "Merck to Present New Hematology Research at ASH 2026 Annual Meeting",
+      "summary": "Merck announced it will present new research from more than 40 abstracts covering its hematology pipeline at the upcoming American Society of Hematology (ASH) Annual Meeting.",
+      "url": "https://www.businesswire.com/newsroom/industry/health/oncology"
+    },
+    {
+      "time": "2026-12-02T12:31:25Z",
+      "symbols": [
+        "LLY"
+      ],
+      "headline": "Lilly Presents New Hematology Data at 2026 ASH Annual Meeting",
+      "summary": "Eli Lilly and Company announced new clinical data for its hematology portfolio, including results for Jaypirca (pirtobrutinib) and a type II JAK2 inhibitor, at the 68th American Society of Hematology (ASH) Annual Meeting.",
+      "url": "https://www.prnewswire.com/news-releases/health-latest-news/biotechnology-list/"
+    },
+    {
+      "time": "2026-12-02T12:31:25Z",
+      "symbols": [
+        "ABBV"
+      ],
+      "headline": "AbbVie Joins New TRANSFORM Public-Private Research Consortium",
+      "summary": "AbbVie is participating in the newly launched TRANSFORM consortium, a five-year public-private research initiative aimed at identifying novel biomarkers and endpoints for neurodegenerative diseases.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413699/0/en/new-transform-consortium-launches-to-open-doors-to-improved-treatment-across-obesity-mental-health-and-neurodegenerative-conditions.html"
+    },
+    {
+      "time": "2026-12-02T12:31:21Z",
+      "symbols": [
+        "V"
+      ],
+      "headline": "barq and Visa Expand Collaboration to Advance Digital Payments in Saudi Arabia",
+      "summary": "Visa and digital payments company barq have expanded their partnership to enhance digital payment experiences across Saudi Arabia.",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70284811-barq-company-barq-and-visa-expand-their-collaboration-to-advance-digital-payments-in-saudi-arabia-200.htm"
+    },
+    {
+      "time": "2026-12-02T11:32:17Z",
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA Officials Subpoenaed by US Department of Justice in Chip Smuggling Probe",
+      "summary": "NVIDIA officials have been subpoenaed by the US Department of Justice to provide testimony regarding potential criminal investigations into the smuggling of sensitive chips to China.",
+      "url": "https://www.marketscreener.com/news/nvidia-officials-subpoenaed-by-us-justice-department-for-help-in-chip-smuggling-investigations-ce7851dcdb81ff21"
+    },
+    {
+      "time": "2026-12-02T11:32:17Z",
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "SEW.AI and NVIDIA Announce Strategic Partnership for Vertical Agentic AI",
+      "summary": "SEW.AI and NVIDIA have entered into a strategic partnership to develop and deploy Vertical Agentic AI solutions tailored for the energy and water industries.",
+      "url": "https://natlawreview.com/press-releases/sewai-and-nvidia-enter-strategic-partnership-accelerate-vertical-agentic-ai"
+    },
+    {
+      "time": "2026-12-02T11:32:09Z",
+      "symbols": [
+        "AMGN"
+      ],
+      "headline": "Wells Fargo Upgrades Amgen to Overweight",
+      "summary": "Wells Fargo has upgraded Amgen Inc. from Equalweight to Overweight, setting a new price target of $550.",
+      "url": "https://www.marketscreener.com/news/wells-fargo-upgrades-amgen-to-overweight-from-equalweight-price-target-is-550-ce7851dcda8ff622"
+    },
+    {
+      "time": "2026-12-02T11:32:09Z",
+      "symbols": [
+        "META"
+      ],
+      "headline": "India Sets December 31 Deadline for WhatsApp SIM-Binding Compliance",
+      "summary": "The Indian government has issued a December 31, 2026, deadline for WhatsApp to comply with new SIM-binding regulations.",
+      "url": "https://www.marketscreener.com/news/india-gives-whatsapp-dec-31-deadline-to-comply-with-sim-binding-rules-ce7851dcdd89f525"
+    },
+    {
+      "time": "2026-12-02T11:32:02Z",
+      "symbols": [
+        "CSCO"
+      ],
+      "headline": "Thales Alenia Space and Cisco Announce Orbit AI Partnership",
+      "summary": "Thales Alenia Space and Cisco have entered into a partnership to integrate artificial intelligence capabilities into orbital infrastructure.",
+      "url": "https://www.fidelity.com/news/article/technology/202612020400PR_NEWS_USPR_____CN10402"
+    },
+    {
+      "time": "2026-12-02T11:31:57Z",
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
+      "summary": "Apple has successfully overturned a $502 million patent infringement award in a legal dispute with Optis in the United Kingdom.",
+      "url": "https://www.marketscreener.com/news/apple-wins-appeal-against-502-million-patent-fee-in-optis-dispute-ce7851dcda81f520"
+    },
+    {
+      "time": "2026-12-02T11:31:57Z",
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Explores Enabling Hardware Purchases Through AI Agents",
+      "summary": "Apple is reportedly recruiting for roles to develop a retail presence on emerging agentic platforms that allow AI agents to shop on behalf of users.",
+      "url": "https://www.marketscreener.com/news/apple-explores-enabling-hardware-purchases-through-ai-chats-ce7851dcdb80f52d"
+    },
+    {
+      "time": "2026-12-02T11:31:47Z",
+      "symbols": [
+        "NFLX"
+      ],
+      "headline": "Netflix Launches Dedicated Anime Hub",
+      "summary": "Netflix has introduced a new dedicated anime hub to its streaming platform, accessible via the homepage and a direct URL, to better serve growing viewer demand.",
+      "url": "https://www.varindia.com/news/netflix-rolls-out-dedicated-home-of-anime-hub-worldwide"
+    },
+    {
+      "time": "2026-12-02T11:31:46Z",
+      "symbols": [
+        "IBM"
+      ],
+      "headline": "IFI CLAIMS Patent Services Releases 2026 S&P 100 Patent Rankings",
+      "summary": "IFI CLAIMS Patent Services released its 2026 annual ranking of S&P 100 companies, identifying IBM as the leader in active patent families with 33,985 holdings.",
+      "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html"
+    },
+    {
+      "time": "2026-12-02T11:31:39Z",
+      "symbols": [
+        "LLY"
+      ],
+      "headline": "Eli Lilly's Japanese Unit Warns of Supply Limits for Mounjaro Used for Weight Loss",
+      "summary": "Eli Lilly's Japanese subsidiary has informed local medical institutions that the supply of the diabetes medication Mounjaro will be restricted if the drug is utilized for weight loss purposes.",
+      "url": "https://www.moomoo.com/stock/LLY-US?chain_id=Name1K9-3FXPhg.1lgvr10&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FLLY-US%2Fcommunity%22%7D"
+    },
+    {
+      "time": "2026-12-02T11:31:36Z",
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Allegiant Travel Selects Amazon Leo for In-Flight Wi-Fi",
+      "summary": "Allegiant Travel will integrate Amazon's Leo satellite internet service across its combined fleet of nearly 200 aircraft starting in 2028.",
+      "url": "https://mlq.ai/news/allegiant-picks-amazon-leo-for-free-wi-fi-on-nearly-200-jets-from-2028/"
+    },
+    {
+      "time": "2026-12-02T11:31:36Z",
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "AWS and Mitsubishi UFJ Financial Group (MUFG) Expand Strategic Partnership",
+      "summary": "MUFG is deepening its collaboration with Amazon Web Services to accelerate its transition into an AI-native financial institution.",
+      "url": "https://money.udn.com/money/story/12987/9915902"
+    },
+    {
+      "time": "2026-12-02T11:31:31Z",
+      "symbols": [
+        "QCOM"
+      ],
+      "headline": "Qualcomm Ranks Second in 2026 S&P 100 Patent Portfolio Rankings",
+      "summary": "IFI CLAIMS Patent Services released its 2026 report, highlighting Qualcomm's significant growth in its global patent portfolio.",
+      "url": "https://news.futunn.com/post/1006243471/ifi-ranks-s-p-100-companies-by-global-patent-holdings"
+    },
+    {
+      "time": "2026-12-02T11:31:30Z",
+      "symbols": [
+        "AMD"
+      ],
+      "headline": "AMD and HPE Expand AI Infrastructure Collaboration",
+      "summary": "AMD and Hewlett Packard Enterprise (HPE) have announced an expanded partnership to deliver rack-scale AI infrastructure, including the new AMD Helios and Helion Agentic AI racks and servers powered by 6th Gen AMD EPYC processors.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413693/0/en/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers.html"
+    },
+    {
+      "time": "2026-12-02T11:31:29Z",
+      "symbols": [
+        "JPM"
+      ],
+      "headline": "JPMorgan Chase Analyst Releases 2027 European Banking Industry Outlook",
+      "summary": "JPMorgan Chase analyst Kian Abouhossein issued a 2027 industry outlook for European banks, assigning 'Overweight' ratings to several major financial institutions.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/jp-morgan-chase-co-gibt-deutsche-bank-aktie-overweight-1036816047"
+    },
+    {
+      "time": "2026-12-02T11:31:25Z",
+      "symbols": [
+        "ORCL"
+      ],
+      "headline": "Celonis Announces Strategic Partnership with Oracle for Cloud Infrastructure",
+      "summary": "Celonis has announced a strategic partnership with Oracle to make its Apollo platform available on Oracle Cloud Infrastructure (OCI).",
+      "url": "https://newsfilter.io/articles/celonis-unveils-enterprise-ai-platform-for-reinventing-business-operations-de27ac06ccc45a9d9a06dbe13d2552fe"
+    },
+    {
+      "time": "2026-12-02T11:31:22Z",
+      "symbols": [
+        "GE"
+      ],
+      "headline": "GE Aerospace Renews and Expands TrueChoice Agreement with ITP Aero",
+      "summary": "GE Aerospace has renewed and expanded its TrueChoice services agreement with ITP Aero to include support for T700 engines.",
+      "url": "https://www.moomoo.com/hant/news/flash/1006391462/ge-aerospace-renews-and-expands-truechoice-agreement-with-itp-aero"
+    },
+    {
+      "time": "2026-12-02T09:35:17Z",
+      "symbols": [
+        "LIN"
+      ],
+      "headline": "Linde Malaysia Announces Investment in New Nitrogen Production Facility",
+      "summary": "Linde Malaysia is investing over RM120 million to build a new nitrogen production facility in Batu Kawan, Penang, to support growing demand from the semiconductor and EV sectors.",
+      "url": "https://themalaysianreserve.com/2026/12/02/linde-malaysia-to-invest-over-rm120m-in-new-batu-kawan-nitrogen-plant/"
+    },
+    {
+      "time": "2026-12-02T08:01:40Z",
+      "symbols": [
+        "PEP"
+      ],
+      "headline": "Polenergia Subsidiary Wins Court Case Against Jeronimo Martins Polska",
+      "summary": "The District Court in Warsaw ruled in favor of Polenergia Obr\u00f3t S.A., a subsidiary of Polenergia S.A., ordering Jeronimo Martins Polska S.A. to pay over 40.8 million PLN.",
+      "url": "https://pap-mediaroom.pl/biznes-i-finanse/polenergia-sa-362026-nieprawomocny-wyrok-zasadzajacy-obowiazek-zaplaty-przez"
+    },
+    {
+      "time": "2026-12-02T03:01:58Z",
+      "symbols": [
+        "ADBE"
+      ],
+      "headline": "Adobe Inc. Files 8-K/A Detailing Leadership Transition and Compensation Agreements",
+      "summary": "Adobe Inc. filed an 8-K/A on December 1, 2026, to formalize the leadership transition of Anil Chakravarthy to CEO and Shantanu Narayen to Executive Chair, including new compensation and severance terms.",
+      "url": "https://newsfilter.io/articles/adobe-inc-8-k-a-item-5-02-33185b1500f45a56a67e14d14a74741d"
+    },
+    {
+      "time": "2026-12-02T03:01:51Z",
+      "symbols": [
+        "NFLX"
+      ],
+      "headline": "Netflix Ordered to Pay Damages in Italy Over '6 Underground' Scene",
+      "summary": "A Florence court ordered Netflix to pay \u20ac420,000 in damages to Italy's Culture Ministry for a scene in the 2019 film '6 Underground' deemed disrespectful to Michelangelo's David.",
+      "url": "https://www.manilatimes.net/2026/12/01/entertainment-lifestyle/show-times/italy-fines-netflix-over-joke-about-michelangelos-david-genitals/2480934"
+    },
+    {
+      "time": "2026-12-02T03:01:51Z",
+      "symbols": [
+        "NFLX"
+      ],
+      "headline": "Netflix Faces Regulatory and Labor Pressure Over Cross-Border Content",
+      "summary": "Netflix is facing regulatory demands in both India and Pakistan to restrict content from the other country, alongside threats of labor action in India.",
+      "url": "https://westernmorning.news/2026/12/01/pakistan-demands-netflix-block-popular-indian-content-as-tv-becomes-latest-battleground-for-rival-nations/"
+    },
+    {
+      "time": "2026-12-02T01:01:21Z",
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Confirms Financial Impact and SLA Credits for November Outlook Outage",
+      "summary": "Microsoft announced that the November Outlook service outage will result in SLA credits for affected clients and is expected to reduce year-over-year revenue growth for its Microsoft 365 Commercial Cloud by 1 to 2 percentage points.",
+      "url": "https://newsfilter.io/articles/microsoft-outlook-outage-could-cost-nearly-500-million-in-lost-revenue-exec-says-6fcee5e1523f5ebe995a9ae275dee276"
+    },
+    {
+      "time": "2026-12-02T01:01:20Z",
+      "symbols": [
+        "KO"
+      ],
+      "headline": "Coca-Cola Collaborates on Intelligent Color-Changing Packaging Technology",
+      "summary": "The Coca-Cola Company collaborated with HARDVOGUE to develop a new intelligent color-changing in-mold labeling (IML) technology for consumer packaging.",
+      "url": "https://www.abnewswire.com/pressreleases/hardvogue-introduces-intelligent-colorchanging-iml-technology-in-landmark-case-study-with-global-beverage-leader_852301.html"
+    },
+    {
+      "time": "2026-12-02T00:02:08Z",
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Amazon Launches Discovery Labs with $100 Million Research Commitment",
+      "summary": "Amazon has launched Discovery Labs, a research initiative committing up to $100 million to accelerate scientific innovation across its businesses.",
+      "url": "https://stockhouse.com/news/newswire/2026/12/01/amazon-launches-discovery-labs-with-up-to-100-million-research-commitment"
+    },
+    {
+      "time": "2026-12-02T00:01:48Z",
+      "symbols": [
+        "DIS"
+      ],
+      "headline": "Disney Executive Shannon Ryan to Receive GEMA Creative Champion Award",
+      "summary": "Shannon Ryan, President of DTC and Disney Entertainment Television Marketing, will be honored with the Creative Champion Award at the GEMA Awards on December 10, 2026.",
+      "url": "https://www.einpresswire.com/article/959933549/gema-marks-70-years-with-special-honors-for-disney-s-shannon-ryan-nfl-s-tim-ellis-and-boom-chicago"
+    },
+    {
+      "time": "2026-12-02T00:01:37Z",
+      "symbols": [
+        "XOM"
+      ],
+      "headline": "ExxonMobil Announces 2027 Production and Capital Investment Guidance",
+      "summary": "ExxonMobil has released its 2027 production and capital investment outlook while reaffirming its long-term growth targets through 2030.",
+      "url": "https://newsfilter.io/articles/exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans-ed272a53a37d5d55b897d1db63cddf00"
+    },
+    {
+      "time": "2026-12-02T00:01:27Z",
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft to Issue SLA Credits Following November Outlook Outage",
+      "summary": "Microsoft has confirmed it will provide service-level agreement (SLA) credits to clients affected by a significant Outlook outage that occurred in November.",
+      "url": "https://newsfilter.io/articles/microsoft-outlook-outage-could-cost-nearly-500-million-in-lost-revenue-exec-says-6fcee5e1523f5ebe995a9ae275dee276"
+    },
+    {
+      "time": "2026-12-01T22:32:00Z",
+      "symbols": [
+        "INTU"
+      ],
+      "headline": "Intuit CFO Sandeep Aujla to Present at the Nasdaq 55th Investor Conference",
+      "summary": "Intuit Inc. announced that Chief Financial Officer Sandeep Aujla will participate in a fireside chat at the Nasdaq 55th Investor Conference in London.",
+      "url": "https://www.businesswire.com/newsroom/industry/professional-services/accounting"
+    },
+    {
+      "time": "2026-12-01T22:32:00Z",
+      "symbols": [
+        "INTU"
+      ],
+      "headline": "Intuit CTO Alex Balazs to Present at the Barclays 24th Annual Global Technology Conference",
+      "summary": "Intuit Inc. announced that Chief Technology Officer Alex Balazs will participate in a fireside chat at the Barclays 24th Annual Global Technology Conference.",
+      "url": "https://www.barchart.com/press-releases/9086874/intuit-cto-alex-balazs-to-present-at-the-barclays-24th-annual-global-technology-conference"
+    },
+    {
+      "time": "2026-12-01T22:31:27Z",
+      "symbols": [
+        "JNJ"
+      ],
+      "headline": "Johnson & Johnson Lowers Full-Year 2026 Adjusted EPS Guidance",
+      "summary": "Johnson & Johnson has reduced its full-year 2026 adjusted earnings guidance to a range of $10.15 to $10.25 per share, down from its previous forecast of $11.05 to $11.15.",
+      "url": "https://www.marketscreener.com/news/johnson-johnson-lowers-full-year-guidance-to-account-for-ollin-biosciences-acquisition-ce7851dfd081f52d"
+    },
+    {
+      "time": "2026-12-01T22:31:21Z",
+      "symbols": [
+        "MA"
+      ],
+      "headline": "Mastercard Board Approves $16 Billion Share Repurchase Program",
+      "summary": "Mastercard has authorized a new $16 billion share repurchase program, which will take effect upon the completion of its existing $14 billion authorization.",
+      "url": "https://www.marketscreener.com/news/mastercard-board-approves-16-billion-repurchase-program-ce7851dfd081f320"
+    },
+    {
+      "time": "2026-12-01T22:31:21Z",
+      "symbols": [
+        "MA"
+      ],
+      "headline": "Mastercard Increases Quarterly Dividend by 15%",
+      "summary": "Mastercard's board of directors has raised the company's quarterly dividend by 15%, increasing the payout to $1.00 per share.",
+      "url": "https://www.morningstar.com/news/dow-jones/202612019066/mastercard-raises-quarterly-dividend-by-15"
+    },
+    {
+      "time": "2026-12-01T22:31:12Z",
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Amazon Announces Release of Ergo Open-Weight AI Model",
+      "summary": "Amazon has introduced Ergo, its first internally developed open-weight AI model featuring 1.1 trillion parameters, optimized for long-horizon tasks and AI agents.",
+      "url": "https://newsfilter.io/articles/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust-a3e033a6d6215aaea34be47d3415c451"
+    },
+    {
+      "time": "2026-12-01T21:31:27Z",
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA Expands Industry-Specific AI Platforms for Energy, Robotics, and Quantum Research",
+      "summary": "NVIDIA announced new platforms and software to drive productivity in energy management, robotics, and quantum computing.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412677/0/en/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research.html"
+    },
+    {
+      "time": "2026-12-01T21:31:24Z",
+      "symbols": [
+        "V"
+      ],
+      "headline": "Arvest Bank Selects Visa DPS Credit for Processing",
+      "summary": "Arvest Bank has chosen Visa's next-generation credit processing platform, Visa DPS Credit, to power its credit processing operations.",
+      "url": "https://investingnews.com/arvest-bank-selects-visa-dps-to-power-credit-processing/"
+    },
+    {
+      "time": "2026-12-01T21:31:23Z",
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta Launches Muse Charm AI Pendant",
+      "summary": "Meta has officially released the Muse Charm, a $299 standalone AI-powered wearable device, marking the company's entry into the dedicated AI hardware market.",
+      "url": "https://newsfilter.io/articles/meta-is-testing-whether-ai-agents-can-sell-hardware-5e0dc031934d5f7fa3e3c6c38c8f403e"
+    },
+    {
+      "time": "2026-12-01T20:01:49Z",
+      "symbols": [
+        "NFLX"
+      ],
+      "headline": "Pakistan Telecommunication Authority Requests Netflix to Block Indian Content",
+      "summary": "The Pakistan Telecommunication Authority has formally requested that Netflix suspend access to Indian programming within the country.",
+      "url": "https://www.newswire.lk/category/international/"
+    },
+    {
+      "time": "2026-12-01T20:01:40Z",
+      "symbols": [
+        "MRK"
+      ],
+      "headline": "Merck Announces Continued Support for (RED) and $1.5 Million Contribution to Community Health",
+      "summary": "Merck has reaffirmed its partnership with (RED) to support global health initiatives, including a new $1.5 million commitment to the Community Engagement Strategic Initiative.",
+      "url": "https://www.prnewswire.com/news-releases/red-marks-20-years-in-the-fight-against-aids-on-world-aids-day-the-end-starts-now-302954257.html"
+    },
+    {
+      "time": "2026-12-01T20:01:32Z",
+      "symbols": [
+        "JPM"
+      ],
+      "headline": "J.P. Morgan Asset Management Launches AI-Powered 'Insights IQ' Tool",
+      "summary": "J.P. Morgan Asset Management has released 'Insights IQ,' an artificial intelligence tool designed to help financial advisors curate market insights and build client presentations.",
+      "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-debuts-insights-iq-an-ai-powered-tool-for-financial-advisors-302953537.html"
+    },
+    {
+      "time": "2026-12-01T20:01:32Z",
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "OptiSigns Collaborates with Amazon for New Signage Display",
+      "summary": "OptiSigns announced a partnership with Amazon to support the new Amazon Signage Display, a 55-inch 4K screen with an integrated media player.",
+      "url": "https://www.prnewswire.com/news-releases/optisigns-and-amazon-signage-announce-hardware-and-software-partnership-302954333.html"
+    },
+    {
+      "time": "2026-12-02T13:02:20Z",
+      "symbols": [
+        "PGR"
+      ],
+      "headline": "Barclays Adjusts Progressive Price Target to $251 From $247",
+      "summary": "Barclays has updated its price target for The Progressive Corporation, raising it from $247 to $251.",
+      "url": "https://www.marketscreener.com/news/barclays-adjusts-progressive-price-target-to-251-from-247-ce7851dcdd80f727"
+    },
+    {
+      "time": "2026-12-02T13:02:16Z",
+      "symbols": [
+        "ADP"
+      ],
+      "headline": "Jefferies Upgrades Groupe ADP to 'Buy'",
+      "summary": "Financial services firm Jefferies has upgraded its rating on Groupe ADP from 'hold' to 'buy' and increased its price target.",
+      "url": "https://www.abcbourse.com/marches/groupe-adp-releve-de-conserver-a-acheter-par-jefferies_706994"
+    },
+    {
+      "time": "2026-12-02T13:01:56Z",
+      "symbols": [
+        "MS"
+      ],
+      "headline": "Morgan Stanley Updates Ratings on Buzzi and Rockwool",
+      "summary": "Morgan Stanley upgraded Buzzi to overweight while downgrading Rockwool to equal-weight, citing shifting dynamics in the European construction sector.",
+      "url": "https://www.milanofinanza.it/news/buzzi-promossa-da-morgan-stanley-ecco-quanto-vale-il-fattore-germania-202612021119293973"
+    },
+    {
+      "time": "2026-12-02T13:01:56Z",
+      "symbols": [
+        "PFE"
+      ],
+      "headline": "FDA Accepts Pfizer's Application for Litfulo for Adults with Nonsegmental Vitiligo",
+      "summary": "The U.S. Food and Drug Administration has accepted Pfizer's supplemental application for Litfulo (ritlecitinib) to treat adults with nonsegmental vitiligo.",
+      "url": "https://www.marketscreener.com/news/pfizer-fda-to-review-litfulo-for-nonsegmental-vitiligo-ce7851dcdc88f524"
+    },
+    {
+      "time": "2026-12-02T12:32:17Z",
+      "symbols": [
+        "GS"
+      ],
+      "headline": "Goldman Sachs Adjusts Okta Price Target",
+      "summary": "Goldman Sachs has updated its price target for Okta, increasing it from $203 to $220.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-okta-to-220-from-203-ce7851dcdd8df523"
+    },
+    {
+      "time": "2026-12-02T12:32:17Z",
+      "symbols": [
+        "GS"
+      ],
+      "headline": "Goldman Sachs Adjusts Vonovia SE Price Target",
+      "summary": "Goldman Sachs analyst Jonathan Kownator has lowered the price target for Vonovia SE while maintaining a Neutral rating.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/vonovia-se-aktie-goldman-sachs-group-inc-vergibt-neutral-1036816577"
+    },
+    {
+      "time": "2026-12-02T12:32:17Z",
+      "symbols": [
+        "GS"
+      ],
+      "headline": "Goldman Sachs Upgrades Phillips 66 to Buy",
+      "summary": "Goldman Sachs has upgraded its rating for Phillips 66 from Neutral to Buy, setting a new price target of $305.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-upgrades-phillips-66-to-buy-from-neutral-price-target-is-305-ce7851dcda8ff224"
+    },
+    {
+      "time": "2026-12-02T12:32:08Z",
+      "symbols": [
+        "PFE"
+      ],
+      "headline": "Pfizer Receives FDA Approval for Supplemental Application of Litfulo for Nonsegmental Vitiligo",
+      "summary": "The FDA has approved Pfizer's supplemental application for Litfulo, expanding its use to treat patients with nonsegmental vitiligo.",
+      "url": "https://www.marketscreener.com/news/pfizer-says-fda-approves-supplemental-application-for-litfulo-to-treat-nonsegmental-vitiligo-ce7851dcdd8ef622"
+    },
+    {
+      "time": "2026-12-02T12:31:49Z",
+      "symbols": [
+        "MS"
+      ],
+      "headline": "Morgan Stanley Adjusts Price Target for Marvell Technology",
+      "summary": "Morgan Stanley has updated its price target for Marvell Technology to $210 from $196.",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-marvell-technology-to-210-from-196-ce7851dcdd8bf022"
+    },
+    {
+      "time": "2026-12-02T12:31:43Z",
+      "symbols": [
+        "T"
+      ],
+      "headline": "TELUS Announces Agreement to Sell TELUS Health's Retirement and Benefits Solutions Business to Birch Hill",
+      "summary": "TELUS Corporation has entered into a definitive agreement to divest its TELUS Health Retirement and Benefits Solutions business to the private equity firm Birch Hill.",
+      "url": "https://www.prnewswire.com/news-releases/telus-announces-agreement-to-sell-telus-healths-retirement-and-benefits-solutions-business-to-birch-hill-302955284.html"
+    },
+    {
+      "time": "2026-12-02T12:31:32Z",
+      "symbols": [
+        "PANW"
+      ],
+      "headline": "Investor Michael Burry Announces Short Position in Palo Alto Networks",
+      "summary": "Investor Michael Burry, known for his role in \"The Big Short,\" has publicly stated his intention to short Palo Alto Networks (PANW) stock.",
+      "url": "https://www.moomoo.com/hans/news/post/1006415892/rumors-of-encryption-breakthroughs-ignite-cybersecurity-stocks-michael-burry-the"
+    },
+    {
+      "time": "2026-12-02T12:31:32Z",
+      "symbols": [
+        "PANW"
+      ],
+      "headline": "Palo Alto Networks Named to IFI S&P 100 Patent Index",
+      "summary": "Palo Alto Networks has been recognized as a newcomer to the IFI S&P 100 patent index, reflecting its growing global patent holdings.",
+      "url": "https://www.prnewswire.com/news-releases/ifi-ranks-sp-100-companies-by-global-patent-holdings-302954716.html"
+    },
+    {
+      "time": "2026-12-02T11:32:01Z",
+      "symbols": [
+        "GILD"
+      ],
+      "headline": "Wells Fargo Downgrades Gilead Sciences to Equalweight",
+      "summary": "Wells Fargo has downgraded Gilead Sciences from Overweight to Equalweight, setting a price target of $190.",
+      "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-gilead-sciences-to-equalweight-from-overweight-price-target-is-190-ce7851dcdd88f720"
+    },
+    {
+      "time": "2026-12-02T11:31:41Z",
+      "symbols": [
+        "MS"
+      ],
+      "headline": "Morgan Stanley lowers year-end 2027 Kospi target",
+      "summary": "Morgan Stanley reduced its year-end 2027 base-case target for the Kospi index to 7,000 from 9,000, citing concerns over a potential semiconductor supercycle slowdown.",
+      "url": "https://www.koreaherald.com/article/10957191"
+    },
+    {
+      "time": "2026-12-02T11:31:41Z",
+      "symbols": [
+        "MS"
+      ],
+      "headline": "Morgan Stanley upgrades Buzzi to overweight",
+      "summary": "Morgan Stanley upgraded Italian construction firm Buzzi to \"overweight,\" citing growth potential driven by infrastructure investments in Germany.",
+      "url": "https://www.milanofinanza.it/news/buzzi-promossa-da-morgan-stanley-ecco-quanto-vale-il-fattore-germania-202612021119293973"
+    },
+    {
+      "time": "2026-12-02T11:31:40Z",
+      "symbols": [
+        "C"
+      ],
+      "headline": "Tesco PLC Extends Share Buyback Programme with Citigroup",
+      "summary": "Tesco PLC has entered into a new arrangement with Citigroup Global Markets Limited to repurchase up to \u00a3200 million of its ordinary shares as part of its ongoing buyback programme.",
+      "url": "https://www.investegate.co.uk/announcement/rns/tesco--tsco/continuation-of-share-buyback-programme/9903797"
+    },
+    {
+      "time": "2026-12-02T11:31:29Z",
+      "symbols": [
+        "UBER"
+      ],
+      "headline": "Uber Eats and Liberis Launch Merchant Financing Program in Spain and Poland",
+      "summary": "Uber Eats has partnered with financial technology firm Liberis to offer merchant financing to restaurants and food businesses in Spain and Poland.",
+      "url": "https://www.pap.pl/mediaroom/liberis-i-uber-eats-uruchamiaja-merchant-financing-wspierajac-rozwoj-restauracji-w"
+    },
+    {
+      "time": "2026-12-02T11:31:25Z",
+      "symbols": [
+        "RTX"
+      ],
+      "headline": "RTX Corp. Ranked Among Top 10 S&P 100 Companies by Global Patent Holdings",
+      "summary": "IFI CLAIMS Patent Services identified RTX Corp. as the fourth-largest holder of active patent families among S&P 100 companies in its 2026 annual ranking.",
+      "url": "https://www.moomoo.com/news/post/1006416417/ifi-ranks-s-p-100-companies-by-global-patent-holdings"
+    },
+    {
+      "time": "2026-12-02T08:02:15Z",
+      "symbols": [
+        "RTX"
+      ],
+      "headline": "RTX A/S Performance and Market Position Update",
+      "summary": "RTX A/S demonstrated strong performance driven by demand for aircraft maintenance and missile defense systems, with its Raytheon unit securing a significant U.S. Navy contract.",
+      "url": "https://www.barchart.com/story/news/9079129/how-is-rtx-corporation-s-stock-performance-compared-to-other-aerospace-defense-stocks"
+    },
+    {
+      "time": "2026-12-02T03:01:49Z",
+      "symbols": [
+        "SPGI"
+      ],
+      "headline": "S&P Dow Jones Indices Announces S&P 500 Index Rebalancing",
+      "summary": "S&P Dow Jones Indices, a division of S&P Global, announced that Rocket Companies Inc. will replace Bio-Techne Corp. in the S&P 500 index effective December 4, 2026.",
+      "url": "https://www.prnewswire.com/news-releases/rocket-companies-set-to-join-sp-500-302954599.html"
+    },
+    {
+      "time": "2026-12-02T01:01:43Z",
+      "symbols": [
+        "MDT"
+      ],
+      "headline": "Medtronic Urges Shareholders to Reject Unsolicited Mini-Tender Offer",
+      "summary": "Medtronic has advised shareholders to reject an unsolicited mini-tender offer from New York Stock and Bond LLC, citing a significant discount to the current market price.",
+      "url": "https://www.prnewswire.com/news-releases/medtronic-recommends-rejection-of-below-market-mini-tender-offer-by-new-york-stock-and-bond-llc-302954511.html"
+    },
+    {
+      "time": "2026-12-02T01:01:36Z",
+      "symbols": [
+        "SPGI"
+      ],
+      "headline": "S&P Global Ratings Upgrades RENK Group AG",
+      "summary": "S&P Global Ratings raised the long-term issuer credit rating of RENK Group AG from 'BB' to 'BB+' with a stable outlook.",
+      "url": "https://natlawreview.com/press-releases/sp-global-ratings-upgrades-renk-group-ag-bb-stable-outlook"
+    },
+    {
+      "time": "2026-12-02T00:02:49Z",
+      "symbols": [
+        "SPGI"
+      ],
+      "headline": "Florida Attorney General Investigates Credit Rating Agencies Over ESG Use",
+      "summary": "S&P Global, Moody's, and Fitch are reportedly under investigation by the Florida Attorney General regarding the potential use of ESG factors in credit ratings.",
+      "url": "https://www.marketscreener.com/news/moody-s-s-p-global-fitch-under-investigation-over-possible-use-of-esg-in-ratings-florida-ag-says-ce7851dfd181f026"
+    },
+    {
+      "time": "2026-12-02T00:02:31Z",
+      "symbols": [
+        "MS"
+      ],
+      "headline": "Morgan Stanley Settles SEC Charges Over Security-Based Swap Reporting Violations",
+      "summary": "Morgan Stanley agreed to a cease-and-desist order and a censure after the SEC found that three of its subsidiaries failed to comply with transaction reporting requirements for security-based swaps.",
+      "url": "https://www.newsfilecorp.com/release/326780/SEC-Charges-Morgan-Stanley-Entities-with-SecurityBased-Swap-Reporting-Violations"
+    },
+    {
+      "time": "2026-12-01T22:32:52Z",
+      "symbols": [
+        "REGN"
+      ],
+      "headline": "Regeneron Pharmaceuticals Insider Executes Share Sale",
+      "summary": "An insider at Regeneron Pharmaceuticals, Inc. sold company shares valued at approximately $1.19 million, as disclosed in a recent SEC filing.",
+      "url": "https://www.marketscreener.com/news/regeneron-pharmaceuticals-insider-sold-shares-worth-1-188-635-according-to-a-recent-sec-filing-ce7851dfd08cf422"
+    },
+    {
+      "time": "2026-12-01T22:32:40Z",
+      "symbols": [
+        "VRTX"
+      ],
+      "headline": "Vertex Pharmaceuticals Insider Executes Stock Sale",
+      "summary": "An insider at Vertex Pharmaceuticals Incorporated sold shares valued at approximately $667,563, as disclosed in a recent SEC filing.",
+      "url": "https://www.marketscreener.com/news/vertex-pharmaceuticals-insider-sold-shares-worth-667-563-according-to-a-recent-sec-filing-ce7851dfd08dff27"
+    },
+    {
+      "time": "2026-12-01T22:31:48Z",
+      "symbols": [
+        "CDNS"
+      ],
+      "headline": "Cadence Executives to Participate in Upcoming Investor Conferences",
+      "summary": "Cadence announced that CEO Dr. Anirudh Devgan and SVP Nimish Modi will participate in investor fireside chats on December 8, 2026.",
+      "url": "https://newsfilter.io/articles/cadence-to-participate-in-upcoming-investor-conferences-d6f6d6dd184a5a5a86d91e27c3857ab6"
+    },
+    {
+      "time": "2026-12-01T22:31:47Z",
+      "symbols": [
+        "SCHW"
+      ],
+      "headline": "Charles Schwab Launches SDBA Bridge for Adviser Block Trading",
+      "summary": "Charles Schwab has introduced SDBA Bridge, a new service allowing financial advisers to execute block trades across client retirement brokerage accounts without requiring individual client passwords or PINs.",
+      "url": "https://www.prlog.org/13186614-sdba-bridge-launches-to-let-advisers-place-block-trades-across-clients-401k-403b-and-457-brokerage-windows-without-client-passwords-or-pins.html"
+    },
+    {
+      "time": "2026-12-01T22:31:47Z",
+      "symbols": [
+        "SCHW"
+      ],
+      "headline": "Charles Schwab Updates Full-Year Financial Outlook",
+      "summary": "Charles Schwab announced that it expects full-year revenue growth and net interest margin expansion to finish toward the lower end of its previously announced guidance ranges.",
+      "url": "https://www.barchart.com/story/news/9076066/is-charles-schwab-corporation-stock-underperforming-the-nasdaq"
+    },
+    {
+      "time": "2026-12-01T22:31:44Z",
+      "symbols": [
+        "CMCSA"
+      ],
+      "headline": "Comcast Expands High-Speed Internet Network in Strafford, New Hampshire",
+      "summary": "Comcast has initiated construction to provide high-speed, multi-gigabit internet services to approximately 2,200 homes and businesses in Strafford, New Hampshire.",
+      "url": "https://www.barchart.com/press-releases/9079415/reliable-high-speed-internet-from-xfinity-coming-to-strafford-new-hampshire"
+    },
+    {
+      "time": "2026-12-01T22:31:34Z",
+      "symbols": [
+        "CI"
+      ],
+      "headline": "OpenAI Launches Healthcare-Focused Computer-Use Agents with Cigna",
+      "summary": "The Cigna Group is participating in the launch of new healthcare-focused computer-use agents developed by OpenAI.",
+      "url": "https://hospitalogy.com/p/november-recap"
+    },
+    {
+      "time": "2026-12-01T21:32:14Z",
+      "symbols": [
+        "MS"
+      ],
+      "headline": "Morgan Stanley Upgrades Compass to Overweight",
+      "summary": "Morgan Stanley has upgraded its rating for Compass, Inc. from Equalweight to Overweight and increased its price target for the company's stock to $13 from $12.",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-compass-to-overweight-from-equalweight-raises-price-target-to-13-from-12-ce7851dfdf8ef627"
+    },
+    {
+      "time": "2026-12-01T21:31:58Z",
+      "symbols": [
+        "BSX"
+      ],
+      "headline": "Boston Scientific Completes $3 Billion Senior Notes Offering",
+      "summary": "Boston Scientific Corporation has completed a public offering of $3 billion in aggregate principal amount of senior notes to support its acquisition of Penumbra, Inc.",
+      "url": "https://www.prnewswire.com/news-releases/boston-scientific-announces-completion-of-3-billion-and-4-25-billion-offerings-of-senior-notes-302954536.html"
+    },
+    {
+      "time": "2026-12-01T21:31:47Z",
+      "symbols": [
+        "SO"
+      ],
+      "headline": "Alabama Power to Lower Rates in January as Regulators Extend Charge Freeze",
+      "summary": "Alabama Power, a subsidiary of Southern Company, announced a rate reduction for customers beginning in January 2027, alongside a regulatory extension of a freeze on other charges through 2028.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261201cl09807/alabama-power-rates-fall-in-january-as-psc-extends-freeze-on-other-charges-through-2028"
+    },
+    {
+      "time": "2026-12-01T21:31:45Z",
+      "symbols": [
+        "CDNS"
+      ],
+      "headline": "Cadence Launches OrCAD Xplore Design Platform",
+      "summary": "Cadence has introduced the OrCAD Xplore design platform, a new tool designed to integrate component research, PCB design, and procurement into a single workflow.",
+      "url": "https://www.tech-critter.com/cadence-orcad-xplore-design-platform-launch/"
+    },
+    {
+      "time": "2026-12-01T21:31:32Z",
+      "symbols": [
+        "LOW"
+      ],
+      "headline": "Lowe's Chief Information and AI Officer Named to 2026 CAIO 100 List",
+      "summary": "Seemantini Godbole, Lowe's Chief Information and AI Officer, has been recognized as one of the top 100 global AI leaders in the 2026 CAIO 100 list.",
+      "url": "https://www.einpresswire.com/article/960078049/100-global-ai-leaders-one-list-caio-connect-announces-the-2026-caio-100"
+    },
+    {
+      "time": "2026-12-01T21:31:32Z",
+      "symbols": [
+        "DUK"
+      ],
+      "headline": "Duke Energy Florida Issues Holiday Energy-Saving Tips",
+      "summary": "Duke Energy Florida released six energy-efficiency recommendations to help customers manage energy consumption and costs during the holiday season.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261201cl09801/duke-energy-florida-shares-6-simple-ways-to-save-energy-and-money-during-the-holidays"
+    },
+    {
+      "time": "2026-12-01T20:02:56Z",
+      "symbols": [
+        "SCHW"
+      ],
+      "headline": "Charles Schwab Foundation and Boys & Girls Clubs of America Extend Partnership",
+      "summary": "The Charles Schwab Foundation and the Boys & Girls Clubs of America have announced the continuation of their 20-year partnership aimed at enhancing financial literacy and capability for the next generation.",
+      "url": "https://ceo.ca/newsroom?id=eff033666ddd"
+    },
+    {
+      "time": "2026-12-01T20:02:26Z",
+      "symbols": [
+        "MS"
+      ],
+      "headline": "Morgan Stanley Adjusts Price Target on Dyne Therapeutics",
+      "summary": "Morgan Stanley has updated its price target for Dyne Therapeutics, increasing it from $36 to $40 while maintaining an Overweight rating.",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-dyne-therapeutics-to-40-from-36-maintains-overweight-ratin-ce7851dfdd80f72c"
+    },
+    {
+      "time": "2026-12-01T20:01:34Z",
+      "symbols": [
+        "MU"
+      ],
+      "headline": "Micron CEO Provides Market Outlook and Updates on Long-Term Supply Agreements",
+      "summary": "At the UBS Global Technology and AI Conference, Micron CEO Sanjay Mehrotra stated that memory supply is expected to remain tight through 2028 and confirmed the signing of additional long-term customer supply agreements.",
+      "url": "https://www.marketscreener.com/news/micron-ceo-still-sees-memory-crunch-lasting-through-2028-ce7851dfd18af527"
+    },
+    {
+      "time": "2026-12-02T11:31:50Z",
+      "symbols": [
+        "NKE"
+      ],
+      "headline": "RBC Capital Markets Adjusts Nike Price Target",
+      "summary": "RBC Capital Markets analyst Piral Dadhania maintained a \"Hold\" rating on Nike, Inc. while increasing the price target from $39 to $40.",
+      "url": "https://www.moomoo.com/ja/news/post/1006395279/rbc-capital-maintains-nike-nkeus-with-hold-rating-raises-target"
+    },
+    {
+      "time": "2026-12-02T13:31:50Z",
+      "symbols": [
+        "CX"
+      ],
+      "headline": "RBC Upgrades Cemex to Outperform",
+      "summary": "RBC Capital Markets upgraded Cemex from \"Sector Perform\" to \"Outperform\" and increased its price target for the company's shares.",
+      "url": "https://www.marketscreener.com/news/rbc-upgrades-cemex-to-outperform-from-sector-perform-raises-price-target-to-14-25-from-13-75-ce7851dcdd89f426"
+    },
+    {
+      "time": "2026-12-02T13:31:50Z",
+      "symbols": [
+        "PAC"
+      ],
+      "headline": "Morgan Stanley Initiates Coverage on Grupo Aeroportuario del Pac\u00edfico",
+      "summary": "Morgan Stanley has issued a 'Buy' rating for Grupo Aeroportuario del Pac\u00edfico, S.A.B. de C.V.",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/grupo-aeroportuario-del-pac-fico-s-a-b-de-c-v-erhaelt-kaufen-rating-von-morgan-stanley-ce7851dcdc8bf125"
+    },
+    {
+      "time": "2026-12-02T13:31:31Z",
+      "symbols": [
+        "AGO"
+      ],
+      "headline": "Assured Guaranty Subsidiary Closes $1 Billion Annuity Reinsurance Transaction",
+      "summary": "Assured Guaranty Ltd. announced that its subsidiary, Assured Life Reinsurance Ltd., has completed an annuity reinsurance transaction covering approximately $1 billion in multi-year guaranteed annuity liabilities from Oceanview Life and Annuity Company.",
+      "url": "https://www.businesswire.com/newsroom/industry/professional-services/insurance"
+    },
+    {
+      "time": "2026-12-02T13:03:22Z",
+      "symbols": [
+        "ABN"
+      ],
+      "headline": "Baader Raises Earnings Estimates for ABN AMRO Bank",
+      "summary": "Analyst Sylvain Perret of Baader raised earnings-per-share estimates for ABN AMRO for 2026, 2027, and 2028, citing strong third-quarter performance and improved outlooks for net interest income.",
+      "url": "https://www.moomoo.com/hans/news/post/1006428004/global-equities-roundup-market-talk"
+    },
+    {
+      "time": "2026-12-02T13:03:08Z",
+      "symbols": [
+        "RWE"
+      ],
+      "headline": "Shell Signs 15-Year Power Purchase Agreements with RWE-KKR Joint Venture",
+      "summary": "Shell has entered into 15-year power purchase agreements to source electricity from UK wind farms operated by a joint venture between RWE and KKR.",
+      "url": "https://ch.marketscreener.com/boerse-nachrichten/shell-schliesst-15-jaehrige-stromabnahmevertraege-fuer-britische-windparks-des-rwe-kkr-joint-ventures-ab-ce7851dcda8df02d"
+    },
+    {
+      "time": "2026-12-02T13:03:07Z",
+      "symbols": [
+        "KOG"
+      ],
+      "headline": "Thomas Ler\u00f8y to Depart Kongsberg Gruppen for CEO Role at Colt CZ",
+      "summary": "Thomas Ler\u00f8y, a senior executive at Kongsberg Gruppen, has been appointed as the new CEO and Chairman of Colt CZ, effective February 1, 2027.",
+      "url": "https://ch.marketscreener.com/boerse-nachrichten/colt-cz-ernennt-neuen-ceo-ce7851dcda81fe25"
+    },
+    {
+      "time": "2026-12-02T13:03:04Z",
+      "symbols": [
+        "TM"
+      ],
+      "headline": "Morningstar Upgrades Toyota Motor to Buy Rating",
+      "summary": "Morningstar has upgraded Toyota Motor Corporation from a hold to a buy rating, maintaining a price target of 4,000 yen.",
+      "url": "https://www.moomoo.com/stock/TM-US?chain_id=Name1K9-3FXPhg.1lgvuhg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FATEN-US%22%7D"
+    },
+    {
+      "time": "2026-12-02T13:02:58Z",
+      "symbols": [
+        "ASKER"
+      ],
+      "headline": "Asker Healthcare Group Acquires Carleton Medical",
+      "summary": "Asker Healthcare Group has expanded its UK presence through the acquisition of Carleton Medical.",
+      "url": "https://www.marketscreener.com/quote/stock/ASKER-HEALTHCARE-GROUP-AB-184899196/news/Asker-Healthcare-Group-Buys-UK-s-Carleton-Medical-54863014/"
+    },
+    {
+      "time": "2026-12-02T13:02:50Z",
+      "symbols": [
+        "CAMX"
+      ],
+      "headline": "Camurus to be included in the Stoxx 600 index",
+      "summary": "Camurus AB has been selected as one of five new stocks to be included in the European Stoxx 600 index, effective December 21, 2026.",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_b64811e1-ed97-4e68-b84a-e6128875f6f3"
+    },
+    {
+      "time": "2026-12-02T13:02:45Z",
+      "symbols": [
+        "FCT"
+      ],
+      "headline": "EU Approves Fincantieri's Acquisition of Next Geosolutions",
+      "summary": "The European Union has granted regulatory approval for Fincantieri to acquire Next Geosolutions, a company specializing in geoscience and engineering services.",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/eu-genehmigt-uebernahme-von-next-geosolutions-durch-fincantieri-ce7851dcdd8df625"
+    },
+    {
+      "time": "2026-12-02T13:02:37Z",
+      "symbols": [
+        "COLT"
+      ],
+      "headline": "Colt CZ Group Appoints Thomas Ler\u00f8y as New CEO and Chairman",
+      "summary": "Colt CZ Group has announced the appointment of Thomas Ler\u00f8y as its new chief executive officer and chairman, effective February 1, 2027.",
+      "url": "https://www.marketscreener.com/news/colt-cz-names-new-ceo-ce7851dcda81fe25"
+    },
+    {
+      "time": "2026-12-02T13:02:37Z",
+      "symbols": [
+        "PHVS"
+      ],
+      "headline": "Pharvaris Announces Publication of Translational Bradykinin-Challenge Model Findings",
+      "summary": "Pharvaris announced the publication of research in Frontiers in Immunology detailing the development and application of a translational bradykinin-challenge model for bradykinin-mediated angioedema.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413771/0/en/bradykinin-challenge-model-supporting-clinical-dose-selection-of-deucrictibant-published-in-frontiers-in-immunology.html"
+    },
+    {
+      "time": "2026-12-02T13:02:36Z",
+      "symbols": [
+        "DHER"
+      ],
+      "headline": "Delivery Hero to be Removed from Stoxx Europe 600 Index",
+      "summary": "Delivery Hero SE is set to be removed from the Stoxx Europe 600 index, according to an announcement from Stoxx.",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_b64811e1-ed97-4e68-b84a-e6128875f6f3"
+    },
+    {
+      "time": "2026-12-02T13:02:34Z",
+      "symbols": [
+        "TEG"
+      ],
+      "headline": "Goldman Sachs Adjusts Price Target for TAG Immobilien",
+      "summary": "Goldman Sachs has lowered its price target for TAG Immobilien AG from 14.00 Euro to 13.90 Euro while maintaining a 'Buy' rating.",
+      "url": "https://www.finanzen.ch/analyse/tag-immobilien-buy-1123961"
+    },
+    {
+      "time": "2026-12-02T13:02:33Z",
+      "symbols": [
+        "AKRBP"
+      ],
+      "headline": "Arctic Securities Adds Aker BP to Model Portfolio",
+      "summary": "Arctic Securities has included Aker BP in its model portfolio, according to a report from Finwire.",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F16_0b66aeb8-2750-4106-8e6f-55c4c6642703"
+    },
+    {
+      "time": "2026-12-02T13:02:28Z",
+      "symbols": [
+        "SHB.A"
+      ],
+      "headline": "Handelsbanken Fonder Reduces Holding in Mips",
+      "summary": "Handelsbanken Fonder has reported a reduction in its ownership stake in Mips, falling below the 5% threshold.",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F16_1e19cf6d-8ec1-4f2c-947d-b5cbc1d5c944"
+    },
+    {
+      "time": "2026-12-02T13:02:27Z",
+      "symbols": [
+        "NVO"
+      ],
+      "headline": "Espervita Therapeutics Collaborates with Novo Nordisk on EVT0185 Development",
+      "summary": "Espervita Therapeutics has announced a collaboration with Novo Nordisk to advance the development of EVT0185, a therapeutic candidate targeting MASH and liver fibrosis.",
+      "url": "https://www.moomoo.com/stock/NVO-US?chain_id=Name1K9-3FXPhg.1lgvuhg&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2FGH-US%2Fcommunity%22%7D"
+    },
+    {
+      "time": "2026-12-02T13:02:27Z",
+      "symbols": [
+        "ALL"
+      ],
+      "headline": "Barclays Adjusts Allstate Price Target to $221 From $228",
+      "summary": "Barclays has updated its price target for The Allstate Corporation, lowering it from $228 to $221.",
+      "url": "https://www.marketscreener.com/news/barclays-adjusts-allstate-price-target-to-221-from-228-ce7851dcdd81fe21"
+    },
+    {
+      "time": "2026-12-02T13:02:27Z",
+      "symbols": [
+        "NVO"
+      ],
+      "headline": "Novo Nordisk Joins TRANSFORM Project for Neurobiological Stratification",
+      "summary": "Novo Nordisk is participating in the TRANSFORM project, a five-year public-private partnership supported by the Innovative Health Initiative to improve diagnostic precision in neurodegenerative and mental health conditions.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413699/0/en/new-transform-consortium-launches-to-open-doors-to-improved-treatment-across-obesity-mental-health-and-neurodegenerative-conditions.html"
+    },
+    {
+      "time": "2026-12-02T13:02:26Z",
+      "symbols": [
+        "BOL"
+      ],
+      "headline": "EKN Issues First Raw Material Guarantee to Secure Copper Supplies for Boliden",
+      "summary": "The Swedish Export Credit Agency (EKN) has issued its first-ever raw material guarantee to support Boliden's import of copper concentrate from Canada.",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_b3c633e4-50ef-4b3f-9087-749d2fcb027e"
+    },
+    {
+      "time": "2026-12-02T13:02:26Z",
+      "symbols": [
+        "SMFG"
+      ],
+      "headline": "Morningstar Downgrades Sumitomo Mitsui Financial Group to Hold",
+      "summary": "Morningstar has downgraded its rating for Sumitomo Mitsui Financial Group from buy to hold, while maintaining a price target of 3,390 yen.",
+      "url": "https://www.moomoo.com/stock/SMFG-US?chain_id=Name1K9-3FXPhg.1lgvr10&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A107%2C%22f%22%3A%22www.moomoo.com%2Fetfs%2FJPXN-US%22%7D"
+    },
+    {
+      "time": "2026-12-02T13:02:26Z",
+      "symbols": [
+        "TRGP"
+      ],
+      "headline": "Wells Fargo Adjusts Targa Resources Price Target to $337 From $330",
+      "summary": "Wells Fargo has updated its price target for Targa Resources Corp., raising it to $337 from the previous level of $330.",
+      "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-targa-resources-price-target-to-337-from-330-ce7851dcdc88ff26"
+    },
+    {
+      "time": "2026-12-02T13:02:24Z",
+      "symbols": [
+        "6752"
+      ],
+      "headline": "Public Bank Partners with Panasonic Malaysia for Nationwide Air-Conditioning Upgrade",
+      "summary": "Public Bank Bhd has entered into a partnership with Panasonic Malaysia to replace conventional air-conditioning systems at 264 branches with over 6,000 energy-efficient inverter units.",
+      "url": "https://themalaysianreserve.com/2026/12/02/public-bank1-to-install-over-6000-panasonic-air-conditioners-at-264-branches/"
+    },
+    {
+      "time": "2026-12-02T13:02:20Z",
+      "symbols": [
+        "RIG"
+      ],
+      "headline": "SB1 Markets Adjusts Price Target for Transocean",
+      "summary": "SB1 Markets has lowered its price target for Transocean to $6 from $6.50 while maintaining a 'buy' rating.",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_0cf5650e-edcd-4859-a4e9-ccd5eb93b4d1"
+    },
+    {
+      "time": "2026-12-02T13:02:20Z",
+      "symbols": [
+        "RI"
+      ],
+      "headline": "Pernod Ricard Files Legal Challenge in India Over Bulk Scotch Release Terms",
+      "summary": "Pernod Ricard has initiated legal action in India to challenge the regulatory terms governing the release of bulk Scotch whisky imports.",
+      "url": "https://www.marketscreener.com/news/pernod-ricard-files-legal-challenge-in-india-over-bulk-scotch-release-terms-ce7851dcda8ef324"
+    },
+    {
+      "time": "2026-12-02T13:02:17Z",
+      "symbols": [
+        "BVI"
+      ],
+      "headline": "European Commission Clears Bureau Veritas' Sale of Fuel and Coal Testing Division to Triton",
+      "summary": "The European Commission has officially approved the divestiture of Bureau Veritas' fuel and coal testing business to the investment firm Triton.",
+      "url": "https://www.marketscreener.com/news/european-commission-clears-bureau-veritas-sale-of-fuel-coal-testing-division-to-triton-ce7851dcdd8ff424"
+    },
+    {
+      "time": "2026-12-02T13:02:15Z",
+      "symbols": [
+        "BZU"
+      ],
+      "headline": "Morgan Stanley Upgrades Buzzi to Overweight",
+      "summary": "Morgan Stanley has upgraded its rating on Buzzi from equal-weight to overweight, setting a target price of 55 euros per share.",
+      "url": "https://www.milanofinanza.it/news/buzzi-promossa-da-morgan-stanley-ecco-quanto-vale-il-fattore-germania-202612021119293973"
+    },
+    {
+      "time": "2026-12-02T13:02:14Z",
+      "symbols": [
+        "MCO"
+      ],
+      "headline": "Moody's Upgrades ams-Osram Ratings",
+      "summary": "Moody's Ratings upgraded the credit ratings of ams-Osram following the company's partnership with Samsung Display, with the outlook revised to stable.",
+      "url": "https://www.marketscreener.com/news/moody-s-upgrades-ams-osram-s-ratings-on-samsung-display-partnership-outlook-changed-to-stable-ce7851dcdd8af42c"
+    },
+    {
+      "time": "2026-12-02T13:02:14Z",
+      "symbols": [
+        "MCO"
+      ],
+      "headline": "Moody's Upgrades Metso Ratings",
+      "summary": "Moody's Ratings has upgraded the credit ratings of Metso, citing the company's business strength and resilience.",
+      "url": "https://www.marketscreener.com/news/moody-s-upgrades-metso-on-business-strength-resilience-ce7851dcdd81f720"
+    },
+    {
+      "time": "2026-12-02T13:02:14Z",
+      "symbols": [
+        "STB"
+      ],
+      "headline": "SEB Raises Target Price for Storebrand",
+      "summary": "SEB has increased its target price for Storebrand to 257 NOK from 218 NOK while maintaining a 'buy' rating.",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Fnibe-backar-pa-saljstampel-2026-12-02"
+    },
+    {
+      "time": "2026-12-02T13:02:14Z",
+      "symbols": [
+        "KWS"
+      ],
+      "headline": "KWS SAAT SE & Co. KGaA Dividend Approval and Ex-Dividend Date",
+      "summary": "KWS SAAT SE & Co. KGaA held its annual general meeting on December 1, 2026, where a dividend of 1.30 EUR per share was approved, representing a 4% increase over the previous year.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/sdax-papier-kws-saat-se-aktie-ueber-diese-dividende-koennen-sich-kws-saat-se-anleger-freuen-1036816106"
+    },
+    {
+      "time": "2026-12-02T13:02:14Z",
+      "symbols": [
+        "MONC"
+      ],
+      "headline": "Moncler Recognized in CDP Climate A List",
+      "summary": "Moncler has been included in the Carbon Disclosure Project's (CDP) Climate A List for the fourth consecutive year, reflecting its commitment to climate risk management and sustainability.",
+      "url": "https://www.milanofinanza.it/fashion/golden-goose-e-moncler-in-vetta-alla-classifica-di-cdp-per-la-sostenibilita-ambientale-202612021156222442"
+    },
+    {
+      "time": "2026-12-02T13:02:13Z",
+      "symbols": [
+        "CLAS.B"
+      ],
+      "headline": "Clas Ohlson Expected to Report 525 Million SEK Operating Profit",
+      "summary": "Market expectations indicate that Clas Ohlson is anticipated to report an operating profit of 525 million SEK.",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_65616715-4b8e-4b51-b499-d08ac5f01cf4"
+    },
+    {
+      "time": "2026-12-02T13:02:13Z",
+      "symbols": [
+        "TIT"
+      ],
+      "headline": "Retelit CEO Confirms Progress on Sparkle Acquisition",
+      "summary": "Retelit CEO Jorge Alvarez stated that the acquisition of TIM's subsidiary Sparkle by the Mef/Retelit consortium is proceeding well and is expected to close soon.",
+      "url": "https://it.marketscreener.com/notizie/sparkle-alvarez-retelit-su-acquisizione-tutto-bene-chiuderemo-presto-ce7851dcdb81f523"
+    },
+    {
+      "time": "2026-12-02T13:02:10Z",
+      "symbols": [
+        "SPG"
+      ],
+      "headline": "Barclays Adjusts Simon Property Group Price Target",
+      "summary": "Barclays has updated its price target for Simon Property Group, Inc. to $236 from $208.",
+      "url": "https://www.marketscreener.com/news/barclays-adjusts-simon-property-price-target-to-236-from-208-ce7851dcdd81f02c"
+    },
+    {
+      "time": "2026-12-02T13:02:10Z",
+      "symbols": [
+        "ZAL"
+      ],
+      "headline": "Zalando SE: Directors' Dealings by Anders Holch Povlsen",
+      "summary": "Zalando SE reported a share acquisition by a person closely associated with board member Anders Holch Povlsen.",
+      "url": "https://www.placera.se/pressmeddelanden/zalando-zalando-se-aktieselskabet-af-1-2-2017-buy-20261202"
+    },
+    {
+      "time": "2026-12-02T13:02:10Z",
+      "symbols": [
+        "ZAL"
+      ],
+      "headline": "Zalando SE: Management Board Share Transactions",
+      "summary": "Zalando SE management board member David Schr\u00f6der exercised virtual performance options and conducted related share transactions.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-dd-zalando-se-david-schroeder-acquisition-of-16-889-shares-through-the-exercise-of-virtual-performance-options-from-the-[plan-type]-[year]-at-the-market-price-at-the-time-of-exercising-the--1036816737"
+    },
+    {
+      "time": "2026-12-02T13:02:09Z",
+      "symbols": [
+        "AC"
+      ],
+      "headline": "Deutsche Bank Downgrades Accor to 'Hold'",
+      "summary": "Deutsche Bank has downgraded its rating on Accor shares from 'buy' to 'hold' while maintaining a price target of 55 euros.",
+      "url": "https://www.abcbourse.com/marches/l-europe-avance-l-appetit-pour-le-risque-se-maintient_706997"
+    },
+    {
+      "time": "2026-12-02T13:02:08Z",
+      "symbols": [
+        "ADYEN"
+      ],
+      "headline": "Adyen Reports $49 Billion in Payment Volume During 2026 Black Friday/Cyber Monday Weekend",
+      "summary": "Adyen announced that its platform processed $49 billion in total payment volume during the 2026 Black Friday/Cyber Monday shopping period.",
+      "url": "http://siliconalley.com/tech-news-news-from-pr-newswire/?rkey=20261201SF09624&filter=4964"
+    },
+    {
+      "time": "2026-12-02T13:02:07Z",
+      "symbols": [
+        "UQA"
+      ],
+      "headline": "UNIQA and Aktion Generationengerechtigkeit Publish EcoAustria Pension Reform Study",
+      "summary": "UNIQA Insurance Group AG co-commissioned a new study by EcoAustria that outlines potential reform options to ensure the long-term sustainability of the Austrian pension system.",
+      "url": "https://www.finanzen.at/nachrichten/aktien/apa-ots-news-uniqa-studie-zeigt-wege-zu-einem-langfristig-gerechten--1036816363"
+    },
+    {
+      "time": "2026-12-02T13:02:06Z",
+      "symbols": [
+        "E"
+      ],
+      "headline": "Eni Discovers Significant Gas Deposit in Indonesia's Kutei Basin",
+      "summary": "Eni, in partnership with Petronas, has discovered a significant gas reservoir offshore Indonesia with an estimated 700 billion cubic feet of gas initially in place.",
+      "url": "https://www.marketscreener.com/news/eni-petronas-find-significant-gas-deposit-in-indonesia-s-kutei-basin-ce7851dcdd89fe27"
+    },
+    {
+      "time": "2026-12-02T13:02:06Z",
+      "symbols": [
+        "BBVA"
+      ],
+      "headline": "JPMorgan Resumes Coverage of BBVA with 'Overweight' Rating",
+      "summary": "JPMorgan has resumed its coverage of BBVA shares with an 'Overweight' rating and a price target of 28 euros.",
+      "url": "https://www.finanzen.at/nachrichten/aktien/analyse-flash-jpmorgan-nimmt-bbva-mit-overweight-wieder-auf-ziel-28-euro-1036816469"
+    },
+    {
+      "time": "2026-12-02T13:02:03Z",
+      "symbols": [
+        "CME"
+      ],
+      "headline": "CME Group Reports Record November 2026 Average Daily Volume",
+      "summary": "CME Group announced an average daily volume (ADV) of 39.5 million contracts for November 2026, representing a 19% increase compared to the same period last year.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261202cg10342/cme-group-hits-record-november-adv-of-395-million-contracts-up-19-year-over-year"
+    },
+    {
+      "time": "2026-12-02T13:02:03Z",
+      "symbols": [
+        "SAF"
+      ],
+      "headline": "Safran Confirms Advanced Talks to Acquire Controlling Stake in Theon International",
+      "summary": "Safran is in advanced discussions to acquire a 70.11% controlling interest in night-vision and thermal-imaging manufacturer Theon International at an envisaged price of 47 euros per share.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413717/0/en/theon-confirms-that-safran-and-venetus-and-chre-are-engaged-in-advanced-discussions-on-the-possible-sale-of-a-controlling-interest-in-theon.html"
+    },
+    {
+      "time": "2026-12-02T13:02:02Z",
+      "symbols": [
+        "VOW3"
+      ],
+      "headline": "Factorial Energy Announces Joint Development Agreement with Top 10 Automaker",
+      "summary": "Factorial Energy has entered into a joint development agreement with a top 10 global automaker to advance its Solstice\u2122 all-solid-state battery platform, joining a network that includes Volkswagen Group's battery company, PowerCo.",
+      "url": "https://easternherald.com/press-release/factorial-signs-joint-development-agreement-with-top-10-global-automaker-to-advance-solstice-all-solid-state-battery-technology/"
+    },
+    {
+      "time": "2026-12-02T13:02:02Z",
+      "symbols": [
+        "CLN"
+      ],
+      "headline": "Clariant Confirms Discussions Regarding Potential Acquisition of Ashland",
+      "summary": "Clariant has officially confirmed that it is in discussions regarding a potential acquisition of specialty materials company Ashland.",
+      "url": "https://stockanalysis.com/stocks/ash/"
+    },
+    {
+      "time": "2026-12-02T13:02:02Z",
+      "symbols": [
+        "VLO"
+      ],
+      "headline": "Goldman Sachs Adjusts Valero Energy Price Target",
+      "summary": "Goldman Sachs has revised its price target for Valero Energy Corporation, lowering it from $496 to $384.",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-valero-energy-price-target-to-384-from-496-ce7851dcdc88f121"
+    }
+  ],
+  "filings": {
+    "MSFT": [
+      {
+        "form": "4",
+        "accepted": "2026-12-01T22:58:46+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). \u00c2 \u00c2 Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * Jolla Alice L. (Last) (First) (Middle) C/O MICROSOFT CORPORATION ONE MICROSOFT WAY (Street) REDMOND WASHINGTON 98052-6399 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol MICROSOFT CORP [ MSFT ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) Director 10% Owner X Officer (give title below) Other (specify below) Chief Accounting Officer 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 11/30/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Common Stock 11/30/2026 F 442.395 D $ 492.85 80,676.7146 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Explanation of Responses: Julia Stark, Attorney-in-Fact for Alice L. Jolla 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      },
+      {
+        "form": "4",
+        "accepted": "2026-12-01T22:58:21+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). \u00c2 \u00c2 Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * Coleman Amy (Last) (First) (Middle) C/O MICROSOFT CORPORATION ONE MICROSOFT WAY (Street) REDMOND WASHINGTON 98052-6399 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol MICROSOFT CORP [ MSFT ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) Director 10% Owner X Officer (give title below) Other (specify below) EVP, Chief Human Resources Off 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 11/30/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Common Stock 11/30/2026 F 449.257 D $ 492.85 50,387.1581 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Explanation of Responses: Julia Stark, Attorney-in-Fact for Amy Coleman 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      }
+    ],
+    "JNJ": [
+      {
+        "form": "8-K",
+        "accepted": "2026-12-01T21:28:21+00:00",
+        "items": "7.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/jnj-20261201.htm",
+        "excerpt": "jnj-20261201 0000200406 false 0000200406 2026-12-01 2026-12-01 0000200406 us-gaap:CommonStockMember 2026-12-01 2026-12-01 0000200406 jnj:A1.150NotesDueNovember2028Member 2026-12-01 2026-12-01 0000200406 jnj:A2.700NotesDueFebruary2029Member 2026-12-01 2026-12-01 0000200406 jnj:A3.20NotesDueJune2032Member 2026-12-01 2026-12-01 0000200406 jnj:A3.050NotesDueFebruary2033Member 2026-12-01 2026-12-01 0000200406 jnj:A1.650NotesDueMay2035Member 2026-12-01 2026-12-01 0000200406 jnj:A3.350NotesDueJune2036Member 2026-12-01 2026-12-01 0000200406 jnj:A3.350NotesDueFebruary2037Member 2026-12-01 2026-12-01 0000200406 jnj:A3.550NotesDueJune2044Member 2026-12-01 2026-12-01 0000200406 jnj:A3.600NotesDueFebruary2045Member 2026-12-01 2026-12-01 0000200406 jnj:A3.700NotesDueFebruary2055Member 2026-12-01 2026-12-01 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, DC 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of The Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 1, 2026 Johnson & Johnson (Exact name of registrant as specified in its charter) New Jersey 1-3215 22-1024240 (State or Other Jurisdiction of Incorporation) (Commission File Number) (IRS Employer Identification No.) One Johnson & Johnson Plaza , New Brunswick , New Jersey 08933 (Address of Principal Executive Offices) (Zip Code) Registrant's telephone number, including area code: 732 - 524-0400 Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 SECURITIES REGISTERED PURSUANT TO SECTION 12(b) OF THE ACT Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, Par Value $1.00 JNJ New York Stock Exchange 1.150% Notes Due November 2028 JNJ28 New York Stock Exchange 2.700% Notes due February 2029 JNJ29B New York Stock Exchange 3.200% Notes Due June 2032 JNJ32 New York Stock Exchange 3.050% Notes due February 2033 JNJ33B New York Stock Exchange 1.650% Notes Due May 2035 JNJ35 New York Stock Exchange 3.350% Notes Due June 2036 JNJ36A New York Stock Exchange 3.350% Notes due February 2037 JNJ37B New York Stock Exchange 3.550% Notes Due June 2044 JNJ44 New York Stock Exchange 3.600% Notes due February 2045 JNJ45 New York Stock Exchange 3.700% Notes due February 2055 JNJ55 New York Stock Exchange Item 7.01 Regulation FD Disclosure As previously disclosed on November 16, 2026, Johnson & Johnson (the \u201cCompany\u201d) expects its pending acquisition of Ollin Biosciences, Inc. to close before the end of fiscal year 2026, subject to applicable regulatory approvals and customary closing conditions. The transaction will be accounted for as an asset acquisition and is expected to reduce the Company\u2019s adjusted operational earnings per share (Adjusted Operational EPS) and adjusted earnings per share (Adjusted EPS) by approximately $0.90 in 2026 and $0.07 in 2027. As a result of the transaction, the Company is updating its full year 2026 guidance relative to the guidance previously issued on October 13, 2026, as set forth below: ($ in billions, except EPS) December 1, 2026 October 13, 2026 Transaction Impact Adjusted operational sales 1,2 Change vs. prior year / midpoint 6.4% - 6.8% / 6.6% Maintain Operational sales 2 / midpoint $100.5B - $100.9B / $100.7B Change vs. prior year / midpoint 6.7% - 7.1% / 6.9% Estimated reported sales 3 / midpoint $101.0B - $101.4B / $101.2B Change vs. prior year / midpoint 7.2% - 7.6% / 7.4% Adjusted pre-tax operating margin 4,5 Decrease by ~ 280 bps vs. prior year Decrease by ~ 60 bps vs. prior year Decrease 220 bps Adjusted operational EPS (diluted) 2,4 / midpoint $10.05 - $10.15 / $10.10 $10.95 - $11.05 / $11.00 Decrease $0.90 Change vs. prior year at midpoint (6.4%) 2.0% Decrease 8.4% EPS \u2013 Currency impact (dollars) $0.10 Maintain Adjusted EPS (diluted) 3,4 / midpoint $10.15 - $10.25 / $10.20 $11.05 - $11.15 / $11.10 Decrease $0.90 Change vs. prior year at midpoint (5.5%) 2.9% Decrease 8.4% 1 Non-GAAP financial measure; excludes the net impact of acquisitions and divestitures 2 Non-GAAP financial measure; excludes the impact of translational currency 3 Calculated using Euro Average Rate: October 2026 = $1.15 (illustrative purposes only) 4 Non-GAAP measure; excludes intangible amortization expense and special items 5 Sales less: COGS, SM&A and R&D expenses Note: values may have been rounded Cautionary Statement Regarding Forward-Looking Statements This Current Report on Form 8-K contains forward-looking statements regarding the potential acquisition of Ollin Biosciences, Inc. and its expected effect on the financial results of Johnson & Johnson. The reader is cautioned not to rely on these forward-looking statements. These statements are based on current expectations of future events. If underlying assumptions prove inaccurate or known or unknown risks or uncertainties materialize, actual results could vary materially from our current expectations and projections. A further list and description of these risks, uncertainties and o"
+      }
+    ],
+    "WMT": [
+      {
+        "form": "4",
+        "accepted": "2026-12-01T21:34:14+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/104169/000178119826000010/xslF345X06/wk-form4_1796160851.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). X Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * Kumar Suresh (Last) (First) (Middle) 1 CUSTOMER DRIVE (Street) BENTONVILLE ARKANSAS 72716 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol Walmart Inc. [ WMT ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) Director 10% Owner X Officer (give title below) Other (specify below) Chief Technology Officer 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 11/27/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Common 11/27/2026 S 33,268 (1) D $ 131.86 1,598,955.13 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Explanation of Responses: 1. This sale was executed pursuant to a Rule 10b5-1 plan that was entered into by the Reporting Person during an open trading window and disclosed by the Issuer on Form 8-K on March 27, 2026. Remarks: /s/ Mary Marshall, by power of attorney 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      }
+    ],
+    "ADBE": [
+      {
+        "form": "4",
+        "accepted": "2026-12-01T22:07:07+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/796343/000158480526000003/xslF345X06/wk-form4_1796162824.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). \u00c2 \u00c2 Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * Chakravarthy Anil (Last) (First) (Middle) ADOBE INC. 345 PARK AVENUE (Street) SAN JOSE CALIFORNIA 95110 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol ADOBE INC. [ ADBE ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) Director 10% Owner X Officer (give title below) Other (specify below) President and CEO 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 11/27/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Performance Shares (1) 11/27/2026 A 83,689 (1) (1) Common Stock 83,689 $ 0 83,689 D Explanation of Responses: 1. Each performance share represents a contingent right to receive one share of common stock, which may be earned with a payout percentage ranging from 0-300% based on the achievement of certain performance metrics based on the Issuer's stock price. The award will be eligible to vest, to the extent earned, in installments of 50%, 25%, and 25%, in each case, at the end of the Issuer's fiscal years 2029, 2030 and 2031. Remarks: /s/ Jillian Forusz, as attorney-in-fact 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      }
+    ],
+    "LIN": [
+      {
+        "form": "8-K",
+        "accepted": "2026-12-01T21:06:00+00:00",
+        "items": "1.01,2.03,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/d127082d8k.htm",
+        "excerpt": "8-K false 0001707925 GU21 6HT 0001707925 2026-12-01 2026-12-01 0001707925 dei:OtherAddressMember 2026-12-01 2026-12-01 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 DATE OF REPORT (Date of earliest event reported): December 1, 2026 Linde plc (Exact name of registrant as specified in its charter) Ireland 001-38730 98-1448883 (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 10 Riverview Dr. Danbury , Connecticut United States 06810 Forge 43 Church Street West Woking, Surrey GU21 6HT United Kingdom (Address of principal executive offices) (Zip Code) + 44 1483 242200 (Registrant\u2019s telephone numbers, including area code) (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Ordinary shares (\u20ac0.001 nominal value per share) LIN The Nasdaq Stock Market LLC Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 1.01. Entry into a Material Definitive Agreement. Five Year Credit Agreement On December 1, 2026, Linde plc (the \u201cCompany\u201d) and certain of its subsidiaries entered into an amended and restated unsecured five-year revolving credit agreement (the \u201cFive Year Credit Agreement\u201d) with Bank of America, N.A., as administrative agent, and a syndicate of banking institutions as lenders. The Five Year Credit Agreement amends and restates in its entirety the Company\u2019s existing unsecured five-year revolving credit agreement, dated as of December 7, 2022, among the Company, the other borrowers party thereto, the guarantors party thereto, Bank of America, N.A., as administrative agent, and each lender from time to time party thereto. The initial borrowers under the Five Year Credit Agreement are the Company, Linde Inc., Linde GmbH and Linde Finance B.V. Additional subsidiaries of the Company may become borrowers under the Five Year Credit Agreement, subject to satisfaction of customary conditions. The Company fully and unconditionally guarantees all obligations of the subsidiary borrowers under the Five Year Credit Agreement. Linde Inc. and Linde GmbH also fully and conditionally guarantee all obligations of the Company under the Five Year Credit Agreement. Under certain circumstances, certain other subsidiaries of the Company may become subsidiary guarantors under the Five Year Credit Agreement. The Five Year Credit Agreement provides for total commitments of $5,000,000,000, which may be increased to up to $6,500,000,000 subject to receipt of additional commitments and satisfaction of customary conditions. The Five Year Credit Agreement is available for general corporate purposes of the Company and its subsidiaries. Revolving loans may be borrowed in U.S. Dollars, Pounds Sterling, Euros and other currencies agreed to by the administrative agent and the lenders. The Five Year Credit Agreement also includes commitments for swingline loans of up to $200,000,000 (for U.S. Dollar-denominated swingline loans) and \u20ac100,000,000 (for Euro-denominated swingline loans) and for letters of credit, letters of indemnity and bank guarantees in approved currencies of up to $600,000,000. Any usage of the commitments for swingline loans, letters of credit, letters of indemnity and bank guarantees will reduce availability for revolving loans. The commitments under the Five Year Credit Agreement will expire on December 1, 2031. The Company has the option to request two one-year extensions of the expiration date. Any such extension will be subject to approval by the extending lenders. Any revolving loans and swingline loans outstanding under the Five Year Credit Agreement will bear interest based on SOFR, EURIBOR, SONIA or the base rate, as applicable, plus, in each case, an interest margin that is subject to a ratings-based pricing grid. Commitment fees and other customary fees will be payable in connection with the Five Year Credit Agreement. The Five Year Credit Agreement contains customary representations and warranties, conditions to credit extension, affirmative covenants, negative covenants and events of default. The Five Year Credit Agreement does not contain a financial maintenance covenant. As of the date of this report, the Five Year Credit Agreement has no usage outstanding. 364-Day Credit Agreement On December 1, 2026, Linde plc (the \u201cCompany\u201d) and certain of its subsidiaries entered into an unsecured 364-day revolving credit agreement (the \u201c364-Day Credit Agreement\u201d and, together with the Five Year Credit Agreement, the \u201cCredit Agreements\u201d) with Bank of America, N.A., as administrative agent, and a syndicate of banking institutions as lenders. The 364-Day Credit Agreement replaces in its entirety the Company\u2019s existing unsecured 364-day revolving credit agreement, dated as of December"
+      }
+    ],
+    "PFE": [
+      {
+        "form": "4",
+        "accepted": "2026-12-01T21:51:37+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000122520826009250/xslF345X06/doc4.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). \u00c2 \u00c2 Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * BOURLA ALBERT (Last) (First) (Middle) 66 HUDSON BOULEVARD EAST ATTN: CORPORATE SECRETARY (Street) NEW YORK NEW YORK 10001-2192 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol PFIZER INC [ PFE ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) X Director 10% Owner X Officer (give title below) Other (specify below) Chairman & CEO 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 11/30/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Phantom Stock Units SSP (1) 11/30/2026 A 21 (2) (2) Common Stock 21 $ 28.59 796,010 D Explanation of Responses: 1. Each unit represents one phantom share of common stock. 2. These units, which were acquired pursuant to the Pfizer Inc. Nonfunded Deferred Compensation and Supplemental Savings Plan, are settled in cash following the reporting person's separation from service and may be transferred by the reporting person into an alternative investment account at any time. /s/ Shanice A. Reid, by power of atty., for Albert Bourla 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      }
+    ],
+    "GS": [
+      {
+        "form": "4",
+        "accepted": "2026-12-01T21:03:26+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/886982/000191038826000018/xslF345X06/wk-form4_1796159003.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). \u00c2 \u00c2 Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * LESLIE ERICKA T (Last) (First) (Middle) C/O GOLDMAN SACHS & CO. LLC 200 WEST STREET (Street) NEW YORK NEW YORK 10282 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol GOLDMAN SACHS GROUP INC [ GS ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) Director 10% Owner X Officer (give title below) Other (specify below) Chief Administrative Officer 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 11/27/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Common Stock, par value $0.01 per share 11/27/2026 S 279 D $ 812.28 (1) 10,181 D Common Stock, par value $0.01 per share 11/27/2026 S 21 D $ 812.88 (2) 10,160 D Common Stock, par value $0.01 per share 40 I See footnote (3) Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Explanation of Responses: 1. Reflects a weighted average sale price of $812.28 per share, at prices ranging from $811.87 to $812.73 per share. The Reporting Person will provide, upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate price. 2. Reflects a weighted average sale price of $812.88 per share, at prices ranging from $812.88 to $812.89 per share. The Reporting Person will provide, upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate price. 3. Held through trusts, the sole trustee of which is the Reporting Person's partner and the sole beneficiaries of which are immediate family members of the Reporting Person. The Reporting Person disclaims beneficial ownership of these shares. Remarks: /s/ Jamie A. Greenberg, Attorney-in-fact 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      }
+    ],
+    "CMCSA": [
+      {
+        "form": "4",
+        "accepted": "2026-12-01T21:10:03+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1166691/000122520826009245/xslF345X06/doc4.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). \u00c2 \u00c2 Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * Murdock Daniel C. (Last) (First) (Middle) ONE COMCAST CENTER (Street) PHILADELPHIA PENNSYLVANIA 19103 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol COMCAST CORP [ CMCSA ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) Director 10% Owner X Officer (give title below) Other (specify below) EVP & Chief Accounting Officer 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 11/29/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Class A Common Stock 11/29/2026 M 1,609 A $ 0.0000 64,874.5357 D Class A Common Stock 11/29/2026 F 739 D $ 26.08 64,135.5357 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Restricted Stock Units $ 0.0000 (1) 11/29/2026 M 1,609 (2) (2) Class A Common Stock 1,609 $ 0.0000 46,681 D Explanation of Responses: 1. Each restricted stock unit represents a contingent right to receive one share of Class A Common Stock. 2. These restricted stock units vest on the transaction date. Elizabeth Wideman, Attorney-in-fact 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      }
+    ],
+    "VRTX": [
+      {
+        "form": "4",
+        "accepted": "2026-12-01T21:13:29+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000303/xslF345X06/wk-form4_1796159607.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). X Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * Garber Alan M (Last) (First) (Middle) C/O VERTEX PHARMACEUTICALS INCORPORATED 50 NORTHERN AVENUE (Street) BOSTON MASSACHUSETTS 02210 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol VERTEX PHARMACEUTICALS INC / MA [ VRTX ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) X Director 10% Owner Officer (give title below) Other (specify below) 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 11/27/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Common Stock 11/27/2026 M 5,320 A $ 125.11 12,664 D Common Stock 11/27/2026 S (1) 1,291 D $ 517.09 11,373 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Stock Option (Right to Buy) $ 125.11 11/27/2026 M 5,320 (2) 05/31/2027 Common Stock 5,320 $ 0 0 D Explanation of Responses: 1. Transaction made pursuant to Dr. Garber's company approved trading plan under Rule 10b5-1, which was entered into on 8/27/2026. 2. Fully vested. Remarks: /s/ Christiana Stevenson, Attorney-in-Fact 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      }
+    ],
+    "SCHW": [
+      {
+        "form": "4",
+        "accepted": "2026-12-02T00:21:19+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/316709/000187997426000020/xslF345X06/wk-form4_1796170876.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). X Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * Hathi Neesha (Last) (First) (Middle) 3000 SCHWAB WAY (Street) WESTLAKE TEXAS 76262 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol SCHWAB CHARLES CORP [ SCHW ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) Director 10% Owner X Officer (give title below) Other (specify below) MD, Head Wealth Adv, Bnk, Tst 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 12/01/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Common Stock 12/01/2026 M 5,000 A $ 64.1 0 (1) D Common Stock 12/01/2026 S (2) 5,000 D $ 94.4277 (3) 5,770 (1) I by Trust Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Nonqualified Stock Option (right to buy) $ 64.1 12/01/2026 M 5,000 03/01/2021 (4) 03/01/2031 Common Stock 5,000 $ 0 63,246 D Explanation of Responses: 1. Reflects the contribution of 5,000 shares received upon exercise of the option to a trust. 2. The sales reported in this Form 4 were affected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 29, 2026. 3. This transaction was executed in multiple trades at prices ranging from $94.13 to $94.74. The price reported reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was affected. 4. The option was granted under the company's 2013 Stock Incentive Plan and vested in four equal annual installments beginning on the first anniversary of the grant date. Remarks: /s/ P. Blake Allen, Attorney-in-fact 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      }
+    ],
+    "BSX": [
+      {
+        "form": "8-K",
+        "accepted": "2026-12-01T21:18:57+00:00",
+        "items": "8.01,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/bsx-20261201.htm",
+        "excerpt": "bsx-20261201 0000885725 false 0000885725 2026-12-01 2026-12-01 0000885725 us-gaap:CommonStockMember 2026-12-01 2026-12-01 0000885725 bsx:SeniorNotedue2027Member 2026-12-01 2026-12-01 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 _____________________________________________________________________ FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 _____________________________________________________________________ Date of Report (Date of earliest event reported): December 1, 2026 BOSTON SCIENTIFIC CORPORATION (Exact name of registrant as specified in its charter) Delaware 1-11083 04-2695240 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 300 Boston Scientific Way , Marlborough , Massachusetts 01752-1234 (Address of principal executive offices) (Zip Code) ( 508 ) 683-4000 (Registrant's telephone number, including area code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Common Stock, $0.01 par value per share BSX New York Stock Exchange 0.625% Senior Notes due 2027 BSX27 New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 8.01 Other Events On December 1, 2026, Boston Scientific Corporation (the \u201cCompany\u201d) completed the previously announced offering of $3,000,000,000 aggregate principal amount of the Company\u2019s U.S. dollar-denominated senior notes (the \u201cUSD Offering\u201d), consisting of $1,000,000,000 in aggregate principal amount of 5.375% Senior Notes due 2029, $750,000,000 in aggregate principal amount of 5.500% Senior Notes due 2031, $750,000,000 in aggregate principal amount of 5.750% Senior Notes due 2033 and $500,000,000 in aggregate principal amount of 5.875% Senior Notes due 2036 (collectively, the \u201cUSD Notes\u201d). In addition, on December 1, 2026, American Medical Systems Europe B.V. (\u201cAMS Europe\u201d), an indirect wholly owned finance subsidiary of the Company, completed the previously announced offering of \u20ac4,250,000,000 aggregate principal amount of AMS Europe\u2019s euro-denominated senior notes (together with the USD Offering, the \u201cOfferings\u201d), consisting of \u20ac500,000,000 in aggregate principal amount of Floating Rate Notes due 2028 (the \u201cFloating Rate Notes\u201d), \u20ac500,000,000 in aggregate principal amount of 3.875% Senior Notes due 2028, \u20ac750,000,000 in aggregate principal amount of 4.125% Senior Notes due 2030, \u20ac750,000,000 in aggregate principal amount of 4.500% Senior Notes due 2034, \u20ac1,000,000,000 in aggregate principal amount of 4.750% Senior Notes due 2038 and \u20ac750,000,000 in aggregate principal amount of 5.125% Senior Notes due 2046 (collectively with the Floating Rate Notes, the \u201cEuro Notes\u201d and, together with the USD Notes, the \u201cNotes\u201d). The Euro Notes are fully and unconditionally guaranteed by the Company. The Notes were issued pursuant to the shelf registration statement on Form S-3 of the Company and AMS Europe (File No. 333-285032). The net proceeds from the offerings of the USD Notes and the Euro Notes, after deducting the underwriting discounts and estimated offering expenses payable by the Company, were approximately $2.97 billion and \u20ac4.21 billion, respectively. The Company intends to use the net proceeds from the Offerings, together with short-term borrowings and/or borrowings under its credit agreement(s) and cash on hand, to finance the cash consideration payable in connection with the Company\u2019s previously announced acquisition of Penumbra, Inc. (\u201cPenumbra\u201d) and to pay related fees and expenses and, to the extent that the net proceeds from the offerings of the Notes are not used for such purposes, for general corporate purposes, which may include, among other things, short term investments, reduction of short term debt, funding of working capital and potential future acquisitions. On January 14, 2026, the Company entered into an agreement and plan of merger (as such agreement may be amended, modified or supplemented, or any provision thereof waived, the \u201cMerger Agreement\u201d) to acquire Penumbra for a combination of cash and shares of common stock of the Company (the \u201cPenumbra Acquisition\u201d). The Offerings were not conditioned upon the completion of the Penumbra Acquisition, which, if completed, will occur subsequent to the closing of the Offerings. However, if (i) the Penumbra Acquisition is not completed on or before the later of (x) January 14, 2027 (as such date may be extended in accordance with the Merger Agreement to no later than January 14, 2028) and (y) if applicable, the date that is five business days after any later date to which the Company and Penumbra may agree to extend the \u201cOutside Date\u201d in the Merger Agreement as notified to the trustee under the Indenture (as defined below) and, if applicable, the paying agent or (ii) the Company or AMS Europe, as applicable, notify the trustee under the Indenture and, if appl"
+      }
+    ],
+    "REGN": [
+      {
+        "form": "4",
+        "accepted": "2026-12-01T21:21:48+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/872589/000122547126000008/xslF345X06/edgardoc.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). \u00c2 \u00c2 Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * SING GEORGE L (Last) (First) (Middle) 777 OLD SAW MILL RIVER ROAD (Street) TARRYTOWN NEW YORK 10591 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol REGENERON PHARMACEUTICALS, INC. [ REGN ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) X Director 10% Owner Officer (give title below) Other (specify below) 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 11/27/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Common Stock 11/27/2026 S 1,150 D $ 990.5 (1) 21,997 D Common Stock 11/27/2026 S 50 D $ 991.2 (2) 21,947 D Common Stock 750 I by Spouse Common Stock 400 I by Spouse/Cust Son Common Stock 1,000 I by Trust for Son Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Explanation of Responses: 1. Represents volume-weighted average price of sales of 1,150 shares of Company stock on November 27, 2026 at prices ranging from $990.06 to $990.96. Upon request by the Commission staff, the Company, or a security holder of the Company, the reporting person will provide full information regarding the number of shares sold by the reporting person on November 27, 2026 at each separate price. 2. Represents volume-weighted average price of sales of 50 shares of Company stock on November 27, 2026 at prices ranging from $991.20 to $991.22. Upon request by the Commission staff, the Company, or a security holder of the Company, the reporting person will provide full information regarding the number of shares sold by the reporting person on November 27, 2026 at each separate price. /s/ George L. Sing 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      }
+    ],
+    "PLD": [
+      {
+        "form": "4",
+        "accepted": "2026-12-02T00:00:04+00:00",
+        "items": "",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045609/000119312526484014/xslF345X06/ownership.xml",
+        "excerpt": "SEC FORM 4 SEC Form 4 FORM 4 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP Filed pursuant to Section 16(a) of the Securities Exchange Act of 1934 or Section 30(h) of the Investment Company Act of 1940 OMB APPROVAL OMB Number: 3235-0287 Estimated average burden hours per response: 0.5 \u00c2 \u00c2 Check this box if no longer subject to Section 16. Form 4 or Form 5 obligations may continue. See Instruction 1(b). \u00c2 \u00c2 Check this box to indicate that a transaction was made pursuant to a contract, instruction or written plan for the purchase or sale of equity securities of the issuer that is intended to satisfy the affirmative defense conditions of Rule 10b5-1(c). See Instruction 10. 1. Name and Address of Reporting Person * Burns Trisha (Last) (First) (Middle) PIER 1, BAY 1 (Street) SAN FRANCISCO CALIFORNIA 94111 (City) (State) (Zip) UNITED STATES (Country) 2. Issuer Name and Ticker or Trading Symbol Prologis, Inc. [ PLD ] 5. Relationship of Reporting Person(s) to Issuer (Check all applicable) Director 10% Owner X Officer (give title below) Other (specify below) Chief Accounting Officer 2a. Foreign Trading Symbol 3. Date of Earliest Transaction (Month/Day/Year) 11/28/2026 6. Individual or Joint/Group Filing (Check Applicable Line) X Form filed by One Reporting Person Form filed by More than One Reporting Person 4. If Amendment, Date of Original Filed (Month/Day/Year) Table I - Non-Derivative Securities Acquired, Disposed of, or Beneficially Owned 1. Title of Security (Instr. 3) 2. Transaction Date (Month/Day/Year) 2A. Deemed Execution Date, if any (Month/Day/Year) 3. Transaction Code (Instr. 8) 4. Securities Acquired (A) or Disposed Of (D) (Instr. 3, 4 and 5) 5. Amount of Securities Beneficially Owned Following Reported Transaction(s) (Instr. 3 and 4) 6. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 7. Nature of Indirect Beneficial Ownership (Instr. 4) Code V Amount (A) or (D) Price Common Stock (1) 11/28/2026 11/28/2026 M 413 A $ 0.00 (2) 3,923 D Common Stock 11/28/2026 11/28/2026 F 121 D $ 126.95 3,802 D Table II - Derivative Securities Acquired, Disposed of, or Beneficially Owned (e.g., puts, calls, warrants, options, convertible securities) 1. Title of Derivative Security (Instr. 3) 2. Conversion or Exercise Price of Derivative Security 3. Transaction Date (Month/Day/Year) 3A. Deemed Execution Date, if any (Month/Day/Year) 4. Transaction Code (Instr. 8) 5. Number of Derivative Securities Acquired (A) or Disposed of (D) (Instr. 3, 4 and 5) 6. Date Exercisable and Expiration Date (Month/Day/Year) 7. Title and Amount of Securities Underlying Derivative Security (Instr. 3 and 4) 8. Price of Derivative Security (Instr. 5) 9. Number of derivative Securities Beneficially Owned Following Reported Transaction(s) (Instr. 4) 10. Ownership Form: Direct (D) or Indirect (I) (Instr. 4) 11. Nature of Indirect Beneficial Ownership (Instr. 4) Code V (A) (D) Date Exercisable Expiration Date Title Amount or Number of Shares Restricted Stock Units $ 0.00 11/28/2026 11/28/2026 M 413 (2) (2) Common Stock 413 $ 0.00 (2) 1,931 (3) D Explanation of Responses: 1. Conversion of 25% of Restricted stock unit (RSU) grant following vest on November 28, 2026. The RSUs convert into Prologis Common Stock upon vesting on a 1-for-1 basis. RSUs have no exercise price or expiration date. 2. Restricted stock units (RSUs) convert into common stock on a 1-for-1 basis. RSUs have no exercise price or expiration date. 3. Includes 752 RSUs granted on January 18, 2022 with vesting on January 1, 2029 and 1,179 RSUs granted on January 17, 2023 with vesting on January 1, 2030. /s/ Barbara Gunnufson, Attorney-In-Fact for Trisha L Burns 12/01/2026 ** Signature of Reporting Person Date Reminder: Report on a separate line for each class of securities beneficially owned directly or indirectly. * If the form is filed by more than one reporting person, see Instruction 4 (b)(v). ** Intentional misstatements or omissions of facts constitute Federal Criminal Violations See 18 U.S.C. 1001 and 15 U.S.C. 78ff(a). Note: File three copies of this Form, one of which must be manually signed. If space is insufficient, see Instruction 6 for procedure. Persons who respond to the collection of information contained in this form are not required to respond unless the form displays a currently valid OMB Number. * Form 4: SEC 1474 (03-26)"
+      }
+    ]
+  }
+}
