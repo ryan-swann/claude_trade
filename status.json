@@ -1,16 +1,16 @@
 {
-  "last_tick": "2026-12-02T15:16:03.948588+00:00",
+  "last_tick": "2026-12-02T15:18:03.684753+00:00",
   "market_open": true,
-  "equity": 98671.77,
-  "day_pl": -101.59,
-  "day_pl_pct": -0.001,
+  "equity": 98691.47,
+  "day_pl": -81.89,
+  "day_pl_pct": -0.0008,
   "positions": [
     {
       "symbol": "AMGN",
       "side": "long",
       "qty": "39",
       "avg_entry_price": "484",
-      "unrealized_pl": "8.58",
+      "unrealized_pl": "28.275",
       "asset_class": "us_equity"
     },
     {
