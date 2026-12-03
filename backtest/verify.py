@@ -32,6 +32,10 @@ def journal_buys(journal_dir=None):
     return out
 
 
+class CacheGap(RuntimeError):
+    """The cached bars stop before a live buy: the replay can't see what live saw. Not a strategy miss."""
+
+
 def check(buys=None, C=None, tolerance_ticks=1):
     """Returns (matched, total, misses). Uses current settings unless C is given."""
     buys = journal_buys() if buys is None else buys
@@ -43,6 +47,10 @@ def check(buys=None, C=None, tolerance_ticks=1):
         a = t.floor("5min") - pd.Timedelta(minutes=5 * tolerance_ticks)
         e = t.floor("5min") + pd.Timedelta(minutes=5 * (tolerance_ticks + 1))
         m1 = data.load(sym, a - pd.Timedelta(days=3), e + pd.Timedelta(hours=1))
+        if m1.empty or m1.index.max() < t.floor("5min") - pd.Timedelta(minutes=15):
+            last = m1.index.max() if len(m1) else None
+            raise CacheGap(f"cached {sym} bars end at {last}, before the live buy at {t}: refresh the cache "
+                           "(python -m backtest.data download)")
         c = replay.precompute(sym, m1, a, e, C, spreads.get(sym))
         if c.ok.any():
             matched += 1
