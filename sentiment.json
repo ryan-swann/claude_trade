@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-03T14:05:39.970279+00:00",
+  "updated": "2026-12-03T19:03:31.473923+00:00",
   "symbols": {
-    "INV": {
-      "bias": "short",
-      "score": 0.8,
-      "reason": "Chapter 11 filing for Innventure and two subsidiaries, with a court-supervised sale process.",
-      "source": "https://www.globenewswire.com/news-release/2026/12/02/3414292/0/en/innventure-inc-commences-voluntary-chapter-11-cases-to-conduct-court-supervised-sale-process.html",
-      "headline": "Innventure, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceedings",
+    "HRB": {
+      "bias": "long",
+      "score": 0.7,
+      "reason": "New $1.5B buyback authorization and raised FY2027 adjusted EPS outlook.",
+      "source": "https://www.finanzen.ch/nachrichten/aktien/h&r-block-reveals-new-$1-5-bln-share-repurchase-authorization-raises-fy27-adj-eps-outlook-1036821808",
+      "headline": "H&R Block Announces New $1.5 Billion Share Repurchase Program and Raises Fiscal 2027 EPS Outlook",
       "via": "news-fast",
-      "expires": "2026-12-03T15:35:39.970279+00:00"
+      "expires": "2026-12-03T20:33:31.473923+00:00"
     }
   }
 }
