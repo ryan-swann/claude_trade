@@ -279,3 +279,4 @@
 {"seen_at": "2026-12-03T14:08:16.986313+00:00", "stage": "scored", "id": "n135801646", "symbol": "HCTI", "bias": "short", "score": 0.4, "reason": "Delisted from Nasdaq to OTC after continued-listing request denied; negative, but likely already priced in.", "headline": "Healthcare Triangle, Inc. Delisted from Nasdaq to OTC", "created_at": "2026-12-03T14:05:39Z", "src": "alpaca-news"}
 {"seen_at": "2026-12-03T14:18:01.328600+00:00", "stage": "new", "id": "eber=0002048951-26-000058", "symbols": ["TMSWW"], "headline": "8-K - Teamshares Inc (0002048951) (Filer)", "created_at": "2026-12-03T09:16:16-05:00", "src": "edgar-8k"}
 {"seen_at": "2026-12-03T14:30:16.409796+00:00", "stage": "expired", "symbol": "INV", "id": "n135800414"}
+{"seen_at": "2026-12-03T14:31:16.999238+00:00", "stage": "new", "id": "eber=0001840425-26-000030", "symbols": ["OSRHW"], "headline": "8-K - OSR Health, Inc. (0001840425) (Filer)", "created_at": "2026-12-03T09:30:08-05:00", "src": "edgar-8k"}
