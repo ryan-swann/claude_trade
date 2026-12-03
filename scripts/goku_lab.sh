@@ -11,7 +11,9 @@ flock -n 7 || { echo "$(date -Is) lab $1 still running" >> logs/lab.log; exit 0;
 PY=.venv/bin/python
 commit() {
   exec 6>/tmp/claude_trade_git.lock; flock 6
-  for p in lab/strategies lablog journal; do [ -e "$p" ] && git add "$p"; done
+  # Only the lab's own journal files: crypto-tick commits the rest (including journal/*-lab-trades.jsonl),
+  # and CI fails a "lab night/shadow" commit that touches anything else.
+  for p in lab/strategies lablog journal/*-lab.md journal/*-lab.json; do [ -e "$p" ] && git add "$p"; done
   git diff --cached --quiet || { git commit -qm "lab $1: $(TZ=America/New_York date +%F\ %H:%M)" && git push -q; } >> logs/lab.log 2>&1
   flock -u 6
 }
@@ -38,6 +40,8 @@ timeout 90m claude -p "Today is $(TZ=America/New_York date +%F) (New York). $(ca
   --model "${LAB_MODEL:-claude-sonnet-5-5}" --allowedTools "$ALLOW" --disallowedTools "$DENY" >> logs/lab.log 2>&1
 # Code takes over: revert anything the agent touched outside its scope, then gate and report.
 $PY -m lab guard --loop >> logs/lab.log 2>&1
+# evaluate: restore parked submissions, auto-submit trial-worthy leftovers, gate, review live strategies
+# (trial ones on their real paper fills), and write lablog/allocations.json for crypto-tick's lab orders.
 $PY -m lab evaluate >> logs/lab.log 2>&1
 $PY -m lab recap >> logs/lab.log 2>&1
 commit night

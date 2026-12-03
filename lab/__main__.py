@@ -45,14 +45,15 @@ elif a.cmd == "brief":
 elif a.cmd == "evaluate":
     from .guard import check_protected
     from .ledger import Ledger
-    from .loop import discard_unsubmitted, evaluate_submitted, results_tsv, review_live, write_allocations
+    from .loop import (auto_submit, discard_unsubmitted, evaluate_submitted, results_tsv, review_live,
+                       write_allocations)
     problems = check_protected()
     if problems:  # never promote anything while a limit is loosened
         show({"refused": problems})
         sys.exit(2)
     led = Ledger()
-    show({"submitted": evaluate_submitted(led), "live": review_live(led), "discarded": discard_unsubmitted(led),
-          "allocations": write_allocations(led)})
+    show({"auto": auto_submit(led), "submitted": evaluate_submitted(led), "live": review_live(led),
+          "discarded": discard_unsubmitted(led), "allocations": write_allocations(led)})
     results_tsv(led)
 elif a.cmd == "shadow-tick":
     from .loop import shadow_tick

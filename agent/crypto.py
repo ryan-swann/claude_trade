@@ -193,15 +193,19 @@ def crypto_day_pl(rows, positions):
     return realized + unreal
 
 
-def size_crypto(*, account, positions, entries_today, price, C, day_pl):
-    """Return (qty, reason). qty == 0 means rejected."""
+def size_crypto(*, account, positions, entries_today, price, C, day_pl, lab_owned=()):
+    """Return (qty, reason). qty == 0 means rejected.
+
+    Lab-owned coins (agent/lab_trader.py) don't use up the sleeve's position slots, but their value
+    counts toward the 10% crypto cap like everything else.
+    """
     equity = float(account["equity"])
     cash_bp = float(account.get("non_marginable_buying_power") or account.get("cash") or 0)
     held = [p for p in positions if is_crypto_position(p)]
     exposure = sum(abs(float(p.get("market_value") or 0)) for p in held)
     if not C["crypto_enabled"]:
         return 0, "crypto disabled"
-    if len(held) >= C["crypto_max_positions"]:
+    if len([p for p in held if pair(p["symbol"]) not in lab_owned]) >= C["crypto_max_positions"]:
         return 0, "max crypto positions reached"
     if entries_today >= C["crypto_max_entries_per_day"]:
         return 0, "daily crypto entry limit reached"
@@ -380,7 +384,8 @@ def write_status(api, account, positions, C, note=""):
         held = [p for p in positions if is_crypto_position(p)]
         eq = float(account["equity"])
         exposure = sum(abs(float(p.get("market_value") or 0)) for p in held)
-        day_pl = crypto_day_pl(journal_rows(), positions)
+        from . import lab_trader
+        day_pl = crypto_day_pl(journal_rows(), positions) + lab_trader.realized_today()
         st = {"last_tick": datetime.now(timezone.utc).isoformat(), "equity": eq,
               "exposure": round(exposure, 2), "exposure_pct": round(exposure / eq, 4) if eq else 0,
               "cap_pct": MAX_ALLOC_PCT, "day_pl": round(day_pl, 2),
@@ -393,6 +398,7 @@ def write_status(api, account, positions, C, note=""):
 
 
 def tick(dry_run=False):
+    from . import lab_trader
     from .alpaca import Alpaca
     from .trader import order_lock
     api = Alpaca()
@@ -402,14 +408,21 @@ def tick(dry_run=False):
     try:
         with order_lock():
             _tick(api, C, account, positions, dry_run)
+            try:   # strategy-lab plugins (trial / paper / promoted); never lets a lab error stop the sleeve
+                lab_trader.tick(api, C, dry_run)
+            except Exception as e:
+                print(f"[lab] tick failed: {type(e).__name__}: {e}")
+                lab_trader.journal({"action": "error", "result": f"{type(e).__name__}: {str(e)[:300]}"})
     finally:
         write_status(api, api.account(), api.positions(), C)
 
 
 def _tick(api, C, account, positions, dry_run):
+    from . import lab_trader
     now = datetime.now(timezone.utc)
     held = [p for p in positions if is_crypto_position(p)]
     orders = agent_orders(api)
+    lab_owned = lab_trader.lab_symbols(orders, held)   # managed by lab_trader, not by the sleeve
     open_orders = _open_agent_orders(api)
     calls = load_news_calls(now)
     news_cache = load_news_cache()
@@ -424,6 +437,8 @@ def _tick(api, C, account, positions, dry_run):
     exited = set()
     for p in held:
         sym = pair(p["symbol"])
+        if sym in lab_owned:
+            continue
         bid = (q.get(sym) or (0, 0))[0] or float(p.get("current_price") or 0)
         buys = [o for o in orders if pair(o["symbol"]) == sym and o["side"] == "buy" and o.get("filled_at")]
         opened_at = _ts(max(o["filled_at"] for o in buys)) if buys else None
@@ -446,12 +461,12 @@ def _tick(api, C, account, positions, dry_run):
         positions = api.positions()
         held = [p for p in positions if is_crypto_position(p)]
         open_orders = _open_agent_orders(api)
-    ensure_stops(api, C, held, open_orders, dry_run)
+    ensure_stops(api, C, [p for p in held if pair(p["symbol"]) not in lab_owned], open_orders, dry_run)
 
     # 2. Entries.
     rows = journal_rows()
     entries_today = sum(1 for r in rows if r.get("action") == "buy" and r.get("result") == "submitted")
-    day_pl = crypto_day_pl(rows, positions)
+    day_pl = crypto_day_pl(rows, positions) + lab_trader.realized_today()   # the loss limit covers lab fills too
     held_syms = {pair(p["symbol"]) for p in held}
     recent_exit = {}
     for o in orders:
@@ -491,7 +506,7 @@ def _tick(api, C, account, positions, dry_run):
             _journal_once(entry, rows)
             continue
         qty, reason = size_crypto(account=account, positions=positions, entries_today=entries_today,
-                                  price=ask, C=C, day_pl=day_pl)
+                                  price=ask, C=C, day_pl=day_pl, lab_owned=lab_owned)
         if not qty:
             entry["result"] = f"rejected: {reason}"
             _journal_once(entry, rows)

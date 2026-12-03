@@ -81,5 +81,7 @@ never double-trade with goku).
 An agent proposes 1-3 crypto strategy plugins a night (`LAB.md`); code backtests them with costs,
 walk-forward folds, a random-entry baseline and a deflated Sharpe that rises with every idea tried,
 then runs a once-only locked holdout. Survivors go to shadow (signals only), then paper, then
-promotion, and are retired when the edge fades. Everything is logged in `lablog/research.jsonl`
+promotion, and are retired when the edge fades. Ideas that miss the strict bar but pass a basic screen
+get a **trial**: small real paper orders (1% of equity each, inside the crypto caps) placed by `crypto-tick`,
+judged on their real fills. Stop lab orders with `"lab_orders_enabled": false` in `params.json`. Everything is logged in `lablog/research.jsonl`
 (hash-chained, append-only). See [`docs/lab.md`](docs/lab.md).
