@@ -1,36 +1,11 @@
 {
-  "last_tick": "2026-12-03T20:48:04.544312+00:00",
+  "last_tick": "2026-12-03T20:58:02.763749+00:00",
   "market_open": true,
-  "equity": 99427.09,
-  "day_pl": 828.63,
+  "equity": 99427.07,
+  "day_pl": 828.61,
   "day_pl_pct": 0.0084,
-  "positions": [
-    {
-      "symbol": "COST",
-      "side": "long",
-      "qty": "16",
-      "avg_entry_price": "1102.79",
-      "unrealized_pl": "-93.2",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "CRWD",
-      "side": "long",
-      "qty": "71",
-      "avg_entry_price": "274.041408",
-      "unrealized_pl": "-130.739968",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "TXN",
-      "side": "long",
-      "qty": "67",
-      "avg_entry_price": "289.78",
-      "unrealized_pl": "230.48",
-      "asset_class": "us_equity"
-    }
-  ],
-  "stock_positions": 3,
+  "positions": [],
+  "stock_positions": 0,
   "crypto_positions": 0,
   "note": ""
 }
