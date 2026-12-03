@@ -1,8 +1,8 @@
 {
-  "last_tick": "2026-12-03T16:32:05.247641+00:00",
+  "last_tick": "2026-12-03T16:34:05.323292+00:00",
   "market_open": true,
-  "equity": 98764.28,
-  "day_pl": 165.82,
+  "equity": 98765.88,
+  "day_pl": 167.42,
   "day_pl_pct": 0.0017,
   "positions": [
     {
@@ -10,7 +10,7 @@
       "side": "long",
       "qty": "16",
       "avg_entry_price": "1102.79",
-      "unrealized_pl": "-84.16",
+      "unrealized_pl": "-87.6112",
       "asset_class": "us_equity"
     },
     {
@@ -18,7 +18,7 @@
       "side": "long",
       "qty": "113",
       "avg_entry_price": "172.96",
-      "unrealized_pl": "150.29",
+      "unrealized_pl": "165.545",
       "asset_class": "us_equity"
     },
     {
@@ -26,7 +26,7 @@
       "side": "long",
       "qty": "71",
       "avg_entry_price": "274.041408",
-      "unrealized_pl": "-238.659968",
+      "unrealized_pl": "-229.429968",
       "asset_class": "us_equity"
     },
     {
@@ -34,7 +34,7 @@
       "side": "long",
       "qty": "67",
       "avg_entry_price": "289.78",
-      "unrealized_pl": "338.35",
+      "unrealized_pl": "318.92",
       "asset_class": "us_equity"
     }
   ],
