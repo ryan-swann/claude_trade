@@ -7,3 +7,5 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-01T07:01:05Z	forced_selling_rebound_1h	5ddc25129859f844	409	0.00779	0.609	0.005	discard	v1: reimplement selloff reversal (24h fall > 2.5 daily sd), 6/10 bracket, 72h
 2026-12-01T07:01:15Z	forced_selling_rebound_1h	325a7e0c2993b85b	175	0.00696	0.525	0.015	discard	v2: only falls that start above the 30d mean (crowded longs)
 2026-12-02T07:01:10Z	selloff_rebound_1h	393b8cd0712e3a08	444	0.00002	0.013	0.005	discard	v1: 24h fall > 2.5 daily sd, 3/6 bracket, 48h; rebuild of file-missing selloff_reversal_1h
+2026-12-03T07:00:58Z	volume_climax_flush_1h	d10ba4295840ac59	937	-0.00481	0.000	0.378	discard	v1: 1h fall >3sd on >3x volume, 4/6 bracket, 48h
+2026-12-03T07:01:11Z	steady_grind_momentum_4h	bb79db27b92ced3f	399	-0.00727	0.000	0.806	discard	v1: 14d efficiency ratio crosses above 0.2, 6/12 bracket, 72h
