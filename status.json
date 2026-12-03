@@ -1,11 +1,20 @@
 {
-  "last_tick": "2026-12-03T14:50:04.999427+00:00",
+  "last_tick": "2026-12-03T14:52:04.174233+00:00",
   "market_open": true,
-  "equity": 98598.46,
-  "day_pl": 0.0,
+  "equity": 98600.7,
+  "day_pl": 2.24,
   "day_pl_pct": 0.0,
-  "positions": [],
-  "stock_positions": 0,
+  "positions": [
+    {
+      "symbol": "COST",
+      "side": "long",
+      "qty": "16",
+      "avg_entry_price": "1102.79",
+      "unrealized_pl": "2.24",
+      "asset_class": "us_equity"
+    }
+  ],
+  "stock_positions": 1,
   "crypto_positions": 0,
   "note": ""
 }
