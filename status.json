@@ -1,20 +1,28 @@
 {
-  "last_tick": "2026-12-04T16:00:08.669573+00:00",
+  "last_tick": "2026-12-04T16:02:03.635501+00:00",
   "market_open": true,
-  "equity": 99745.31,
-  "day_pl": 319.84,
-  "day_pl_pct": 0.0032,
+  "equity": 99848.4,
+  "day_pl": 422.93,
+  "day_pl_pct": 0.0043,
   "positions": [
     {
       "symbol": "AVGO",
       "side": "short",
       "qty": "-62",
       "avg_entry_price": "319.28871",
-      "unrealized_pl": "320.46002",
+      "unrealized_pl": "375.02002",
+      "asset_class": "us_equity"
+    },
+    {
+      "symbol": "ORCL",
+      "side": "short",
+      "qty": "-201",
+      "avg_entry_price": "98.748358",
+      "unrealized_pl": "47.909958",
       "asset_class": "us_equity"
     }
   ],
-  "stock_positions": 1,
+  "stock_positions": 2,
   "crypto_positions": 0,
   "note": ""
 }
