@@ -1,44 +1,11 @@
 {
-  "last_tick": "2026-12-03T16:14:04.785211+00:00",
+  "last_tick": "2026-12-04T20:58:03.721112+00:00",
   "market_open": true,
-  "equity": 98807.38,
-  "day_pl": 208.92,
-  "day_pl_pct": 0.0021,
-  "positions": [
-    {
-      "symbol": "COST",
-      "side": "long",
-      "qty": "16",
-      "avg_entry_price": "1102.79",
-      "unrealized_pl": "-72.96",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "CRM",
-      "side": "long",
-      "qty": "113",
-      "avg_entry_price": "172.96",
-      "unrealized_pl": "137.295",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "CRWD",
-      "side": "long",
-      "qty": "71",
-      "avg_entry_price": "274.041408",
-      "unrealized_pl": "-191.089968",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "TXN",
-      "side": "long",
-      "qty": "67",
-      "avg_entry_price": "289.78",
-      "unrealized_pl": "335.67",
-      "asset_class": "us_equity"
-    }
-  ],
-  "stock_positions": 4,
+  "equity": 99854.31,
+  "day_pl": 428.84,
+  "day_pl_pct": 0.0043,
+  "positions": [],
+  "stock_positions": 0,
   "crypto_positions": 0,
   "note": ""
 }

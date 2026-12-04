@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-03T14:05:39.970279+00:00",
+  "updated": "2026-12-04T14:05:43.115522+00:00",
   "symbols": {
-    "INV": {
+    "CABO": {
       "bias": "short",
-      "score": 0.8,
-      "reason": "Chapter 11 filing for Innventure and two subsidiaries, with a court-supervised sale process.",
-      "source": "https://www.globenewswire.com/news-release/2026/12/02/3414292/0/en/innventure-inc-commences-voluntary-chapter-11-cases-to-conduct-court-supervised-sale-process.html",
-      "headline": "Innventure, Inc. Commences Voluntary Chapter 11 Bankruptcy Proceedings",
+      "score": 0.75,
+      "reason": "Preparing for possible Chapter 11 filing amid debt maturities and blocked Mega Broadband acquisition",
+      "source": "https://qz.com/cable-one-bankruptcy-preparations-mega-broadband-120326",
+      "headline": "Cable One Prepares for Potential Chapter 11 Filing Amid Legal and Debt Challenges",
       "via": "news-fast",
-      "expires": "2026-12-03T15:35:39.970279+00:00"
+      "expires": "2026-12-04T15:35:43.115522+00:00"
     }
   }
 }
