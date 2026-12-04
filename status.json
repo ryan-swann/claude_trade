@@ -1,16 +1,16 @@
 {
-  "last_tick": "2026-12-04T15:22:03.807855+00:00",
+  "last_tick": "2026-12-04T15:24:03.721735+00:00",
   "market_open": true,
-  "equity": 99758.02,
-  "day_pl": 332.55,
-  "day_pl_pct": 0.0033,
+  "equity": 99809.17,
+  "day_pl": 383.7,
+  "day_pl_pct": 0.0039,
   "positions": [
     {
       "symbol": "AVGO",
       "side": "short",
       "qty": "-62",
       "avg_entry_price": "319.28871",
-      "unrealized_pl": "332.55002",
+      "unrealized_pl": "383.70002",
       "asset_class": "us_equity"
     }
   ],
