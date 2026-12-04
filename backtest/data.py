@@ -86,17 +86,32 @@ def months(start, end):
         m += 1
 
 
+SETTLE = pd.Timedelta(minutes=15)      # a month file is final once written this long after the month ended
+
+
+def is_final(path, m):
+    """True if the cached file for month `m` was written after the month ended, so it holds every bar.
+
+    A file saved while its month was still running is partial. It must not count as a finished month
+    later, or the gap stays in the cache for good (a CI cache restored from Nov 29 kept Nov 30 out of
+    the replay, which then "missed" two live buys). File times survive actions/cache (tar keeps them).
+    """
+    if not path.exists():
+        return False
+    written = pd.Timestamp(path.stat().st_mtime, unit="s", tz="UTC")
+    return written >= (m + 1).start_time.tz_localize("UTC") + SETTLE
+
+
 def download(symbols=SYMBOLS, start=FIRST, end=None, timeframe="1Min", workers=4, refresh_current=True):
-    """Fill the cache month by month. Finished months already on disk are skipped."""
+    """Fill the cache month by month. Months already on disk are skipped only if fetched after they ended."""
     end = end or datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    now_m = pd.Timestamp.now(tz="UTC").tz_localize(None).to_period("M")
     jobs = []
     for sym in symbols:
         d = sym_dir(sym, timeframe)
         d.mkdir(parents=True, exist_ok=True)
         for m in months(start, end):
             path = d / f"{m}.parquet"
-            if path.exists() and not (refresh_current and m >= now_m):
+            if path.exists() and (is_final(path, m) or not refresh_current):
                 continue
             jobs.append((sym, m, path))
 
@@ -116,13 +131,19 @@ def download(symbols=SYMBOLS, start=FIRST, end=None, timeframe="1Min", workers=4
     return len(jobs)
 
 
+def _utc(x):
+    """UTC Timestamp from a naive or tz-aware value (pandas 3 refuses tz= on an aware one)."""
+    t = pd.Timestamp(x)
+    return t.tz_localize("UTC") if t.tzinfo is None else t.tz_convert("UTC")
+
+
 def load(symbol, start=None, end=None, timeframe="1Min"):
     d = sym_dir(symbol, timeframe)
     files = sorted(d.glob("*.parquet"))
     if start:
-        files = [f for f in files if f.stem >= str(pd.Timestamp(start).to_period("M"))]
+        files = [f for f in files if f.stem >= _utc(start).strftime("%Y-%m")]
     if end:
-        files = [f for f in files if f.stem <= str(pd.Timestamp(end).to_period("M"))]
+        files = [f for f in files if f.stem <= _utc(end).strftime("%Y-%m")]
     if not files:
         raise FileNotFoundError(f"no cached bars for {symbol} in {d}; run `python -m backtest.data download`")
     parts = [x for x in (pd.read_parquet(f) for f in files) if len(x)]
@@ -132,9 +153,9 @@ def load(symbol, start=None, end=None, timeframe="1Min"):
     df = pd.concat(parts).astype(float).sort_index()
     df = df[~df.index.duplicated()]
     if start:
-        df = df[df.index >= pd.Timestamp(start, tz="UTC")]
+        df = df[df.index >= _utc(start)]
     if end:
-        df = df[df.index < pd.Timestamp(end, tz="UTC")]
+        df = df[df.index < _utc(end)]
     return df
 
 

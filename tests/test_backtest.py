@@ -151,3 +151,35 @@ def test_replay_matches_live_journal():
     except FileNotFoundError:
         pytest.skip("no cached bars (python -m backtest.data download)")
     assert m / n >= 0.9, misses[:5]
+
+
+def test_partial_month_in_cache_is_refetched(tmp_path, monkeypatch):
+    """A month saved while it was still running must be fetched again later, not kept as finished."""
+    import os
+    from backtest import data
+    monkeypatch.setenv("BACKTEST_DATA_DIR", str(tmp_path))
+    d = data.sym_dir("ETH/USD")
+    d.mkdir(parents=True)
+    m = pd.Period("2025-11", "M")
+    partial, final = d / "2025-11.parquet", d / "2025-10.parquet"
+    for p, written in ((partial, "2025-11-29T16:27Z"), (final, "2025-11-01T00:30Z")):
+        minute_bars(days=1, start=written[:10]).to_parquet(p)
+        ts = pd.Timestamp(written).timestamp()
+        os.utime(p, (ts, ts))
+    assert not data.is_final(partial, m) and data.is_final(final, m - 1)
+    fetched = []
+    monkeypatch.setattr(data, "fetch", lambda sym, a, b, tf: fetched.append(a[:7]) or minute_bars(days=1, start=a[:10]))
+    data.download(["ETH/USD"], start="2025-10-01", end="2025-11-30", workers=1)
+    assert fetched == ["2025-11"]
+
+
+def test_verify_flags_cache_gap_instead_of_a_miss(tmp_path, monkeypatch):
+    """Bars that stop before a live buy are a data problem, reported as such, not a strategy mismatch."""
+    from backtest import data
+    monkeypatch.setenv("BACKTEST_DATA_DIR", str(tmp_path))
+    d = data.sym_dir("ETH/USD")
+    d.mkdir(parents=True)
+    minute_bars(days=3, start="2025-03-01").to_parquet(d / "2025-03.parquet")
+    buy = {"symbol": "ETH/USD", "time": "2025-03-05T02:41:03+00:00", "action": "buy", "result": "submitted"}
+    with pytest.raises(verify.CacheGap):
+        verify.check([buy], C=C)
