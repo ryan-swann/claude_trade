@@ -71,3 +71,37 @@ def bracket_prices(price, side, P=None):
     if side == "short":
         return round(price * (1 - tp), 2), round(price * (1 + sl), 2)
     return round(price * (1 + tp), 2), round(price * (1 - sl), 2)
+
+
+def lock_params(P=None):
+    """Profit-lock settings from params.json, clamped here (tunable, but never loose)."""
+    P = P or config.P
+
+    def clamp(v, lo, hi):
+        return min(max(float(v), lo), hi)
+    return {"on": bool(P.get("profit_lock", True)),
+            "be_pct": clamp(P.get("lock_be_pct", 0.01), 0.003, 0.05),
+            "trail_start_pct": clamp(P.get("lock_trail_start_pct", 0.015), 0.003, 0.08),
+            "trail_pct": clamp(P.get("lock_trail_pct", 0.01), 0.002, 0.05)}
+
+
+def locked_stop(side, entry, best, stop, L):
+    """Tightened stop for an open trade, or None to leave it.
+
+    side is "buy" (long) or "short"; best is the most favourable price since the fill.
+    Once the trade has been up be_pct, the stop moves to breakeven; once up trail_start_pct,
+    it trails trail_pct behind the best price. It only ever tightens.
+    """
+    if not L["on"] or not entry or not best:
+        return None
+    gain = (best - entry) / entry if side == "buy" else (entry - best) / entry
+    if gain < L["be_pct"]:
+        return None
+    new = entry
+    if gain >= L["trail_start_pct"]:
+        trail = best * (1 - L["trail_pct"]) if side == "buy" else best * (1 + L["trail_pct"])
+        new = max(new, trail) if side == "buy" else min(new, trail)
+    new = round(new, 2)
+    if stop and ((side == "buy" and new <= stop) or (side == "short" and new >= stop)):
+        return None
+    return new

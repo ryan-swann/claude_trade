@@ -8,7 +8,8 @@ from zoneinfo import ZoneInfo
 from . import config
 from .alpaca import Alpaca
 from .newsfilter import blocking_news, headline_rows, symbol_news
-from .risk import bracket_prices, entries_allowed, load_universe, should_flatten, size_entry
+from .risk import (bracket_prices, entries_allowed, load_universe, lock_params, locked_stop, should_flatten,
+                   size_entry)
 from .strategy import features, signal
 
 ET = ZoneInfo(config.TZ)
@@ -330,6 +331,72 @@ def news_exits(api, dry_run=False):
                  "headlines": headline_rows([bad]), "dry_run": dry_run})
 
 
+def profit_locks(api, dry_run=False):
+    """Move bracket stops to breakeven, then trail them, once a trade has been in profit.
+
+    Review of 2026-11-27..12-03: TXN and CRWD were up 2.7% and 1.6% and closed at +0.8% and -0.5%.
+    Replaying a breakeven-at-+1% / trail-1%-from-+1.5% lock on those trades turned -$118 into +$216.
+    """
+    L = lock_params(config.P)
+    if not L["on"]:
+        return
+    held = {p["symbol"]: p for p in api.positions() if not _is_crypto(p)}
+    if not held:
+        return
+    brackets = {}
+    for o in _todays_agent_orders(api):
+        if o["symbol"] in held and o.get("filled_at") and o.get("order_class") == "bracket":
+            brackets[o["symbol"]] = o
+    if not brackets:
+        return
+    start = min(o["filled_at"] for o in brackets.values())
+    try:
+        bars = api.bars(list(brackets), "1Min", start)
+    except RuntimeError as e:
+        print(f"profit lock bars failed: {e}")
+        bars = {}
+    for sym, o in brackets.items():
+        p = held[sym]
+        side = "buy" if p.get("side") == "long" else "short"
+        stop_leg = next((g for g in o.get("legs") or [] if g.get("type") in ("stop", "stop_limit")
+                         and g["status"] in ("new", "accepted", "held", "pending_new")), None)
+        if not stop_leg:
+            continue
+        entry = float(o.get("filled_avg_price") or p.get("avg_entry_price") or 0)
+        last = float(p.get("current_price") or 0)
+        since = [b for b in bars.get(sym, []) if b["t"] >= o["filled_at"][:16]]
+        prices = [last] + [b["h"] if side == "buy" else b["l"] for b in since]
+        prices = [x for x in prices if x]
+        if not prices:
+            continue
+        best = max(prices) if side == "buy" else min(prices)
+        stop = float(stop_leg.get("stop_price") or 0)
+        new = locked_stop(side, entry, best, stop, L)
+        if new is None:
+            continue
+        crossed = bool(last) and ((side == "buy" and last <= new) or (side == "short" and last >= new))
+        result = f"stop {stop} -> {new} (entry {entry}, best {best})"
+        if not dry_run:
+            try:
+                if crossed:
+                    for leg in o.get("legs") or []:
+                        if leg["status"] in ("new", "accepted", "held", "pending_new"):
+                            try:
+                                api.cancel_order(leg["id"])
+                            except RuntimeError:
+                                pass
+                    api.close_position(sym)
+                    result = f"closed at lock {new} (last {last}, entry {entry}, best {best})"
+                else:
+                    api.trade("PATCH", f"/v2/orders/{stop_leg['id']}", json={"stop_price": str(new)})
+            except RuntimeError as e:
+                print(f"profit lock {sym} failed: {e}")
+                continue
+        journal({"symbol": sym, "action": "exit" if crossed else "lock", "kind": "profit-lock",
+                 "result": result, "dry_run": dry_run})
+        print(f"[lock] {sym}: {result}")
+
+
 def _tick(api, clock, dry_run=False):
     P = config.P
     if not clock.get("is_open"):
@@ -347,6 +414,10 @@ def _tick(api, clock, dry_run=False):
                  "dry_run": dry_run})
     time_stops(api, dry_run)
     news_exits(api, dry_run)
+    try:
+        profit_locks(api, dry_run)
+    except Exception as e:  # never let the lock block exits or entries
+        print(f"profit lock error: {e}")
     cancel_stale_entries(api, dry_run)
     ok, why = entries_allowed(clock, P)
     if not ok:
