@@ -9,3 +9,6 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-02T07:01:10Z	selloff_rebound_1h	393b8cd0712e3a08	444	0.00002	0.013	0.005	discard	v1: 24h fall > 2.5 daily sd, 3/6 bracket, 48h; rebuild of file-missing selloff_reversal_1h
 2026-12-03T07:00:58Z	volume_climax_flush_1h	d10ba4295840ac59	937	-0.00481	0.000	0.378	discard	v1: 1h fall >3sd on >3x volume, 4/6 bracket, 48h
 2026-12-03T07:01:11Z	steady_grind_momentum_4h	bb79db27b92ced3f	399	-0.00727	0.000	0.806	discard	v1: 14d efficiency ratio crosses above 0.2, 6/12 bracket, 72h
+2026-12-04T07:01:00Z	weekend_dislocation_1h	cde314868dedb560	114	-0.00631	0.002	0.642	discard	v1: weekend fall >1 two-day sd, enter Monday 00:00 UTC, 6/8 bracket, 72h
+2026-12-04T07:01:13Z	uptrend_pullback_4h	dc25fc9a348d4b3d	152	0.00388	0.079	0.040	discard	v1: 3d fall >2sd starting above 90d mean, 6/12 bracket, 72h
+2026-12-04T07:01:24Z	quiet_range_breakout_4h	ef312b3dd48f3ee6	286	-0.00393	0.000	0.403	discard	v1: 7d high breakout only after 7d vol <0.7x 90d vol, 4/12 bracket, 72h; fixes weekly_high_trend by requiring compression
