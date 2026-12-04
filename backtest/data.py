@@ -116,13 +116,18 @@ def download(symbols=SYMBOLS, start=FIRST, end=None, timeframe="1Min", workers=4
     return len(jobs)
 
 
+def _utc(ts):
+    ts = pd.Timestamp(ts)
+    return ts.tz_localize("UTC") if ts.tzinfo is None else ts.tz_convert("UTC")
+
+
 def load(symbol, start=None, end=None, timeframe="1Min"):
     d = sym_dir(symbol, timeframe)
     files = sorted(d.glob("*.parquet"))
     if start:
-        files = [f for f in files if f.stem >= str(pd.Timestamp(start).to_period("M"))]
+        files = [f for f in files if f.stem >= str(_utc(start).tz_localize(None).to_period("M"))]
     if end:
-        files = [f for f in files if f.stem <= str(pd.Timestamp(end).to_period("M"))]
+        files = [f for f in files if f.stem <= str(_utc(end).tz_localize(None).to_period("M"))]
     if not files:
         raise FileNotFoundError(f"no cached bars for {symbol} in {d}; run `python -m backtest.data download`")
     parts = [x for x in (pd.read_parquet(f) for f in files) if len(x)]
@@ -132,9 +137,9 @@ def load(symbol, start=None, end=None, timeframe="1Min"):
     df = pd.concat(parts).astype(float).sort_index()
     df = df[~df.index.duplicated()]
     if start:
-        df = df[df.index >= pd.Timestamp(start, tz="UTC")]
+        df = df[df.index >= _utc(start)]
     if end:
-        df = df[df.index < pd.Timestamp(end, tz="UTC")]
+        df = df[df.index < _utc(end)]
     return df
 
 
