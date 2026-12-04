@@ -148,3 +148,17 @@ def test_news_freshness():
     assert w.fresh({"created_at": (now - timedelta(minutes=2)).isoformat()})
     assert not w.fresh({"created_at": (now - timedelta(days=2)).isoformat()})
     assert not w.fresh({"created_at": "garbage"})
+
+
+def test_locked_stop():
+    from agent.risk import lock_params, locked_stop
+    L = lock_params({"profit_lock": True, "lock_be_pct": 0.01, "lock_trail_start_pct": 0.015, "lock_trail_pct": 0.01})
+    assert locked_stop("buy", 100, 100.5, 98, L) is None            # not up enough yet
+    assert locked_stop("buy", 100, 101.2, 98, L) == 100              # breakeven
+    assert locked_stop("buy", 100, 103, 98, L) == 101.97             # trailing 1% behind the high
+    assert locked_stop("buy", 100, 103, 102, L) is None              # never loosens
+    assert locked_stop("short", 100, 98.8, 102, L) == 100
+    assert locked_stop("short", 100, 97, 102, L) == 97.97
+    assert locked_stop("short", 100, 97, 97.5, L) is None
+    assert locked_stop("buy", 100, 103, 98, {**L, "on": False}) is None
+    assert lock_params({"lock_trail_pct": 0.5})["trail_pct"] == 0.05  # clamped
