@@ -121,7 +121,7 @@ Stock caps per strategy: trial 4%, paper 6%, promoted 10% of equity (two positio
 - Both run in their own git worktree (`~/Projects/claude_trade_lab`) and push lab commits to main, so the
   loop guard never sees the journal files that ticks and the news watcher write in the main checkout.
 - Every 15 minutes: `goku_lab.sh shadow` in the main checkout fetches crypto and stock bars and logs
-  signals. All research runs share the daily budget in `lab/limits.py` (12 backtests, 3 submissions).
+  signals. All research runs share the daily budget in `lab/limits.py` (48 backtests, 8 submissions).
 
 ## Why the trial lane
 In its first week (Nov 29 to Dec 3) the lab tried 10 versions and nothing went live:

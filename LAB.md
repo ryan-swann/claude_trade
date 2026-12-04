@@ -35,14 +35,14 @@ This file is the "research org code": humans edit it to change how research is d
 Nothing else. Edits anywhere else are reverted automatically and logged as violations in the recap.
 
 ## Tonight's targets
-- Use at least 6 of the 12 backtests, unless you have submitted 3 strategies before that.
+- Nightly run: use at least 6 backtests, unless you have submitted 3 strategies before that. The day's budget (48 backtests, 8 submissions) is shared with the hourly runs.
 - Test at least 2 different idea families (see below). If last night's ideas were all one family (the
   brief's history shows it), lead with a different one tonight.
 - Submit every version you'd be willing to see traded with 1% of the paper account: anything that
   passes the trial screen is a candidate. Don't hold back a decent idea because it misses the deflated
   Sharpe bar; that's what the trial lane is for.
 - Code backstops you: after your run, any strategy file you left in `lab/strategies/` unsubmitted is
-  backtested and, if it passes the trial screen, auto-submitted (best first, within tonight's quota of 3).
+  backtested and, if it passes the trial screen, auto-submitted (best first, within the day's quota).
   So delete nothing you'd trade, and leave nothing you wouldn't.
 
 ## Stocks and crypto
