@@ -292,3 +292,149 @@ def test_reconcile_resting_lab_stop(lab_env):
     lab_trader.tick(api, CB, now=LNOW, bars_fn=lambda syms, tf: {})
     ex = [r for r in lab_trader.all_rows() if r["action"] == "exit"]
     assert len(ex) == 1 and ex[0]["strategy"] == "always_on" and ex[0]["pl"] < 0
+
+
+# ---- stock plugins
+
+STOCK = '''
+import pandas as pd
+from lab.plugin import Strategy
+
+
+class Plugin(Strategy):
+    name = "{name}"
+    asset = "stock"
+    side = "{side}"
+    hypothesis = "Test stock plugin that always wants in, used to check the session rules and short math."
+    source = "tests"
+    timeframe = "5Min"
+    symbols = ("AAPL",)
+    stop_pct, tp_pct, max_hold_bars = 0.01, 0.02, 70
+
+    def entries(self, df):
+        return pd.Series(True, index=df.index)
+'''
+
+
+def stock_bars(days=3, drift=0.0):
+    idx = []
+    for d in pd.bdate_range("2026-03-02", periods=days):
+        idx += list(pd.date_range(pd.Timestamp(d.date()).tz_localize("America/New_York") + pd.Timedelta(hours=9, minutes=30),
+                                  periods=78, freq="5min"))
+    idx = pd.DatetimeIndex(idx).tz_convert("UTC")
+    import numpy as np
+    c = pd.Series(100.0 * (1 + drift) ** np.arange(len(idx)), index=idx)
+    df = pd.DataFrame({"o": c.shift(1).fillna(100.0), "h": c * 1.0005, "l": c * 0.9995, "c": c, "v": 1000.0})
+    from lab import data
+    return data.with_session(df)
+
+
+def test_stock_plugin_validation(lab_dirs):
+    sd, _ = lab_dirs
+    (sd / "st_long.py").write_text(STOCK.format(name="st_long", side="long"))
+    s, _ = plugin.load("st_long")
+    assert s.asset == "stock" and s.symbols == ("AAPL",)
+    (sd / "st_bad.py").write_text(STOCK.format(name="st_bad", side="long").replace('("AAPL",)', '("ZZZZ",)')
+                                  .replace(", 70", ", 500"))
+    with pytest.raises(plugin.PluginError) as e:
+        plugin.load("st_bad")
+    assert "universe" in str(e.value) and "session" in str(e.value)
+    crypto_short = GOOD.format(name="cr_short", extra="").replace('timeframe = "15Min"', 'timeframe = "15Min"\n    side = "short"')
+    (sd / "cr_short.py").write_text(crypto_short)
+    with pytest.raises(plugin.PluginError):
+        plugin.load("cr_short")
+
+
+def test_stock_engine_respects_session_and_closes_by_eod(lab_dirs):
+    from lab import engine
+    sd, _ = lab_dirs
+    (sd / "st_long.py").write_text(STOCK.format(name="st_long", side="long"))
+    s, _ = plugin.load("st_long")
+    df = stock_bars(3)
+    tr = engine.run(s, {"AAPL": df}, df.index[0], df.index[-1] + timedelta(minutes=5))
+    assert tr
+    for t in tr:
+        a = pd.Timestamp(t.entry_time).tz_convert("America/New_York")
+        b = pd.Timestamp(t.exit_time).tz_convert("America/New_York")
+        assert a.date() == b.date()                                    # never held overnight
+        assert (9, 35) <= (a.hour, a.minute) < (15, 30)
+        assert (b.hour, b.minute) <= (15, 40)
+    assert {t.exit_reason for t in tr} <= {"stop", "target", "eod", "time", "window end"}
+    assert any(t.exit_reason == "eod" for t in tr)
+    assert t.net_ret == pytest.approx(engine.net(t.entry_px, t.exit_px, 0.0005))
+
+
+def test_stock_short_profits_when_price_falls(lab_dirs):
+    from lab import engine
+    sd, _ = lab_dirs
+    (sd / "st_short.py").write_text(STOCK.format(name="st_short", side="short"))
+    s, _ = plugin.load("st_short")
+    df = stock_bars(2, drift=-0.0005)
+    tr = engine.run(s, {"AAPL": df}, df.index[0], df.index[-1] + timedelta(minutes=5))
+    assert tr and all(t.net_ret > 0 for t in tr if t.exit_reason == "target")
+    assert any(t.exit_reason == "target" for t in tr)
+    t = tr[0]
+    assert t.net_ret == pytest.approx((t.entry_px * 0.9995 - t.exit_px * 1.0005) / t.entry_px)
+    base = engine.random_baseline(s, {"AAPL": df}, df.index[0], df.index[-1], tr, 5, 1)
+    assert len(base) == 5
+
+
+def test_allocations_split_by_asset():
+    from lab import stock_limits as SL
+    rows = []
+    class FakeLedger:
+        def rows(self):
+            return rows
+    for i, asset in enumerate(["stock", "stock", "crypto"]):
+        rows.append({"event": "submit", "strategy": f"s{i}", "hash": str(i), "ts": f"2026-11-0{i + 1}T00:00:00Z", "asset": asset})
+        rows.append({"event": "stage", "strategy": f"s{i}", "hash": str(i), "from": "submitted", "to": "trial",
+                     "ts": f"2026-11-0{i + 1}T01:00:00Z"})
+    a = loop.allocations(FakeLedger())["strategies"]
+    assert a["s0"]["asset"] == "stock" and a["s0"]["cap_pct"] == SL.STOCK_STAGE_CAP_PCT["trial"]
+    assert a["s2"]["asset"] == "crypto" and a["s2"]["cap_pct"] == T.TRIAL_CAP_PCT
+
+
+class StockApi(FakeAlpaca):
+    def clock(self):
+        return {"is_open": True, "timestamp": "2026-03-03T11:02:00-05:00", "next_close": "2026-03-03T16:00:00-05:00"}
+
+    def asset(self, s):
+        return {"tradable": True, "shortable": True, "easy_to_borrow": True}
+
+    def latest_trades(self, syms):
+        return {s: 100.0 for s in syms}
+
+
+def test_stock_lab_enters_through_trader_with_small_size(lab_env, monkeypatch):
+    from agent import trader
+    tmp, _ = lab_env
+    (tmp / "strategies" / "st_long.py").write_text(STOCK.format(name="st_long", side="long"))
+    _, h = plugin.load("st_long")
+    (tmp / "allocations.json").write_text(json.dumps({"live_orders": True, "strategies": {
+        "st_long": {"stage": "trial", "cap_pct": 0.04, "hash": h, "asset": "stock"}}}))
+    monkeypatch.setattr(trader, "symbol_news", lambda api, syms, hours=12: [])
+    monkeypatch.setattr(trader, "live_reference", lambda api, sym, side, price, E: (100.0, 100.2, "test quote"))
+    api = StockApi()
+    now = pd.Timestamp("2026-03-03T11:02:00-05:00").tz_convert("UTC").to_pydatetime()
+    df = stock_bars(2).iloc[:-50]               # day 2 up to 10:55 ET; last bar closes 11:00
+    df = df[df.index + pd.Timedelta(minutes=5) <= pd.Timestamp(now)]
+    lab_trader.stock_tick(api, api.clock(), now=now, bars_fn=lambda syms, tf: {"AAPL": df})
+    assert len(api.submitted) == 1
+    o = api.submitted[0]
+    assert o["client_order_id"].startswith("agent-lab_st_long-AAPL-") and o["order_class"] == "bracket"
+    assert int(o["qty"]) * 100 <= 100000 * 0.02 + 1                       # 2% of equity per position
+    assert float(o["stop_loss"]["stop_price"]) == pytest.approx(99.0, abs=0.01)
+    assert lab_trader.stock_strategy_of(o["client_order_id"]) == "st_long"
+    lab_trader.stock_tick(api, api.clock(), now=now, bars_fn=lambda syms, tf: {"AAPL": df})
+    assert len(api.submitted) == 1                                         # same bar: no second order
+
+
+def test_review_data_records_lab_stock_fills(lab_env):
+    trades = [{"symbol": "AAPL", "side": "long", "kind": "lab_st_long", "qty": 10, "entry": 100.0, "exit": 101.0,
+               "pl": 10.0, "exit_reason": "target", "entry_at": "2026-03-03T16:00:00Z", "order_id": "p1"},
+              {"symbol": "MSFT", "side": "long", "kind": "orb", "qty": 1, "entry": 1, "exit": 1, "pl": 0,
+               "exit_reason": "x", "entry_at": "x", "order_id": "p2"}]
+    assert lab_trader.record_stock_fills(trades, 100000) == 1
+    assert lab_trader.record_stock_fills(trades, 100000) == 0            # once only
+    f = lab_trader.fills("st_long")
+    assert f[0]["ret"] == pytest.approx(0.01) and f[0]["asset"] == "stock"

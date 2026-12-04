@@ -9,6 +9,8 @@ CRON_TZ=America/New_York
 # Crypto sleeve: every 5 minutes, 24/7 (weekends and nights too); daily report before the 4:45 PM recap.
 1-59/5 * * * *        $HOME/Projects/claude_trade/scripts/goku_run.sh crypto-tick
 40 16 * * *           $HOME/Projects/claude_trade/scripts/goku_run.sh crypto-review
-# Strategy lab: nightly research at 2:00 AM, shadow signals every 15 minutes (no orders).
+# Strategy lab: full research at 2:00 AM (Sonnet), short research runs every hour at :30 (Haiku),
+# shadow signals + bar fetch every 15 minutes (no orders). Lab paper orders are placed by tick / crypto-tick.
 0 2 * * *             $HOME/Projects/claude_trade/scripts/goku_lab.sh night
+30 * * * *            $HOME/Projects/claude_trade/scripts/goku_lab.sh research
 2-59/15 * * * *       $HOME/Projects/claude_trade/scripts/goku_lab.sh shadow

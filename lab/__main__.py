@@ -14,7 +14,8 @@ b.add_argument("--note", default="", help="one line: what this version tries")
 s = sub.add_parser("submit", help="submit a backtested strategy to the gates (names are single use)")
 s.add_argument("name")
 sub.add_parser("brief", help="write runs/lab-brief.md for the research agent")
-sub.add_parser("evaluate", help="nightly: gate submissions, advance or retire live-stage strategies")
+e = sub.add_parser("evaluate", help="gate submissions, advance or retire live-stage strategies")
+e.add_argument("--quick", action="store_true", help="hourly: gate submissions only, no reviews of live strategies")
 sub.add_parser("shadow-tick", help="log entry signals for live-stage strategies (no orders)")
 sub.add_parser("fetch", help="extend the local bar cache from Alpaca market data")
 sub.add_parser("recap", help="write journal/<date>-lab.md for the daily recap")
@@ -52,7 +53,8 @@ elif a.cmd == "evaluate":
         show({"refused": problems})
         sys.exit(2)
     led = Ledger()
-    show({"auto": auto_submit(led), "submitted": evaluate_submitted(led), "live": review_live(led),
+    show({"auto": auto_submit(led), "submitted": evaluate_submitted(led),
+          "live": "skipped (--quick)" if a.quick else review_live(led),
           "discarded": discard_unsubmitted(led), "allocations": write_allocations(led)})
     results_tsv(led)
 elif a.cmd == "shadow-tick":
@@ -60,8 +62,9 @@ elif a.cmd == "shadow-tick":
     print(f"logged {shadow_tick()} signals")
 elif a.cmd == "fetch":
     from agent.alpaca import Alpaca
-    from .data import fetch
-    show(fetch(Alpaca()))
+    from .data import fetch, fetch_stocks
+    api = Alpaca()
+    show({"crypto": fetch(api), "stocks": fetch_stocks(api)})
 elif a.cmd == "recap":
     from .loop import recap
     show(recap())

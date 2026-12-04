@@ -103,6 +103,26 @@ agent proposes ──> backtest (research window) ──> submit ──> researc
 | baseline run first | random-entry baseline on every backtest | a baseline is the yardstick for "better" |
 | NEVER STOP, ~100 experiments a night | a hard budget: 12 backtests and 3 submissions a night | in trading, more tries on the same history make every winner less believable; the bar rises with each try |
 
+## Stocks (since 2026-12-04)
+Plugins can set `asset = "stock"` (5Min / 15Min regular-session IEX bars for names in universe.txt,
+long or short). The engine only enters 9:35 AM to 3:30 PM ET and closes every position on the day's
+last bar starting at or before 3:40 PM ET; stock costs are 0.05% per side (`lab/stock_limits.py`).
+Live stock lab orders are placed by `tick` through `agent/trader.py enter` (bracket orders with the
+plugin's stop and target, news filter, PDT, 200% gross and 4% daily-loss hard limits) with client ids
+`agent-lab_<strategy>-<SYM>-<ts>`; the 3:48 PM flatten closes them with everything else, and
+review-data writes each finished trade to `journal/<date>-lab-trades.jsonl` for the trial reviews.
+Stock caps per strategy: trial 4%, paper 6%, promoted 10% of equity (two positions each), at most
+20% for all lab stock strategies. Trial slots are counted per asset class (4 each).
+
+## Schedule (since 2026-12-04)
+- 2:00 AM: `goku_lab.sh night` (Sonnet, 90 minutes, full evaluate with live reviews, recap).
+- Every hour at :30: `goku_lab.sh research` (Haiku, 25 minutes, one idea from
+  `docs/strategy-ideas.md`, up to 3 backtests, quick evaluate so a good idea is trading within the hour).
+- Both run in their own git worktree (`~/Projects/claude_trade_lab`) and push lab commits to main, so the
+  loop guard never sees the journal files that ticks and the news watcher write in the main checkout.
+- Every 15 minutes: `goku_lab.sh shadow` in the main checkout fetches crypto and stock bars and logs
+  signals. All research runs share the daily budget in `lab/limits.py` (12 backtests, 3 submissions).
+
 ## Why the trial lane
 In its first week (Nov 29 to Dec 3) the lab tried 10 versions and nothing went live:
 1. **A bug killed the only winner.** `selloff_reversal_1h` passed the research gate on Nov 29 (DSR 0.99).

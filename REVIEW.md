@@ -40,7 +40,9 @@ over to real money. So every review either makes a change or runs a pre-register
    `crypto_*` keys in `params.json` under the same at-most-2-changes rule; they are clamped to
    `CRYPTO_BOUNDS`. Also note entries the news filter skipped (`skipped: news filter`) and news exits.
 7. Strategy lab: read `journal/<today>-lab.md` (or yesterday's) and `journal/*-lab-trades.jsonl`. Report the
-   lab's live roster, its paper fills and P/L (net of fees), and call out a `STUCK` warning. Don't
+   lab's live roster, its paper fills and P/L (net of fees), and call out a `STUCK` warning. Stock trades
+   with `kind` starting `lab_` in the trades report belong to lab strategies; keep them out of the
+   sleeve's stats and tuning. Don't
    change anything in the lab, and don't touch `lab_orders_enabled` in `params.json` (a human kill switch).
 8. Never edit `agent/alpaca.py`, the endpoints, `BOUNDS`, or the hard limits in `agent/config.py`, nor
    the crypto hard limits and `CRYPTO_BOUNDS` in `agent/crypto.py`.

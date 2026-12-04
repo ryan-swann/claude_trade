@@ -254,7 +254,7 @@ def tick(api, C, dry_run=False, now=None, bars_fn=None):
     rows = all_rows()
     reconcile_stops(orders, rows, equity)
     alloc = load_allocations()
-    allowed = (alloc or {}).get("strategies", {})
+    allowed = {k: v for k, v in (alloc or {}).get("strategies", {}).items() if v.get("asset", "crypto") == "crypto"}
     own = owners(orders)
     held = [p for p in positions if crypto.is_crypto_position(p)]
     mine = {crypto.pair(p["symbol"]): p for p in held if own.get(crypto.pair(p["symbol"]), (None,))[0]}
@@ -366,3 +366,173 @@ def tick(api, C, dry_run=False, now=None, bars_fn=None):
     if bought:   # put the protective stop on right away, not on the next pass
         time.sleep(3)
         ensure_stops(api, C)
+
+
+# ---- Stock lab strategies (run inside the 2-minute stock `tick`)
+#
+# Entries go through trader.enter (bracket orders, news filter, PDT, 200% gross exposure and 4% daily
+# loss hard limits) with kind "lab_<strategy>", so the client id is agent-lab_<strategy>-<SYM>-<ts> and
+# the stock flatten at ~3:48 PM ET closes lab positions with everything else. One owner per symbol per
+# day: enter() skips any symbol already held or traded today. Fills are written to the lab journal by
+# `record_stock_fills` from the after-close review-data step.
+
+STOCK_KIND = "lab_"
+STOCK_PREFIX = f"{config.CLIENT_ORDER_PREFIX}{STOCK_KIND}"
+
+
+def stock_strategy_of(coid):
+    coid = str(coid or "")
+    if not coid.startswith(STOCK_PREFIX):
+        return None
+    return coid[len(STOCK_PREFIX):].rsplit("-", 2)[0]
+
+
+def stock_live_bars(api, symbols, timeframe, now):
+    """Closed regular-session bars per symbol: the lab's 5-minute cache, topped up from Alpaca."""
+    import pandas as pd
+    from lab import data as labdata
+    from lab import stock_limits as SL
+    out = {}
+    floor = pd.Timestamp(now) - pd.Timedelta(days=60)
+    cached = {}
+    for sym in symbols:
+        p = labdata.cache_path(sym, "stock")
+        if p.exists():
+            df = pd.read_csv(p)
+            df["t"] = pd.to_datetime(df["t"], utc=True)
+            cached[sym] = df.set_index("t")[["o", "h", "l", "c", "v"]].astype(float)
+            cached[sym] = cached[sym][cached[sym].index >= floor]
+    starts = [df.index.max() for df in cached.values() if len(df)]
+    start = max(min(starts) if starts else floor, pd.Timestamp(now) - pd.Timedelta(days=5))
+    recent = api.bars(list(symbols), "5Min", start.strftime("%Y-%m-%dT%H:%M:%SZ"))
+    mins = SL.STOCK_TIMEFRAMES[timeframe]
+    for sym in symbols:
+        new = labdata._frame([{k: b[k] for k in ("t", "o", "h", "l", "c", "v")} for b in recent.get(sym, [])])
+        df = cached.get(sym)
+        df = pd.concat([df, new]) if df is not None and len(df) else new
+        df = df[~df.index.duplicated(keep="last")].sort_index()
+        df = labdata.prepare(df, timeframe, "stock")
+        out[sym] = df[df.index + pd.Timedelta(minutes=mins) <= pd.Timestamp(now)]
+    return out
+
+
+def stock_entry_signal(s, df, now, fresh_min=6):
+    import pandas as pd
+    from lab import engine, stock_limits as SL
+    if df is None or len(df) < 3:
+        return None
+    t = df.index[-1]
+    closed = t + pd.Timedelta(minutes=SL.STOCK_TIMEFRAMES[s.timeframe])
+    if pd.Timestamp(now) - closed > pd.Timedelta(minutes=fresh_min):
+        return None
+    loc = closed.tz_convert("America/New_York")
+    hm = loc.hour * 60 + loc.minute
+    if not (SL.ENTRY_START[0] * 60 + SL.ENTRY_START[1] <= hm < SL.ENTRY_END[0] * 60 + SL.ENTRY_END[1]):
+        return None
+    if loc.date() != pd.Timestamp(now).tz_convert("America/New_York").date():
+        return None
+    if not engine.signals(s, df)[-1]:
+        return None
+    return t.isoformat(), f"{s.name} {s.side} signal on the {s.timeframe} bar closing {loc:%H:%M} ET", float(df["c"].iloc[-1])
+
+
+def stock_tick(api, clock, dry_run=False, now=None, bars_fn=None):
+    """Time stops for lab-owned stocks, then entries for every allocated stock strategy."""
+    from lab import stock_limits as SL
+    from . import risk, trader
+    now = now or _now()
+    if not clock.get("is_open") or risk.should_flatten(clock):
+        return
+    alloc = load_allocations() or {}
+    allowed = {k: v for k, v in alloc.get("strategies", {}).items() if v.get("asset") == "stock"}
+    todays = trader._todays_agent_orders(api)
+    lab_orders = [o for o in todays if str(o.get("client_order_id", "")).startswith(STOCK_PREFIX)]
+    held = {p["symbol"]: p for p in api.positions() if not trader._is_crypto(p)}
+
+    # 1. Time stops (the bracket handles stop and target; the flatten handles the close).
+    for o in lab_orders:
+        name, sym = stock_strategy_of(o["client_order_id"]), o["symbol"]
+        if sym not in held or not o.get("filled_at"):
+            continue
+        s, err = _load(name, None)
+        hold = timedelta(minutes=int(s.max_hold_bars) * SL.STOCK_TIMEFRAMES[s.timeframe]) if s else timedelta(0)
+        why = None if s and name in allowed else f"strategy {err or 'no longer allocated'}"
+        if not why and now - crypto._ts(o["filled_at"]) >= hold:
+            why = f"time stop after {hold}"
+        if not why:
+            continue
+        if not dry_run:
+            for leg in o.get("legs") or []:
+                if leg["status"] in ("new", "accepted", "held", "pending_new"):
+                    try:
+                        api.cancel_order(leg["id"])
+                    except RuntimeError:
+                        pass
+            try:
+                api.close_position(sym)
+            except RuntimeError as e:
+                print(f"[lab] close {sym} failed: {e}")
+                continue
+        held.pop(sym, None)
+        journal({"strategy": name, "symbol": sym, "asset": "stock", "action": "close", "result": why, "dry_run": dry_run})
+
+    # 2. Entries.
+    ok, _ = risk.entries_allowed(clock, config.P)
+    if not allowed or not ok or not config.P.get("lab_orders_enabled", True):
+        return
+    entries = len(lab_orders)
+    open_by = {}
+    for o in lab_orders:
+        if o["symbol"] in held:
+            n = stock_strategy_of(o["client_order_id"])
+            open_by[n] = open_by.get(n, 0) + 1
+    rows = all_rows()
+    acted = {(r.get("strategy"), r.get("symbol"), r.get("bar")) for r in rows if r.get("bar") and r.get("asset") == "stock"}
+    bars_fn = bars_fn or (lambda syms, tf: stock_live_bars(api, syms, tf, now))
+    for name, a in sorted(allowed.items(), key=lambda kv: -kv[1].get("cap_pct", 0)):
+        s, err = _load(name, a.get("hash"))
+        if s is None:
+            continue
+        bars = bars_fn(list(s.symbols), s.timeframe)
+        for sym in s.symbols:
+            if entries >= SL.STOCK_LAB_MAX_ENTRIES_PER_DAY or open_by.get(name, 0) >= SL.STOCK_POSITIONS_PER_STRATEGY:
+                break
+            sig = stock_entry_signal(s, bars.get(sym), now)
+            if not sig or (name, sym, sig[0]) in acted:
+                continue
+            bar, why, price = sig
+            acted.add((name, sym, bar))
+            P = {**config.P, "position_pct": float(a["cap_pct"]) / SL.STOCK_POSITIONS_PER_STRATEGY,
+                 # room next to the sleeve, but never past the tuning BOUNDS
+                 "max_positions": min(int(config.P["max_positions"]) + SL.STOCK_POSITIONS_PER_STRATEGY * 2,
+                                      config.BOUNDS["max_positions"][1]),
+                 "max_entries_per_day": min(int(config.P["max_entries_per_day"]) + SL.STOCK_LAB_MAX_ENTRIES_PER_DAY,
+                                            config.BOUNDS["max_entries_per_day"][1]),
+                 "allow_shorts": True}
+            e = trader.enter(api, symbol=sym, side="buy" if s.side == "long" else "short", price=price,
+                             kind=f"{STOCK_KIND}{name}", signal_text=why, stop_pct=s.stop_pct, tp_pct=s.tp_pct,
+                             dry_run=dry_run, P=P)
+            journal({"strategy": name, "stage": a.get("stage"), "asset": "stock", "symbol": sym, "action": "buy" if s.side == "long" else "short",
+                     "bar": bar, "signal": why, "result": e.get("result"), "qty": e.get("qty"), "price": e.get("price"),
+                     "client_order_id": e.get("client_order_id"), "dry_run": dry_run})
+            if e.get("result") in ("submitted", "would enter"):
+                entries += 1
+                open_by[name] = open_by.get(name, 0) + 1
+
+
+def record_stock_fills(trades, equity):
+    """Called by review-data after the close: write each finished lab stock trade to the lab journal once."""
+    rows = all_rows()
+    seen = {r.get("order_id") for r in rows if r.get("action") == "exit"}
+    n = 0
+    for t in trades:
+        if not str(t.get("kind") or "").startswith(STOCK_KIND) or t.get("pl") is None or t.get("order_id") in seen:
+            continue
+        name = t["kind"][len(STOCK_KIND):]
+        notional = float(t["entry"]) * float(t["qty"])
+        journal({"strategy": name, "asset": "stock", "symbol": t["symbol"], "action": "exit", "side": t["side"],
+                 "qty": t["qty"], "entry": t["entry"], "price": t["exit"], "pl": t["pl"],
+                 "ret": round(t["pl"] / notional, 6) if notional else 0.0, "result": t["exit_reason"],
+                 "opened_at": t["entry_at"], "order_id": t.get("order_id"), "equity": equity})
+        n += 1
+    return n
