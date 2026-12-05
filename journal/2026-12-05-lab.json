@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-05",
+  "trials_total": 14,
+  "tried": 3,
+  "crashes": 0,
+  "submitted": [],
+  "moves": [],
+  "roster": {
+    "shadow": [],
+    "paper": [],
+    "promoted": []
+  },
+  "allocations": {},
+  "violations": [],
+  "holdout_used": "0/40"
+}
