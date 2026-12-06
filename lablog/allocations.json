@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-05T07:01:08Z",
-  "total_cap_pct": 0.0,
-  "live_orders": false,
-  "strategies": {}
+  "updated": "2026-12-06T01:30:18Z",
+  "total_cap_pct": 0.01,
+  "stock_total_cap_pct": 0.0,
+  "live_orders": true,
+  "strategies": {
+    "selloff_reversal_trial_1h": {
+      "stage": "trial",
+      "cap_pct": 0.01,
+      "hash": "5376d54fd0c09094",
+      "asset": "crypto"
+    }
+  }
 }
