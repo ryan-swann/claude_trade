@@ -9,7 +9,7 @@ Since 2026-12-03 there is a second lane, the **trial lane**, because the strict 
 through in its first week (see "Why the trial lane" below):
 
 ```
-submit ──> research gate fails, trial screen passes ──> trial (real paper orders, 1% cap)
+submit ──> research gate fails, trial screen passes ──> trial (real paper orders, 0.5% cap crypto / 2% stock)
                                                           │ real fills pass the holdout thresholds (30+ fills, PSR >= 0.80, beat random)
                                                           ▼ after 14+ days
                                                         paper ──> promoted (same rules as below)
@@ -111,17 +111,23 @@ Live stock lab orders are placed by `tick` through `agent/trader.py enter` (brac
 plugin's stop and target, news filter, PDT, 200% gross and 4% daily-loss hard limits) with client ids
 `agent-lab_<strategy>-<SYM>-<ts>`; the 3:48 PM flatten closes them with everything else, and
 review-data writes each finished trade to `journal/<date>-lab-trades.jsonl` for the trial reviews.
-Stock caps per strategy: trial 4%, paper 6%, promoted 10% of equity (two positions each), at most
-20% for all lab stock strategies. Trial slots are counted per asset class (4 each).
+Stock caps per strategy: trial 2%, paper 6%, promoted 10% of equity (two positions each), at most
+20% for all lab stock strategies. Trial slots are counted per asset class (8 each since 2026-12-06; crypto trials 0.5% each).
 
 ## Schedule (since 2026-12-04)
 - 2:00 AM: `goku_lab.sh night` (Sonnet, 90 minutes, full evaluate with live reviews, recap).
-- Every hour at :30: `goku_lab.sh research` (Haiku, 25 minutes, one idea from
+- Every hour at :30: `goku_lab.sh research` (Haiku, 25 minutes, one NEW idea not already in
   `docs/strategy-ideas.md`, up to 3 backtests, quick evaluate so a good idea is trading within the hour).
+- Every run starts with `python -m lab batch` (plain code, no model): it backtests every untested file in
+  `lab/strategies/` and submits each that passes the trial screen. The whole `docs/strategy-ideas.md` backlog
+  lives there as code, so adding an idea = adding a row and its file. Untested files and screen-passers that
+  missed the day's quota are kept for the next run instead of being discarded.
+- After the agent, `python -m lab agent-status` logs its exit code and run time; the daily recap warns when
+  runs fail (e.g. Claude Code signed out on goku), while the batch and the evaluator keep working without it.
 - Both run in their own git worktree (`~/Projects/claude_trade_lab`) and push lab commits to main, so the
   loop guard never sees the journal files that ticks and the news watcher write in the main checkout.
 - Every 15 minutes: `goku_lab.sh shadow` in the main checkout fetches crypto and stock bars and logs
-  signals. All research runs share the daily budget in `lab/limits.py` (48 backtests, 8 submissions).
+  signals. All research runs share the daily budget in `lab/limits.py` (96 backtests, 30 submissions since 2026-12-06).
 
 ## Why the trial lane
 In its first week (Nov 29 to Dec 3) the lab tried 10 versions and nothing went live:

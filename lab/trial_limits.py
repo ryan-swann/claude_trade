@@ -24,10 +24,10 @@ TRIAL_MIN_FOLDS_POSITIVE = 2           # of limits.WF_FOLDS
 TRIAL_MAX_RANDOM_P = 0.20
 
 # ---- Capital. Per strategy, as a fraction of equity; each position is half of that.
-TRIAL_CAP_PCT = 0.01
+TRIAL_CAP_PCT = 0.005                  # halved from 1% (2026-12-06) to run twice as many ideas in the same total
 POSITIONS_PER_STRATEGY = 2
-MAX_IN_TRIAL = 4
-LAB_MAX_POSITIONS = 6                  # all lab strategies together
+MAX_IN_TRIAL = 8                       # per asset class (was 4); 8 x 0.5% = 4% of equity, inside LAB_TOTAL_CAP_PCT
+LAB_MAX_POSITIONS = 8                  # all lab crypto strategies together (was 6)
 LAB_DAILY_LOSS_PCT = 0.0025            # no new lab entries once lab fills lose 0.25% of equity today
 
 # ---- Trial review (real fills, net of fees).

@@ -1,9 +1,14 @@
 # Strategy ideas backlog
 
 A working list for the lab's research agent (`LAB.md`). Each idea is one plugin. Before coding one,
-check the brief (`runs/lab-brief.md`) to see whether it, or something close, was already tried, and pick the
-next untried idea, alternating stocks and crypto. Use the round values given; don't tune them. If an idea
-fails, write down why in the next version's hypothesis or move on. Humans add ideas here; the agent doesn't.
+check the brief (`runs/lab-brief.md`) to see whether it, or something close, was already tried. Use the round values
+given; don't tune them. Humans add ideas here; the agent doesn't.
+
+**Status (2026-12-06):** every idea below is coded as a file in `lab/strategies/` (S9 and S12 as separate long and short
+files; C1 as `selloff_rebound_quiet_1h`, C7 as `alt_wick_reversion`, C9 as `high_volume_up_bar_continuation`) and is
+backtested by code in one batch (`python -m lab batch`, run at the start of every lab run; no model calls). Every one
+that passes the trial screen is submitted and goes to the trial lane. To add an idea, add a row here *and* its file in
+`lab/strategies/`: the next lab run tests it. The research agent invents ideas that are not on this list.
 
 Plugin reminders: `entries(df)` returns True on the bar *after which* you want to enter (the engine fills
 at the next bar's open). Stock bars carry a `session` column (New York date): group by it for anything

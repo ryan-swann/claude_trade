@@ -127,17 +127,33 @@ def archive(name, h):
         dst.write_text(plugin.path_for(name).read_text())
 
 
-def discard_unsubmitted(ledger):
+def discard_unsubmitted(ledger, now=None):
     """End of night: delete strategy files not waiting or live (autoresearch's "discard").
 
     Unsubmitted, rejected and retired code stays in lablog/attempts/ and every trial stays counted.
+    Two kinds of unsubmitted file are kept for the next run instead: one whose current version has never
+    been backtested (e.g. the day's backtest budget ran out before the batch reached it) unless it crashed
+    today, and one that passed the trial screen but missed the day's submission quota.
     """
     keep = {k for k, v in state(ledger).items() if v["stage"] in ("submitted",) + LIVE_STAGES}
+    tr = trials(ledger)
+    d = _now(now).strftime("%Y-%m-%d")
+    crashed = {r["strategy"] for r in ledger.rows() if r["event"] == "crash" and _day(r["ts"]) == d}
     gone = []
     for p in sorted(plugin.STRATEGY_DIR.glob("*.py")):
-        if p.stem != "__init__" and p.stem not in keep:
-            p.unlink()
-            gone.append(p.stem)
+        if p.stem == "__init__" or p.stem in keep:
+            continue
+        try:
+            _, h = plugin.load(p.stem)
+        except plugin.PluginError:
+            h = None
+        t = tr.get(h) if h else None
+        untested = h is not None and t is None and p.stem not in crashed
+        queued = t is not None and trial_gates.trial_screen(t)[0]
+        if untested or queued:
+            continue
+        p.unlink()
+        gone.append(p.stem)
     return gone
 
 
@@ -210,8 +226,8 @@ def restore(name, h):
     return True
 
 
-def auto_submit(ledger, now=None):
-    """Code's backstop against a do-nothing night.
+def auto_submit(ledger, now=None, by="evaluator"):
+    """Code's backstop against a do-nothing night, and the batch runner for the idea backlog.
 
     Every strategy file still waiting in lab/strategies/ (unsubmitted) is backtested if it hasn't been,
     and the best ones that pass the trial screen are submitted up to tonight's quota, ranked by
@@ -230,7 +246,7 @@ def auto_submit(ledger, now=None):
             continue
         t = trials(ledger).get(h)
         if t is None:
-            r = backtest(name, ledger, now, by="evaluator", note="auto: backtested by the evaluator")
+            r = backtest(name, ledger, now, by=by, note=f"auto: backtested by the {by}")
             if not r["ok"]:
                 out.append((name, f"skipped: {r['error']}"))
                 continue
@@ -245,7 +261,7 @@ def auto_submit(ledger, now=None):
         if left <= 0:
             out.append((name, "not submitted: nightly submission quota used"))
             continue
-        r = submit(name, ledger, now, by="evaluator")
+        r = submit(name, ledger, now, by=by)
         out.append((name, "auto-submitted" if r["ok"] else f"not submitted: {r['error']}"))
         left -= r["ok"]
     return out
@@ -264,8 +280,15 @@ def evaluate_submitted(ledger, now=None, loader=None):
     loader = loader or (lambda s: bars_for(s, L.HOLDOUT_END))
     out = []
     st = state(ledger)
+    tr = trials(ledger)
     for name, s0 in st.items():
         if s0["stage"] != "submitted":
+            continue
+        t0 = tr.get(s0["hash"])
+        if t0 is not None and not gates.research_gate(t0)[0] and trial_gates.trial_screen(t0)[0] \
+                and sum(1 for v in state(ledger).values() if v["stage"] == "trial" and v["asset"] == s0["asset"]) >= T.MAX_IN_TRIAL \
+                and not evict_for(ledger, name, now, s0["asset"]):
+            out.append((name, "waiting: trial lane full"))   # cheap: no re-run while it can only wait
             continue
         restore(name, s0["hash"])
         try:
@@ -641,6 +664,9 @@ def recap(ledger=None, now=None, hours=24):
         "allocations": allocations(ledger)["strategies"], "violations": [r.get("paths") for r in violations],
         "holdout_used": f"{holdouts}/{L.HOLDOUT_BUDGET}",
         "auto_submitted": [r["strategy"] for r in recent if r["event"] == "submit" and r.get("by") == "evaluator"],
+        "batch_submitted": [r["strategy"] for r in recent if r["event"] == "submit" and r.get("by") == "batch"],
+        "agent_runs": [{k: r.get(k) for k in ("ts", "mode", "exit", "seconds", "error")} for r in recent if r["event"] == "agent_run"],
+        "waiting": [k for k, v in st.items() if v["stage"] == "submitted"],
         "idle_nights": idle_nights(ledger, now + timedelta(days=1)),
         "fills": {k: {x: f[x] for x in ("trades", "mean", "pl")} for k, f in
                   ((k, trial_fills(k, v["since"])) for k, v in st.items() if v["stage"] in ("trial", "paper", "promoted"))},
@@ -655,6 +681,17 @@ def recap(ledger=None, now=None, hours=24):
     md += ["", "Live roster: " + ", ".join(f"{k}: {', '.join(v) or 'none'}" for k, v in summary["roster"].items())]
     if summary["auto_submitted"]:
         md.append(f"\nThe evaluator auto-submitted {', '.join(summary['auto_submitted'])} (the agent left them unsubmitted).")
+    if summary["batch_submitted"]:
+        md.append(f"\nThe backlog batch submitted {', '.join(summary['batch_submitted'])}.")
+    if summary["waiting"]:
+        md.append(f"\nWaiting for a trial slot: {', '.join(summary['waiting'])}.")
+    runs = summary["agent_runs"]
+    bad = [r for r in runs if not agent_run_ok(r)]
+    if bad:
+        last = bad[-1]
+        md.append(f"\nWARNING: the research agent failed {len(bad)} of {len(runs)} runs (last: exit {last['exit']} after "
+                  f"{last['seconds']}s: {(last.get('error') or '')[:160]}). If every run ends within seconds, Claude Code on "
+                  "goku is probably signed out: run `claude` there and type `/login`. The backlog batch still runs without it.")
     if summary["fills"]:
         md += ["", "Real paper fills since each strategy went live (net of fees):"]
         md += [f"- {k}: {f['trades']} fills, mean {f['mean']:+.2%}/trade, P/L ${f['pl']:+.2f}" for k, f in summary["fills"].items()]
@@ -672,3 +709,18 @@ def recap(ledger=None, now=None, hours=24):
     (j / f"{summary['date']}-lab.md").write_text("\n".join(md) + "\n")
     (j / f"{summary['date']}-lab.json").write_text(json.dumps(summary, indent=2) + "\n")
     return summary
+
+
+# ---- the research agent's own runs (logged by scripts/goku_lab.sh, so a signed-out or crashing agent shows up)
+
+AGENT_MIN_SECONDS = 60   # a real run reads the brief and backtests; one that ends sooner did nothing
+
+
+def agent_run_ok(r):
+    return r.get("exit") == 0 and (r.get("seconds") or 0) >= AGENT_MIN_SECONDS
+
+
+def log_agent_run(ledger, mode, exit_code, seconds, error=""):
+    r = {"mode": mode, "exit": int(exit_code), "seconds": int(seconds), "error": (error or "")[:200]}
+    ledger.append("agent_run", **r)
+    return {**r, "ok": agent_run_ok(r)}

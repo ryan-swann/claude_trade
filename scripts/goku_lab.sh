@@ -2,8 +2,11 @@
 # Strategy lab on goku. Usage: scripts/goku_lab.sh night|research|shadow
 #   shadow  : every 15 min, main checkout. Fetch bars (crypto + stocks) and log live-stage strategies'
 #             entry signals on new bars. Never trades.
-#   research: hourly, cheap model (Haiku), small budget. Brief, agent, scope guard, quick evaluate.
-#   night   : 2 AM, Sonnet, the full run: brief, agent, guard, evaluate (incl. reviews of live strategies), recap.
+#   research: hourly, cheap model (Haiku), small budget. Batch, brief, agent (new ideas only), scope guard, quick evaluate.
+#   night   : 2 AM, Sonnet, the full run: batch, brief, agent, guard, evaluate (incl. reviews of live strategies), recap.
+# The batch step is plain code (no model calls): it backtests every untested file in lab/strategies/ (the
+# idea backlog from docs/strategy-ideas.md lives there as code) and submits all that pass the trial screen,
+# so the lab keeps testing even when the Claude agent fails (e.g. signed out on goku).
 # research and night run in their own git worktree ($LAB_TREE, default ~/Projects/claude_trade_lab), so the
 # loop guard only ever sees the agent's edits, never the journal files that ticks and the news watcher
 # write in the main checkout during market hours. They push lab commits straight to main.
@@ -42,11 +45,12 @@ git fetch -q origin main >> "$LOG" 2>&1
 [ -e "$TREE/.git" ] || git worktree add -q -f -B lab-runner "$TREE" origin/main >> "$LOG" 2>&1
 cd "$TREE" || exit 1
 git checkout -q -B lab-runner origin/main && git reset -q --hard origin/main && git clean -qfd lab/strategies lablog
-ln -sfn "$MAIN/.venv" .venv
+ln -sfn "$MAIN/.venv" .venv   # a symlink: .gitignore must say `.venv`, not `.venv/`, or the loop guard reverts it
 mkdir -p runs
 
 echo "=== $(date -Is) lab $MODE" >> "$LOG"
 $PY -m lab guard >> "$LOG" 2>&1 || { echo "protected limits or logs broken; lab refuses to run" >> "$LOG"; exit 1; }
+$PY -m lab batch >> "$LOG" 2>&1
 $PY -m lab brief >> "$LOG" 2>&1
 DATA="${LAB_DATA_DIR:-$HOME/claude_trade_data}"
 ALLOW="Read(./lab/**),Read(./docs/**),Read(./journal/**),Read(./runs/lab-brief.md),Read(./LAB.md),Read(./universe.txt)"
@@ -56,17 +60,26 @@ DENY="Read(./lablog/**),Read($DATA/**),Read(~/alpaca.env),Read(./.env),Grep,Glob
 TODAY="Today is $(TZ=America/New_York date +%F) (New York)."
 if [ "$MODE" = "research" ]; then
   # Hourly: a cheap model, one idea, a slice of the day's budget.
-  PROMPT="$TODAY This is a SHORT HOURLY run: work on ONE idea from docs/strategy-ideas.md that the brief shows has not been
-tried (alternate stock and crypto from the last run), use at most 3 backtests, submit it if it passes the trial screen,
-then stop. $(cat LAB.md)"
+  PROMPT="$TODAY This is a SHORT HOURLY run. Every idea in docs/strategy-ideas.md is already coded and batch-tested by code
+(see the brief), so INVENT ONE NEW idea that is not in that list and not in the brief's history (alternate stock and crypto
+from the last run, and prefer a family the brief shows little of). Use at most 3 backtests, submit it if it passes the
+trial screen, then stop. $(cat LAB.md)"
   MODEL="${LAB_HOURLY_MODEL:-claude-haiku-5-5}"; LIMIT=25m
 else
   PROMPT="$TODAY $(cat LAB.md)"
   MODEL="${LAB_MODEL:-claude-sonnet-5-5}"; LIMIT=90m
 fi
-timeout "$LIMIT" claude -p "$PROMPT" --model "$MODEL" --allowedTools "$ALLOW" --disallowedTools "$DENY" >> "$LOG" 2>&1
+OUT="$(mktemp)"
+T0=$(date +%s)
+timeout "$LIMIT" claude -p "$PROMPT" --model "$MODEL" --allowedTools "$ALLOW" --disallowedTools "$DENY" > "$OUT" 2>&1
+RC=$?
+SECS=$(( $(date +%s) - T0 ))
+cat "$OUT" >> "$LOG"
 # Code takes over: revert anything the agent touched outside its scope, then gate and report.
 $PY -m lab guard --loop >> "$LOG" 2>&1
+# Log how the agent ended, so a signed-out or crashing agent shows as a WARNING in the daily lab recap.
+$PY -m lab agent-status --mode "$MODE" --exit "$RC" --seconds "$SECS" --error "$(tail -n 3 "$OUT" | tr '\n' ' ' | cut -c1-200)" >> "$LOG" 2>&1
+rm -f "$OUT"
 # evaluate: restore parked submissions, auto-submit trial-worthy leftovers, gate them, and write
 # lablog/allocations.json (read by crypto-tick and tick for lab paper orders). The night run also reviews
 # live strategies (trial ones on their real paper fills) and writes the recap.
