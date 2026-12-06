@@ -1,18 +1,18 @@
 {
-  "last_tick": "2026-12-06T17:01:05.931218+00:00",
-  "equity": 100065.84,
-  "exposure": 5027.92,
-  "exposure_pct": 0.0502,
+  "last_tick": "2026-12-06T17:31:05.727292+00:00",
+  "equity": 100046.07,
+  "exposure": 5008.15,
+  "exposure_pct": 0.0501,
   "cap_pct": 0.1,
-  "day_pl": 226.0,
+  "day_pl": 206.23,
   "loss_limit_hit": false,
   "positions": [
     {
       "symbol": "ETHUSD",
       "qty": "3.465404775",
       "avg_entry_price": "1437.5",
-      "market_value": "5027.921134",
-      "unrealized_pl": "46.40177"
+      "market_value": "5008.151",
+      "unrealized_pl": "26.631636"
     }
   ],
   "note": ""
