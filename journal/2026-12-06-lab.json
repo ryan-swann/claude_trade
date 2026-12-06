@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-06",
+  "trials_total": 15,
+  "tried": 1,
+  "crashes": 0,
+  "submitted": [
+    "selloff_reversal_trial_1h"
+  ],
+  "moves": [
+    {
+      "strategy": "selloff_reversal_trial_1h",
+      "from": "submitted",
+      "to": "trial",
+      "reasons": [
+        "failed the strict research gate, passed the trial screen: deflated Sharpe 0.19 < 0.95 after 15 trials"
+      ]
+    }
+  ],
+  "roster": {
+    "shadow": [],
+    "trial": [
+      "selloff_reversal_trial_1h"
+    ],
+    "paper": [],
+    "promoted": []
+  },
+  "allocations": {
+    "selloff_reversal_trial_1h": {
+      "stage": "trial",
+      "cap_pct": 0.01,
+      "hash": "5376d54fd0c09094",
+      "asset": "crypto"
+    }
+  },
+  "violations": [
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ]
+  ],
+  "holdout_used": "0/40",
+  "auto_submitted": [
+    "selloff_reversal_trial_1h"
+  ],
+  "idle_nights": 0,
+  "fills": {
+    "selloff_reversal_trial_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    }
+  }
+}
