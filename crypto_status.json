@@ -1,25 +1,18 @@
 {
-  "last_tick": "2026-12-06T13:31:06.248961+00:00",
-  "equity": 100014.49,
-  "exposure": 7354.49,
-  "exposure_pct": 0.0735,
+  "last_tick": "2026-12-06T13:41:05.988021+00:00",
+  "equity": 99937.86,
+  "exposure": 4899.94,
+  "exposure_pct": 0.049,
   "cap_pct": 0.1,
-  "day_pl": 180.76,
+  "day_pl": 98.02,
   "loss_limit_hit": false,
   "positions": [
-    {
-      "symbol": "DOGEUSD",
-      "qty": "49819.938",
-      "avg_entry_price": "0.0490952",
-      "market_value": "2407.149944",
-      "unrealized_pl": "-38.769876"
-    },
     {
       "symbol": "ETHUSD",
       "qty": "3.465404775",
       "avg_entry_price": "1437.5",
-      "market_value": "4947.336611",
-      "unrealized_pl": "-34.182753"
+      "market_value": "4899.943736",
+      "unrealized_pl": "-81.575628"
     }
   ],
   "note": ""
