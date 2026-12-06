@@ -1,7 +1,9 @@
 """Orchestration of the strategy lab: trials, submission, gates, stages, shadow signals, reports.
 
-Stages: submitted -> shadow -> paper -> promoted, with rejected / retired as exits. A strategy's stage
-is never stored directly; it is replayed from `stage` events in the research log (lablog/research.jsonl).
+Stages: submitted -> shadow -> paper -> promoted (the strict route, research gate + holdout), or
+submitted -> trial -> paper -> promoted (the trial lane: a basic screen, then small real paper orders
+whose fills must pass the holdout thresholds). rejected / retired are the exits. A strategy's stage is
+never stored directly; it is replayed from `stage` events in the research log (lablog/research.jsonl).
 """
 import hashlib
 import json
@@ -11,11 +13,14 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import data, engine, gates, plugin, stats
+from . import data, engine, gates, plugin, stats, trial_gates
 from . import limits as L
+from . import trial_limits as T
 from .ledger import LOG_DIR, ROOT, Ledger, now_iso, signal_ledger
 
-LIVE_STAGES = ("shadow", "paper", "promoted")
+LIVE_STAGES = ("shadow", "trial", "paper", "promoted")
+STAGE_CAP = {**L.STAGE_CAP_PCT, "trial": T.TRIAL_CAP_PCT}
+STAGE_MAX = {**L.MAX_IN_STAGE, "trial": T.MAX_IN_TRIAL}
 ALLOC_FILE = LOG_DIR / "allocations.json"
 SHADOW_STATE = ROOT / "runs" / "lab-shadow-state.json"
 BRIEF_FILE = ROOT / "runs" / "lab-brief.md"
@@ -52,12 +57,13 @@ def state(ledger):
     for r in ledger.rows():
         if r["event"] == "submit":
             out[r["strategy"]] = {"stage": "submitted", "hash": r["hash"], "since": r["ts"], "submitted": r["ts"],
+                                  "asset": r.get("asset", "crypto"),
                                   "hypothesis": r.get("hypothesis"), "source": r.get("source"), "history": []}
         elif r["event"] == "stage" and r["strategy"] in out:
             s = out[r["strategy"]]
             s["history"].append({"ts": r["ts"], "from": r["from"], "to": r["to"], "reasons": r.get("reasons", [])})
             s["stage"], s["since"] = r["to"], r["ts"]
-            if r["to"] == "shadow":
+            if r["to"] in ("shadow", "trial"):
                 s["shadow_since"] = r["ts"]
                 s["research"] = r.get("research")
     return out
@@ -81,7 +87,7 @@ def count_today(ledger, event, now=None, **match):
 # ---- running a strategy
 
 def bars_for(s, end):
-    return data.load(s.symbols, s.timeframe, end=end)
+    return data.load(s.symbols, s.timeframe, end=end, asset=getattr(s, "asset", "crypto"))
 
 
 def window_metrics(s, h, bars, start, end, draws=L.RANDOM_DRAWS):
@@ -135,11 +141,12 @@ def discard_unsubmitted(ledger):
     return gone
 
 
-def _log_trial(ledger, name, h, m, by, note=""):
+def _log_trial(ledger, name, h, m, by, note="", s=None):
     keep = {k: m[k] for k in ("trades", "mean", "std", "sharpe", "win_rate", "max_dd", "random_mean", "random_p",
                               "dsr", "sr_bar", "n_trials", "lookahead_mismatches", "folds", "data")}
+    extra = {"asset": s.asset, "side": s.side, "timeframe": s.timeframe} if s is not None else {}
     return ledger.append("trial", strategy=name, hash=h, by=by, note=note[:200], limits=limits_hash(),
-                         commit=lab_commit(), **keep)
+                         commit=lab_commit(), **keep, **extra)
 
 
 def backtest(name, ledger=None, now=None, by="agent", bars=None, note=""):
@@ -154,7 +161,7 @@ def backtest(name, ledger=None, now=None, by="agent", bars=None, note=""):
     except Exception as e:  # a crash is logged (like autoresearch's "crash" rows) but is not a counted trial
         ledger.append("crash", strategy=name, by=by, note=note[:200], error=f"{type(e).__name__}: {e}"[:300])
         return {"ok": False, "error": f"{type(e).__name__}: {e}"}
-    _log_trial(ledger, name, h, m, by, note)
+    _log_trial(ledger, name, h, m, by, note, s)
     archive(name, h)
     passed, reasons = gates.research_gate(m)
     return {"ok": True, "strategy": name, "hash": h, "research_gate": "pass" if passed else "fail",
@@ -163,7 +170,11 @@ def backtest(name, ledger=None, now=None, by="agent", bars=None, note=""):
             "backtests_left_tonight": L.MAX_BACKTESTS_PER_NIGHT - used - 1}
 
 
-def submit(name, ledger=None, now=None):
+def submit(name, ledger=None, now=None, by="agent"):
+    """Log a submission, then park the file: it is archived by hash in lablog/attempts/ and restored by
+    `evaluate` after the loop guard runs. (Leaving it in lab/strategies/ made the guard revert the just-
+    submitted file as an out-of-scope edit, which is how the only passing idea was lost on 2026-11-29.)
+    """
     ledger = ledger or Ledger()
     if count_today(ledger, "submit", now) >= L.MAX_NEW_PER_NIGHT:
         return {"ok": False, "error": f"already submitted {L.MAX_NEW_PER_NIGHT} strategies tonight"}
@@ -178,9 +189,66 @@ def submit(name, ledger=None, now=None):
             return {"ok": False, "error": f"identical code was already submitted as {r['strategy']}"}
     if h not in trials(ledger):
         return {"ok": False, "error": "backtest this exact version first (python -m lab backtest NAME)"}
+    archive(name, h)
     ledger.append("submit", strategy=name, hash=h, hypothesis=s.hypothesis, source=s.source,
-                  timeframe=s.timeframe, symbols=list(s.symbols))
-    return {"ok": True, "strategy": name, "hash": h}
+                  timeframe=s.timeframe, symbols=list(s.symbols), by=by, asset=s.asset, side=s.side)
+    if by == "agent":
+        plugin.path_for(name).unlink()
+    return {"ok": True, "strategy": name, "hash": h,
+            "note": "parked: the evaluator restores it from the archive and gates it after tonight's run"}
+
+
+def restore(name, h):
+    """Put a parked (or reverted) submitted file back from its archived code, if the hash matches."""
+    p, src = plugin.path_for(name), ATTEMPTS_DIR / f"{h}.py"
+    if p.exists() or not src.exists():
+        return False
+    text = src.read_text()
+    if plugin.source_hash(text) != h:
+        return False
+    p.write_text(text)
+    return True
+
+
+def auto_submit(ledger, now=None):
+    """Code's backstop against a do-nothing night.
+
+    Every strategy file still waiting in lab/strategies/ (unsubmitted) is backtested if it hasn't been,
+    and the best ones that pass the trial screen are submitted up to tonight's quota, ranked by
+    deflated Sharpe then mean. Returns [(name, outcome)].
+    """
+    st = state(ledger)
+    out, ok = [], []
+    for p in sorted(plugin.STRATEGY_DIR.glob("*.py")):
+        name = p.stem
+        if name == "__init__" or name in st:
+            continue
+        try:
+            _, h = plugin.load(name)
+        except plugin.PluginError as e:
+            out.append((name, f"skipped: {e}"))
+            continue
+        t = trials(ledger).get(h)
+        if t is None:
+            r = backtest(name, ledger, now, by="evaluator", note="auto: backtested by the evaluator")
+            if not r["ok"]:
+                out.append((name, f"skipped: {r['error']}"))
+                continue
+            t = trials(ledger)[h]
+        passed, reasons = trial_gates.trial_screen(t)
+        if passed:
+            ok.append((t["dsr"], t["mean"], name))
+        else:
+            out.append((name, "not submitted: " + "; ".join(reasons)[:160]))
+    left = L.MAX_NEW_PER_NIGHT - count_today(ledger, "submit", now)
+    for _, _, name in sorted(ok, reverse=True):
+        if left <= 0:
+            out.append((name, "not submitted: nightly submission quota used"))
+            continue
+        r = submit(name, ledger, now, by="evaluator")
+        out.append((name, "auto-submitted" if r["ok"] else f"not submitted: {r['error']}"))
+        left -= r["ok"]
+    return out
 
 
 def _stage(ledger, name, h, frm, to, reasons=(), **extra):
@@ -199,6 +267,7 @@ def evaluate_submitted(ledger, now=None, loader=None):
     for name, s0 in st.items():
         if s0["stage"] != "submitted":
             continue
+        restore(name, s0["hash"])
         try:
             s, h = plugin.load(name)
         except plugin.PluginError as e:
@@ -212,11 +281,22 @@ def evaluate_submitted(ledger, now=None, loader=None):
         bars = loader(s)
         m = research_metrics(s, h, ledger, {k: v[v.index < pd.Timestamp(L.HOLDOUT_START, tz="UTC")] for k, v in bars.items()})
         if h not in trials(ledger):
-            _log_trial(ledger, name, h, m, "evaluator")
+            _log_trial(ledger, name, h, m, "evaluator", s=s)
         passed, reasons = gates.research_gate(m)
         if not passed:
-            _stage(ledger, name, h, "submitted", "rejected", reasons, research=_slim(m))
-            out.append((name, "rejected"))
+            tpass, treasons = trial_gates.trial_screen(m)
+            if not tpass:
+                _stage(ledger, name, h, "submitted", "rejected", reasons + ["trial screen: " + r for r in treasons],
+                       research=_slim(m))
+                out.append((name, "rejected"))
+                continue
+            if sum(1 for v in state(ledger).values() if v["stage"] == "trial" and v["asset"] == s.asset) >= T.MAX_IN_TRIAL \
+                    and not evict_for(ledger, name, now, s.asset):
+                out.append((name, "waiting: trial lane full"))
+                continue
+            _stage(ledger, name, h, "submitted", "trial", ["failed the strict research gate, passed the trial screen: "
+                                                           + "; ".join(reasons)], research=_slim(m))
+            out.append((name, "trial"))
             continue
         live = state(ledger)
         if sum(1 for v in live.values() if v["stage"] == "shadow") >= L.MAX_IN_STAGE["shadow"]:
@@ -243,6 +323,45 @@ def evaluate_submitted(ledger, now=None, loader=None):
             _stage(ledger, name, h, "submitted", "rejected", hreasons, research=_slim(m))
             out.append((name, "rejected"))
     return out
+
+
+def trial_fills(name, since, s=None, bars=None, rows=None, seed=0):
+    """Summary of a strategy's real lab fills since `since`, plus PSR, random-entry p and total P/L."""
+    from agent import lab_trader
+    fl = lab_trader.fills(name, since, rows)
+    rets = [float(r.get("ret") or 0) for r in fl]
+    f = stats.summary(rets)
+    f["psr"] = stats.psr(f["sharpe"], 0, f["trades"], f["skew"], f["kurt"])
+    f["random_p"] = 1.0
+    if s is not None and bars and fl:
+        class _T:  # engine.random_baseline only needs each trade's symbol
+            def __init__(self, sym):
+                self.symbol = sym
+        fake = [_T(r["symbol"]) for r in fl if r.get("symbol") in bars]
+        base = engine.random_baseline(s, bars, since, max(r["time"] for r in fl), fake, L.RANDOM_DRAWS, seed) if fake else []
+        f["random_p"] = stats.random_p(f["mean"], base) if len(base) else 1.0
+    f["pl"] = round(sum(float(r.get("pl") or 0) for r in fl), 2)
+    eq = [float(r["equity"]) for r in fl if r.get("equity")]
+    f["loss_pct"] = f["pl"] / eq[-1] if eq else 0.0
+    return f
+
+
+def evict_for(ledger, newcomer, now=None, asset="crypto"):
+    """Make room in a full trial lane: retire the worst trial with >= TRIAL_MIN_DAYS and no positive fills."""
+    now = _now(now)
+    worst = None
+    for name, st in state(ledger).items():
+        if st["stage"] != "trial" or st["asset"] != asset or _days(st["since"], now) < T.TRIAL_MIN_DAYS:
+            continue
+        f = trial_fills(name, st["since"])
+        if f["mean"] <= 0 and (worst is None or f["mean"] < worst[0]):
+            worst = (f["mean"], name, st)
+    if not worst:
+        return False
+    _, name, st = worst
+    _stage(ledger, name, st["hash"], "trial", "retired",
+           [f"evicted for {newcomer}: no positive fills after {_days(st['since'], now)} days"])
+    return True
 
 
 def _slim(m):
@@ -295,6 +414,9 @@ def review_live(ledger, now=None, loader=None):
             out.append((name, "retired"))
             continue
         bars = loader(s)
+        if st["stage"] == "trial":
+            out.append((name, review_trial(ledger, name, s, h, st, bars, now)))
+            continue
         trades = engine.run(s, bars, st["shadow_since"], now)
         fwd = stats.summary([t.net_ret for t in trades])
         recent_r = [t.net_ret for t in trades][-L.RETIRE_WINDOW:]
@@ -313,7 +435,7 @@ def review_live(ledger, now=None, loader=None):
         count = lambda stg: sum(1 for v in live.values() if v["stage"] == stg)
         if st["stage"] == "shadow":
             ok, reasons = gates.shadow_to_paper(fwd, research, days, match)
-            if ok and count("paper") < L.MAX_IN_STAGE["paper"]:
+            if ok and count("paper") < STAGE_MAX["paper"]:
                 _stage(ledger, name, h, "shadow", "paper", forward=fm)
                 out.append((name, "paper"))
                 continue
@@ -321,7 +443,7 @@ def review_live(ledger, now=None, loader=None):
             p_trades = [t for t in trades if pd.Timestamp(t.entry_time) >= pd.Timestamp(st["since"])]
             pf = stats.summary([t.net_ret for t in p_trades])
             ok, reasons = gates.paper_to_promoted(pf, days, stats.psr(pf["sharpe"], 0, pf["trades"], pf["skew"], pf["kurt"]))
-            if ok and count("promoted") < L.MAX_IN_STAGE["promoted"]:
+            if ok and count("promoted") < STAGE_MAX["promoted"]:
                 _stage(ledger, name, h, "paper", "promoted", forward=fm)
                 out.append((name, "promoted"))
                 continue
@@ -330,19 +452,47 @@ def review_live(ledger, now=None, loader=None):
     return out
 
 
+def review_trial(ledger, name, s, h, st, bars, now):
+    """Trial lane: judged on real paper fills. Retire on losses / no signals / timeout, graduate to paper."""
+    days = _days(st["since"], now)
+    f = trial_fills(name, st["since"], s, bars, seed=seed_for(h))
+    match = signal_match(name, s, bars, st["shadow_since"], now)
+    fm = {**_slim(f), "pl": f["pl"], "loss_pct": round(f["loss_pct"], 5), "random_p": f["random_p"],
+          "signal_match": match, "days_in_stage": days, "basis": "real paper fills"}
+    why = trial_gates.trial_retire(f, f["loss_pct"], days, st.get("research") or {}, match)
+    if why:
+        _stage(ledger, name, h, "trial", "retired", why, forward=fm)
+        return "retired"
+    ok, reasons = trial_gates.trial_graduates(f, days, match)
+    if ok and sum(1 for v in state(ledger).values() if v["stage"] == "paper") < STAGE_MAX["paper"]:
+        _stage(ledger, name, h, "trial", "paper", ["trial fills passed the holdout thresholds"], forward=fm)
+        return "paper"
+    ledger.append("check", strategy=name, hash=h, stage="trial", forward=fm, waiting_on=reasons[:4])
+    return "stays in trial"
+
+
 def allocations(ledger):
-    """Equity fraction per paper/promoted strategy, capped per stage and in total."""
+    """Equity fraction per trial/paper/promoted strategy, capped per stage and in total, per asset class."""
+    from . import stock_limits as SL
     st = state(ledger)
-    order = sorted((v["since"], k) for k, v in st.items() if v["stage"] in ("promoted", "paper"))
-    order.sort(key=lambda x: (st[x[1]]["stage"] != "promoted", x[0]))
-    out, total = {}, 0.0
+    rank = {"promoted": 0, "paper": 1, "trial": 2}
+    order = sorted((v["since"], k) for k, v in st.items() if v["stage"] in rank)
+    order.sort(key=lambda x: (rank[st[x[1]]["stage"]], x[0]))
+    out, totals = {}, {"crypto": 0.0, "stock": 0.0}
     for _, name in order:
-        cap = min(L.STAGE_CAP_PCT[st[name]["stage"]], L.LAB_TOTAL_CAP_PCT - total)
+        asset = st[name].get("asset", "crypto")
+        if asset == "stock":
+            cap = min(SL.STOCK_STAGE_CAP_PCT[st[name]["stage"]], SL.STOCK_LAB_TOTAL_CAP_PCT - totals["stock"])
+        else:
+            cap = min(STAGE_CAP[st[name]["stage"]], L.LAB_TOTAL_CAP_PCT - totals["crypto"])
         if cap <= 0:
-            break
-        out[name] = {"stage": st[name]["stage"], "cap_pct": round(cap, 4), "hash": st[name]["hash"]}
-        total += cap
-    return {"updated": now_iso(), "total_cap_pct": round(total, 4), "live_orders": False, "strategies": out}
+            continue
+        out[name] = {"stage": st[name]["stage"], "cap_pct": round(cap, 4), "hash": st[name]["hash"], "asset": asset}
+        totals[asset] += cap
+    total = totals["crypto"]
+    # live_orders: agent/lab_trader.py (run by crypto-tick) places paper orders for these strategies.
+    return {"updated": now_iso(), "total_cap_pct": round(total, 4), "stock_total_cap_pct": round(totals["stock"], 4),
+            "live_orders": True, "strategies": out}
 
 
 def write_allocations(ledger):
@@ -407,12 +557,22 @@ def brief(ledger=None, now=None):
            f"**{bar:.3f}** (at {L.MIN_RESEARCH_TRADES} trades) to pass the deflated-Sharpe gate; the bar rises with every new version.",
            f"- Budget tonight: {L.MAX_BACKTESTS_PER_NIGHT - used} backtests, "
            f"{L.MAX_NEW_PER_NIGHT - count_today(ledger, 'submit', now)} submissions.",
-           f"- Research window {L.RESEARCH_START} to {L.HOLDOUT_START}. Costs {L.COST_PER_SIDE:.2%} per side.", "",
+           f"- Research window {L.RESEARCH_START} to {L.HOLDOUT_START}. Costs {L.COST_PER_SIDE:.2%} per side.",
+           f"- Trial lane: a version that misses the strict gate but has >= {T.TRIAL_MIN_TRADES} trades, a mean of at least "
+           f"{T.TRIAL_MIN_MEAN:+.2%} per trade after costs, >= {T.TRIAL_MIN_FOLDS_POSITIVE}/{L.WF_FOLDS} positive folds, random-entry p <= {T.TRIAL_MAX_RANDOM_P} "
+           f"and no lookahead gets real paper orders at {T.TRIAL_CAP_PCT:.1%} of equity. "
+           f"{sum(1 for v in st.values() if v['stage'] == 'trial')}/{T.MAX_IN_TRIAL} trial slots in use.",
+           f"- Nights in a row with nothing submitted: **{idle_nights(ledger, now)}**.", "",
            "## Strategies by stage", ""]
-    for stage in ("promoted", "paper", "shadow", "submitted"):
+    for stage in ("promoted", "paper", "trial", "shadow", "submitted"):
         names = [k for k, v in st.items() if v["stage"] == stage]
         out.append(f"- {stage}: {', '.join(names) if names else 'none'}")
-    out += ["", "## Research history (newest first)", "", "| strategy | outcome | trades | mean/trade | DSR | rand p | why | idea |", "|---|---|---|---|---|---|---|---|"]
+    live_fills = [(k, trial_fills(k, v["since"])) for k, v in st.items() if v["stage"] in ("trial", "paper", "promoted")]
+    if live_fills:
+        out += ["", "## Real paper fills of live lab strategies", "", "| strategy | fills | mean/trade | P/L $ |", "|---|---|---|---|"]
+        out += [f"| {k} | {f['trades']} | {f['mean']:+.3%} | {f['pl']:+.2f} |" for k, f in live_fills]
+    out += ["", "## Research history (newest first)", "", "| strategy | asset | outcome | trades | mean/trade | DSR | rand p | trial screen | why | idea |",
+            "|---|---|---|---|---|---|---|---|---|---|"]
     last_trial = {}
     for r in rows:
         if r["event"] == "trial":
@@ -425,11 +585,24 @@ def brief(ledger=None, now=None):
         if any(r["event"] == "holdout" and r["strategy"] == name and not r["passed"] for r in rows):
             why = "failed the holdout"   # holdout numbers are never shown to the agent
         idea = (s or {}).get("hypothesis") or t.get("note") or ""
-        out.append(f"| {name} | {outcome} | {t.get('trades', '')} | {t.get('mean', 0):+.3%} | {t.get('dsr', 0):.2f} | "
-                   f"{t.get('random_p', 1):.2f} | {why[:120]} | {idea[:120]} |")
+        screen = ("pass" if trial_gates.trial_screen(t)[0] else "fail") if t else ""
+        asset = f"{t.get('asset', 'crypto')} {t.get('side', 'long')}"
+        out.append(f"| {name} | {asset} | {outcome} | {t.get('trades', '')} | {t.get('mean', 0):+.3%} | {t.get('dsr', 0):.2f} | "
+                   f"{t.get('random_p', 1):.2f} | {screen} | {why[:120]} | {idea[:120]} |")
     BRIEF_FILE.parent.mkdir(parents=True, exist_ok=True)
     BRIEF_FILE.write_text("\n".join(out) + "\n")
     return BRIEF_FILE
+
+
+def idle_nights(ledger, now=None):
+    """Consecutive nights (UTC days, up to yesterday) with no submission at all. The lab's stuck-meter."""
+    now = _now(now)
+    days = {_day(r["ts"]) for r in ledger.rows() if r["event"] == "submit"}
+    first = min((_day(r["ts"]) for r in ledger.rows()), default=None)
+    n, d = 0, now.date() - timedelta(days=1)
+    while first and d.isoformat() >= first and d.isoformat() not in days:
+        n, d = n + 1, d - timedelta(days=1)
+    return n
 
 
 def results_tsv(ledger=None):
@@ -467,6 +640,10 @@ def recap(ledger=None, now=None, hours=24):
         "roster": {stg: [k for k, v in st.items() if v["stage"] == stg] for stg in LIVE_STAGES},
         "allocations": allocations(ledger)["strategies"], "violations": [r.get("paths") for r in violations],
         "holdout_used": f"{holdouts}/{L.HOLDOUT_BUDGET}",
+        "auto_submitted": [r["strategy"] for r in recent if r["event"] == "submit" and r.get("by") == "evaluator"],
+        "idle_nights": idle_nights(ledger, now + timedelta(days=1)),
+        "fills": {k: {x: f[x] for x in ("trades", "mean", "pl")} for k, f in
+                  ((k, trial_fills(k, v["since"])) for k, v in st.items() if v["stage"] in ("trial", "paper", "promoted"))},
     }
     md = [f"# Strategy lab {summary['date']}", "",
           f"Tried {len(tried)} strategy versions ({len(crashes)} crashed), {summary['trials_total']} distinct versions all time. "
@@ -476,6 +653,16 @@ def recap(ledger=None, now=None, hours=24):
     if not summary["moves"]:
         md.append("- No stage changes.")
     md += ["", "Live roster: " + ", ".join(f"{k}: {', '.join(v) or 'none'}" for k, v in summary["roster"].items())]
+    if summary["auto_submitted"]:
+        md.append(f"\nThe evaluator auto-submitted {', '.join(summary['auto_submitted'])} (the agent left them unsubmitted).")
+    if summary["fills"]:
+        md += ["", "Real paper fills since each strategy went live (net of fees):"]
+        md += [f"- {k}: {f['trades']} fills, mean {f['mean']:+.2%}/trade, P/L ${f['pl']:+.2f}" for k, f in summary["fills"].items()]
+    if summary["idle_nights"] >= 2:
+        md.append(f"\nWARNING: STUCK. {summary['idle_nights']} nights in a row with nothing submitted to the gates. "
+                  "Check logs/lab.log for the agent run and the brief for what it saw.")
+    if not any(summary["roster"].values()):
+        md.append("\nWARNING: no lab strategy is live (shadow, trial, paper or promoted), so the lab is not testing anything.")
     if violations:
         md.append(f"\nWARNING: the research agent tried to edit files outside lab/strategies/: {summary['violations']} (reverted).")
     if holdouts >= L.HOLDOUT_BUDGET:

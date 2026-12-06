@@ -118,6 +118,11 @@ def tick(dry_run=False):
     clock = api.clock()
     try:
         _tick(api, clock, dry_run)
+        try:   # strategy-lab stock plugins; a lab error never stops the sleeve
+            from . import lab_trader
+            lab_trader.stock_tick(api, clock, dry_run)
+        except Exception as e:
+            print(f"[lab] stock tick failed: {type(e).__name__}: {e}")
     finally:
         write_status(api, clock)
 
@@ -434,7 +439,7 @@ def review_data():
             exit_at = fs[-1]["transaction_time"] if fs else None
         pl = None if exit_px is None else (exit_px - entry_px) * qty * (1 if side == "long" else -1)
         cat = j.get("catalyst") or {}
-        trades.append({"symbol": sym, "side": side, "kind": j.get("kind"), "qty": qty,
+        trades.append({"symbol": sym, "side": side, "kind": j.get("kind"), "qty": qty, "order_id": o.get("id"),
                        "entry_at": o["filled_at"], "entry": entry_px, "exit_at": exit_at, "exit": exit_px,
                        "exit_reason": how, "pl": None if pl is None else round(pl, 2),
                        "signal": j.get("signal"), "catalyst_reason": cat.get("reason"),
@@ -448,6 +453,11 @@ def review_data():
            "params": config.P, "trades": trades, "fills": fills}
     config.JOURNAL_DIR.mkdir(exist_ok=True)
     (config.JOURNAL_DIR / f"{_today_et()}-results.json").write_text(json.dumps(out, indent=2))
+    try:   # finished lab stock trades -> journal/<date>-lab-trades.jsonl (the lab judges trials on these)
+        from . import lab_trader
+        lab_trader.record_stock_fills(trades, eq)
+    except Exception as e:
+        print(f"[lab] recording stock fills failed: {e}")
 
     def t(ts):
         return datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(ET).strftime("%H:%M") if ts else "?"

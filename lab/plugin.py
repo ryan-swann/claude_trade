@@ -16,9 +16,14 @@ A plugin is one file `lab/strategies/<name>.py` holding one subclass of `Strateg
             return (df["c"] > ema) & (df["c"] > df["h"].shift(1).rolling(24).max())
 
 `entries` gets one symbol's bars (UTC index, columns o h l c v, oldest first) and returns a boolean
-Series on the same index. True on a bar means "enter long at the NEXT bar's open". The engine handles
+Series on the same index. True on a bar means "enter at the NEXT bar's open". The engine handles
 exits (stop, target, time stop), costs and sizing; a plugin cannot place orders, read files or import
 anything beyond math/numpy/pandas.
+
+Stock plugins set `asset = "stock"`: 5Min or 15Min bars of regular-session IEX data for names in
+universe.txt (default: the 30 largest), `side = "long"` or `"short"`, entries only 9:35 AM to 3:30 PM ET,
+and the engine closes every position by the end of the day (see lab/stock_limits.py). `df` then also has
+a `session` column (the New York trading date) so plugins can reset per day, e.g. for VWAP or the open.
 """
 import ast
 import hashlib
@@ -26,9 +31,9 @@ import importlib.util
 import re
 from pathlib import Path
 
-from agent import crypto
+from agent import config, crypto
 
-from . import limits
+from . import limits, stock_limits
 
 STRATEGY_DIR = Path(__file__).resolve().parent / "strategies"
 NAME_RE = re.compile(r"^[a-z][a-z0-9_]{2,47}$")
@@ -50,8 +55,10 @@ class Strategy:
     name = ""
     hypothesis = ""
     source = ""
+    asset = "crypto"            # or "stock"
+    side = "long"               # "short" for stock plugins only
     timeframe = "15Min"
-    symbols = limits.SYMBOLS
+    symbols = None              # None: every crypto symbol, or the default stock list
     params = {}
     stop_pct = 0.025
     tp_pct = 0.05
@@ -95,15 +102,53 @@ def static_check(text):
     return sorted(set(problems))
 
 
-def validate(s):
-    """Check a loaded plugin's declared settings against the lab and crypto limits."""
+def symbols_of(s):
+    if s.symbols:
+        return tuple(s.symbols)
+    return stock_limits.DEFAULT_STOCK_SYMBOLS if s.asset == "stock" else limits.SYMBOLS
+
+
+def timeframes(asset):
+    return stock_limits.STOCK_TIMEFRAMES if asset == "stock" else limits.TIMEFRAMES
+
+
+def validate_stock(s):
     problems = []
+    if s.timeframe not in stock_limits.STOCK_TIMEFRAMES:
+        problems.append(f"stock timeframe must be one of {sorted(stock_limits.STOCK_TIMEFRAMES)}")
+    syms = tuple(s.symbols or ())
+    if not syms or not set(syms) <= set(stock_limits.STOCK_SYMBOLS):
+        problems.append("symbols must be a non-empty subset of universe.txt")
+    if len(syms) > stock_limits.MAX_STOCK_SYMBOLS:
+        problems.append(f"at most {stock_limits.MAX_STOCK_SYMBOLS} stock symbols per plugin")
+    for key, attr in (("stop_loss_pct", "stop_pct"), ("take_profit_pct", "tp_pct")):
+        lo, hi = config.BOUNDS[key]
+        if not (lo <= float(getattr(s, attr)) <= hi):
+            problems.append(f"{attr} must be in [{lo}, {hi}]")
+    mins = stock_limits.STOCK_TIMEFRAMES.get(s.timeframe, 5)
+    if not (1 <= int(s.max_hold_bars) and int(s.max_hold_bars) * mins <= 390):
+        problems.append("max_hold_bars must be >= 1 and fit inside one session (390 minutes)")
+    return problems
+
+
+def validate(s):
+    """Check a loaded plugin's declared settings against the lab and crypto / stock limits."""
+    problems = []
+    if s.asset not in ("crypto", "stock"):
+        return ["asset must be 'crypto' or 'stock'"]
+    if s.side not in ("long", "short") or (s.side == "short" and s.asset != "stock"):
+        problems.append("side must be 'long' (crypto) or 'long'/'short' (stock)")
+    s.symbols = symbols_of(s)
     if not NAME_RE.match(s.name or ""):
         problems.append("name must be lower_snake_case, 3-48 chars")
     if len((s.hypothesis or "").strip()) < 40:
         problems.append("hypothesis must state the idea and why it should work (40+ chars)")
     if not (s.source or "").strip():
         problems.append("source must name where the idea came from")
+    if not isinstance(s.params, dict):
+        problems.append("params must be a dict")
+    if s.asset == "stock":
+        return problems + validate_stock(s)
     if s.timeframe not in limits.TIMEFRAMES:
         problems.append(f"timeframe must be one of {sorted(limits.TIMEFRAMES)}")
     syms = tuple(s.symbols or ())
@@ -120,8 +165,6 @@ def validate(s):
     mins = limits.TIMEFRAMES.get(s.timeframe, 15)
     if not (1 <= int(s.max_hold_bars) and int(s.max_hold_bars) * mins <= max_hours * 60):
         problems.append(f"max_hold_bars must be >= 1 and at most {max_hours}h")
-    if not isinstance(s.params, dict):
-        problems.append("params must be a dict")
     return problems
 
 

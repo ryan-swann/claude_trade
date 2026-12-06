@@ -37,14 +37,14 @@ jobs:
       - name: Loop commits stay in scope
         if: github.event_name == 'push'
         run: |
-          # Commits made by the nightly lab runner ("lab night: ..." / "lab shadow: ...") may only touch
+          # Commits made by the lab runner ("lab night: ..." / "lab research: ..." / "lab shadow: ...") may only touch
           # lab/strategies/, lablog/ and journal/*-lab.*.
           base="${{ steps.base.outputs.ref }}"
           [ -z "$base" ] && exit 0
           bad=0
           for c in $(git rev-list "$base..HEAD"); do
             msg=$(git log -1 --format=%s "$c")
-            case "$msg" in "lab night:"*|"lab shadow:"*) ;; *) continue ;; esac
+            case "$msg" in "lab night:"*|"lab shadow:"*|"lab research:"*) ;; *) continue ;; esac
             for f in $(git diff-tree --no-commit-id --name-only -r "$c"); do
               case "$f" in lab/strategies/*.py|lablog/*|journal/*-lab.md|journal/*-lab.json) ;;
                 *) echo "::error::$c ($msg) touched $f"; bad=1 ;; esac

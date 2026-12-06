@@ -226,7 +226,7 @@ def test_allocations_capped():
         led_rows.append({"event": "stage", "strategy": f"s{i}", "hash": str(i), "from": "x", "to": stg,
                          "ts": f"2026-11-0{i + 1}T01:00:00Z"})
     a = loop.allocations(FakeLedger())
-    assert a["total_cap_pct"] <= L.LAB_TOTAL_CAP_PCT + 1e-9 and a["live_orders"] is False
+    assert a["total_cap_pct"] <= L.LAB_TOTAL_CAP_PCT + 1e-9 and a["live_orders"] is True
     assert all(v["cap_pct"] <= L.STAGE_CAP_PCT[v["stage"]] for v in a["strategies"].values())
 
 

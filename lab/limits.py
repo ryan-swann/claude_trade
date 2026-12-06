@@ -24,8 +24,8 @@ HOLDOUT_END = "2026-11-01"
 HOLDOUT_BUDGET = 40            # total holdout evaluations before the window is "spent" and must be rolled
 
 # ---- Nightly budget for the proposing agent.
-MAX_NEW_PER_NIGHT = 3          # strategies submitted per night
-MAX_BACKTESTS_PER_NIGHT = 12   # research backtests per night (every one is a counted trial)
+MAX_NEW_PER_NIGHT = 8          # strategies submitted per day (all runs together; raised from 3 by Ryan, 2026-12-04)
+MAX_BACKTESTS_PER_NIGHT = 48   # research backtests per day, hourly + nightly runs together (every one is a counted trial; raised from 12 by Ryan, 2026-12-04)
 MAX_HOLDOUT_PER_NIGHT = 2
 MAX_STRATEGY_LINES = 200
 
