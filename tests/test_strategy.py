@@ -34,3 +34,16 @@ def test_modest_extension_still_trades():
     f = feats(4.82, 5.45, 4.825, 5.6)
     f["vwap"] = 5.3
     assert signal(f, P)[0] == "buy"
+
+
+def test_huge_move_without_catalyst_is_skipped():
+    f = feats(5.22, 6.505, 5.22, 7.65)
+    f["vwap"] = 7.4962
+    side, _, why = signal(f, P)
+    assert side is None and "too large" in why
+
+
+def test_huge_move_with_catalyst_still_trades():
+    f = feats(5.22, 6.505, 5.22, 7.65)
+    f["vwap"] = 7.4962
+    assert signal(f, P, "long")[0] == "buy"

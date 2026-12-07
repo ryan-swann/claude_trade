@@ -6,7 +6,7 @@
   "min_move_pct": 0.02,
   "min_or_range_pct": 0.0075,
   "stop_loss_pct": 0.02,
-  "take_profit_pct": 0.04,
+  "take_profit_pct": 0.025,
   "position_pct": 0.2,
   "max_positions": 5,
   "max_entries_per_day": 12,
@@ -31,7 +31,7 @@
   "_crypto_note": "Crypto sleeve (agent/crypto.py): long-only, 24/7, all coins together capped at 10% of equity (hard). Clamped to CRYPTO_BOUNDS.",
   "crypto_enabled": true,
   "crypto_symbols": ["BTC/USD", "ETH/USD", "SOL/USD", "XRP/USD", "DOGE/USD", "LINK/USD", "AVAX/USD", "LTC/USD"],
-  "crypto_position_pct": 0.05,
+  "crypto_position_pct": 0.04,
   "crypto_max_positions": 2,
   "crypto_max_entries_per_day": 6,
   "crypto_stop_pct": 0.025,
@@ -42,7 +42,7 @@
   "crypto_ema_bars": 96,
   "crypto_news_min_score": 0.7,
   "crypto_news_confirm_pct": 0.005,
-  "crypto_max_spread_pct": 0.003,
+  "crypto_max_spread_pct": 0.004,
   "crypto_cooldown_hours": 4,
   "crypto_max_llm_calls": 96
 }

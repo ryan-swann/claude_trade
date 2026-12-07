@@ -43,8 +43,9 @@ def test_windows():
 
 
 def test_brackets():
-    assert bracket_prices(100.0, "buy", P) == (104.0, 98.0)
-    assert bracket_prices(100.0, "short", P) == (96.0, 102.0)
+    fixed = {"take_profit_pct": 0.04, "stop_loss_pct": 0.02}   # not the tunable params.json values
+    assert bracket_prices(100.0, "buy", fixed) == (104.0, 98.0)
+    assert bracket_prices(100.0, "short", fixed) == (96.0, 102.0)
 
 
 def bars(seq):

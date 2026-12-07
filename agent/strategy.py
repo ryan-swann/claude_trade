@@ -1,6 +1,7 @@
 """Opening-range breakout on stocks in play (catalyst / movers), confirmed by VWAP and volume."""
 
 MAX_VWAP_EXT = 0.08
+MAX_MOVE_NO_BIAS = 0.20
 
 
 def features(bars, avg_daily_volume, minutes_elapsed, or_minutes):
@@ -54,5 +55,8 @@ def signal(f, P, bias=None):
         return None, 0.0, "no Claude bias"
     if abs(f["move_pct"]) < P["min_move_pct"] and not bias:
         return None, 0.0, f"move {f['move_pct']:+.1%} too small without a catalyst"
+    # A huge move with no catalyst call can gap straight through the stop (ELRY 12-07: +47%, 2% stop filled at -14%).
+    if abs(f["move_pct"]) > MAX_MOVE_NO_BIAS and not bias:
+        return None, 0.0, f"move {f['move_pct']:+.1%} too large without a catalyst"
     score = f["rvol"] * (1 + abs(f["move_pct"]) * 10) * (1 + (P["bias_boost"] if bias else 0))
     return side, score, f"ORB {side}, rvol {f['rvol']:.1f}, move {f['move_pct']:+.1%}" + (f", bias {bias}" if bias else "")
