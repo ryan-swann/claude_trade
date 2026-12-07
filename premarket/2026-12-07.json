@@ -1,0 +1,980 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T14:35:15.555198+00:00",
+  "news": [
+    {
+      "time": "2026-12-07T14:32:27Z",
+      "symbols": [
+        "DIS"
+      ],
+      "headline": "MoffettNathanson Raises Price Target on The Walt Disney Company",
+      "summary": "Analyst firm MoffettNathanson has increased its price target for The Walt Disney Company from $135 to $150 while maintaining a Buy rating.",
+      "url": "https://www.marketscreener.com/news/moffettnathanson-lifts-price-target-on-walt-disney-to-150-from-135-keeps-buy-rating-ce7851d3db80fe2d"
+    },
+    {
+      "time": "2026-12-07T14:32:14Z",
+      "symbols": [
+        "MA"
+      ],
+      "headline": "TD Cowen Adjusts Price Target on Mastercard",
+      "summary": "TD Cowen has updated its price target for Mastercard Incorporated, increasing it from $726 to $781.",
+      "url": "https://www.marketscreener.com/news/td-cowen-adjusts-price-target-on-mastercard-to-781-from-726-ce7851d3da8afe21"
+    },
+    {
+      "time": "2026-12-07T14:32:07Z",
+      "symbols": [
+        "VZ"
+      ],
+      "headline": "Verizon to Acquire Fidium for $6.5 Billion",
+      "summary": "Verizon Communications Inc. has agreed to acquire fiber-optic broadband operator Fidium in a transaction valued at $6.5 billion.",
+      "url": "https://www.marketscreener.com/news/verizon-to-acquire-fidium-for-6-5-billion-array-sells-spectrum-licenses-for-1-5-billion-ce7851d3dd8bf12c"
+    },
+    {
+      "time": "2026-12-07T14:31:50Z",
+      "symbols": [
+        "PEP"
+      ],
+      "headline": "PepsiCo Announces Timing for 2026 Financial Results",
+      "summary": "PepsiCo, Inc. has scheduled the release of its fourth-quarter and full-year 2026 financial results for February 10, 2027.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261207ny12884/pepsico-announces-timing-and-availability-of-fourth-quarter-and-full-year-2026-financial-results"
+    },
+    {
+      "time": "2026-12-07T14:31:47Z",
+      "symbols": [
+        "GE"
+      ],
+      "headline": "GE Aerospace Global CISO Inducted into 2027 CSO Hall of Fame",
+      "summary": "Greg Barnes, Global CISO of GE Aerospace, has been named an inductee into the 2027 CSO Hall of Fame.",
+      "url": "https://www.newswire.com/newsroom/en/publishing-and-media/2027-cso-award-winners-and-hall-of-fame-inductees-to-be-recognized-at-the-cso-cybers-1548867"
+    },
+    {
+      "time": "2026-12-07T14:31:47Z",
+      "symbols": [
+        "GE"
+      ],
+      "headline": "Analyst Maintains Buy Rating for GE Aerospace",
+      "summary": "Analyst David E. Strauss has maintained a Buy rating and a $380 price target for GE Aerospace.",
+      "url": "https://www.moomoo.com/hans/news/post/1006850696/wells-fargo-maintains-ge-aerospace-geus-with-buy-rating-maintains"
+    },
+    {
+      "time": "2026-12-07T14:31:46Z",
+      "symbols": [
+        "JPM"
+      ],
+      "headline": "JPMorgan Chase Faces Regulatory Scrutiny Over AI Agent Liability Clauses",
+      "summary": "Regulators are investigating new terms of service at major banks, including JPMorgan Chase, that hold customers liable for losses involving AI agents.",
+      "url": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
+    },
+    {
+      "time": "2026-12-07T14:31:44Z",
+      "symbols": [
+        "ORCL"
+      ],
+      "headline": "Oracle Announces Date for Second Quarter Fiscal Year 2027 Earnings Release",
+      "summary": "Oracle Corporation has scheduled the release of its financial results for the second quarter of fiscal year 2027 for December 14, 2026.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261207sf12731/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement"
+    },
+    {
+      "time": "2026-12-07T14:31:40Z",
+      "symbols": [
+        "QCOM"
+      ],
+      "headline": "Zephyr 4.5 Adds Support for Qualcomm Hexagon Processor Architectures",
+      "summary": "The release of Zephyr 4.5 includes new support for Qualcomm Hexagon processor architectures, expanding the hardware environments available to developers.",
+      "url": "https://techedgeai.com/zephyr-4-5-adds-networking-and-security-features-for-iot/"
+    },
+    {
+      "time": "2026-12-07T14:31:39Z",
+      "symbols": [
+        "IBM"
+      ],
+      "headline": "IBM Announces Post-Quantum Cryptography Event Series",
+      "summary": "IBM has launched a new event series aimed at assisting organizations in navigating the transition to post-quantum cryptographic standards.",
+      "url": "https://www.prnewswire.com/news-releases/ibm-accelerates-efforts-to-help-businesses-and-governments-transition-to-post-quantum-cryptography-302958806.html"
+    },
+    {
+      "time": "2026-12-07T14:31:37Z",
+      "symbols": [
+        "ABBV"
+      ],
+      "headline": "Halozyme Therapeutics and AbbVie Sign Global Collaboration Agreement",
+      "summary": "AbbVie has entered into a global collaboration and license agreement to utilize Halozyme's ENHANZE drug delivery technology for subcutaneous immunology therapies.",
+      "url": "https://www.prnewswire.com/news-releases/halozyme-announces-global-collaboration-and-license-agreement-with-abbvie-to-develop-subcutaneous-formulations-for-multiple-immunology-targets-using-its-enhanze-technology-302958429.html"
+    },
+    {
+      "time": "2026-12-07T14:01:51Z",
+      "symbols": [
+        "ACN"
+      ],
+      "headline": "Accenture Terminates Americas CEO John Walsh and Appoints Manish Sharma",
+      "summary": "Accenture has terminated John Walsh, its CEO of the Americas, for cause following an investigation into an undisclosed personal relationship with an employee. Manish Sharma, the company's Chief Strategy and Reinvention Services Officer, has been appointed as his successor, effective immediately.",
+      "url": "https://www.quantisnow.com/insight/accenture-plc-filed-sec-form-8-k-leadership-update-financial-statements-6818140"
+    },
+    {
+      "time": "2026-12-07T13:02:26Z",
+      "symbols": [
+        "ADBE"
+      ],
+      "headline": "JPMorgan Adjusts Price Target on Adobe to $270 From $315",
+      "summary": "JPMorgan has revised its price target for Adobe Inc. downward to $270 from the previous target of $315.",
+      "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-adobe-to-270-from-315-ce7851d3db8ef121"
+    },
+    {
+      "time": "2026-12-07T13:01:49Z",
+      "symbols": [
+        "CRM"
+      ],
+      "headline": "Salesforce Insider David Kirk Purchases Shares",
+      "summary": "Salesforce insider David Kirk acquired company shares valued at approximately US$999,000.",
+      "url": "https://www.moomoo.com/hans/news/post/1006850949/bullish-salesforce-insiders-loaded-up-on-us-2-50m-of"
+    },
+    {
+      "time": "2026-12-07T13:01:36Z",
+      "symbols": [
+        "ORCL"
+      ],
+      "headline": "Oracle Fusion Cloud ERP Named a Champion in 2026 Emotional Footprint Report",
+      "summary": "Infotech recognized Oracle Fusion Cloud ERP as a 'Champion' in its 2026 Enterprise Resource Planning Emotional Footprint Report based on user sentiment and vendor relationship metrics.",
+      "url": "https://ai-techpark.com/infotechs-2026-report-highlights-four-champion-erp-solutions/"
+    },
+    {
+      "time": "2026-12-07T13:01:34Z",
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Space42 and Amazon Leo Announce Partnership for Broadband Services in the UAE",
+      "summary": "Space42 and Amazon Leo have entered into an agreement to deliver high-capacity low Earth orbit (LEO) broadband services to public sector, enterprise, and residential customers in the UAE, with services expected by Q4 2027.",
+      "url": "https://www.newswirenz.co.nz/media-releases.html?id=1063484&headline=space42-and-amazon-leo-establish-low-earth-orbit-broadband-services-in-the-uae"
+    },
+    {
+      "time": "2026-12-07T13:01:34Z",
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Amazon Participates in Blue Origin's $10 Billion Series A Funding Round",
+      "summary": "Amazon has invested in Blue Origin's first external funding round, which raised over $10 billion at a $140 billion valuation to accelerate the development of rocket manufacturing and satellite constellations.",
+      "url": "https://michaelwest.com.au/blue-origins-first-fundraising-tops-us10-billion/"
+    },
+    {
+      "time": "2026-12-07T12:32:27Z",
+      "symbols": [
+        "PG"
+      ],
+      "headline": "RBC Capital Markets Raises Price Target on The Procter & Gamble Company",
+      "summary": "RBC Capital Markets increased its price target for The Procter & Gamble Company to $195 from $181 while maintaining an \"Outperform\" rating.",
+      "url": "https://www.marketscreener.com/news/rbc-raises-price-target-on-procter-gamble-to-195-from-181-keeps-outperform-rating-ce7851d3db80fe23"
+    },
+    {
+      "time": "2026-12-07T12:32:13Z",
+      "symbols": [
+        "CRM"
+      ],
+      "headline": "Phillip Securities Upgrades Salesforce to Buy",
+      "summary": "Phillip Securities has upgraded its rating on Salesforce, Inc. from Neutral to Buy, setting a price target of $251.",
+      "url": "https://www.marketscreener.com/news/phillip-securities-upgrades-salesforce-to-buy-from-neutral-price-target-is-251-ce7851d3da89f020"
+    },
+    {
+      "time": "2026-12-07T12:32:12Z",
+      "symbols": [
+        "QCOM"
+      ],
+      "headline": "Fubon Securities Adjusts Price Target on QUALCOMM to $185 From $200",
+      "summary": "Fubon Securities has revised its price target for Qualcomm Incorporated, lowering it from $200 to $185.",
+      "url": "https://www.marketscreener.com/news/fubon-securities-adjusts-price-target-on-qualcomm-to-185-from-200-ce7851d3db8ef624"
+    },
+    {
+      "time": "2026-12-07T12:31:40Z",
+      "symbols": [
+        "IBM"
+      ],
+      "headline": "IBM Accelerates Efforts to Help Businesses and Governments Transition to Post-Quantum Cryptography",
+      "summary": "IBM has announced new initiatives to assist organizations in transitioning their security infrastructure to post-quantum cryptography standards.",
+      "url": "https://www.prnewswire.com/news-releases/ibm-accelerates-efforts-to-help-businesses-and-governments-transition-to-post-quantum-cryptography-302958806.html"
+    },
+    {
+      "time": "2026-12-07T12:31:38Z",
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "AWS Announces New AI Infrastructure and Agent Governance Tools at re:Invent 2026",
+      "summary": "AWS unveiled a suite of new AI-focused technologies, including the Trainium3SR inference system, the Amazon Ergo model, and the AWS Greenlight governance service, to support scalable and secure AI agent deployment.",
+      "url": "https://money.udn.com/money/story/12987/9925234?from=edn_newest_index"
+    },
+    {
+      "time": "2026-12-07T12:31:32Z",
+      "symbols": [
+        "NVDA"
+      ],
+      "headline": "NVIDIA CEO Jensen Huang Scheduled for House Intelligence Committee Testimony",
+      "summary": "NVIDIA CEO Jensen Huang is reportedly scheduled to testify before the U.S. House Intelligence Committee on December 10, 2026.",
+      "url": "https://www.moomoo.com/news/post/1006846209/us-equity-investors-to-focus-on-nvidia-as-huang-to"
+    },
+    {
+      "time": "2026-12-07T12:31:30Z",
+      "symbols": [
+        "JPM"
+      ],
+      "headline": "JPMorgan Chase Discloses Increased Voting Rights in Evotec SE",
+      "summary": "JPMorgan Chase & Co. reported an increase in its voting rights in German biotech company Evotec SE to 7.05%.",
+      "url": "https://www.finanzen.at/nachrichten/aktien/eqs-pvr-evotec-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036828103"
+    },
+    {
+      "time": "2026-12-07T12:31:29Z",
+      "symbols": [
+        "LLY"
+      ],
+      "headline": "Eli Lilly Reports Positive Phase 3 Results for Retatrutide in TRIUMPH-5 Trial",
+      "summary": "Eli Lilly announced that its investigational drug retatrutide demonstrated superior weight loss compared to its current blockbuster, Zepbound, in the head-to-head Phase 3 TRIUMPH-5 clinical trial.",
+      "url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html"
+    },
+    {
+      "time": "2026-12-07T11:32:54Z",
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "Jefferies Adjusts Price Target on Tesla to $435 From $375",
+      "summary": "Investment firm Jefferies has updated its price target for Tesla, Inc. shares, raising the target to $435 from the previous level of $375.",
+      "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-tesla-to-435-from-375-ce7851d3db8af026"
+    },
+    {
+      "time": "2026-12-07T11:32:47Z",
+      "symbols": [
+        "WFC"
+      ],
+      "headline": "Wells Fargo Downgrades thredUP to Equalweight",
+      "summary": "Wells Fargo research analysts downgraded thredUP Inc. from Overweight to Equalweight, with a price target of $2.",
+      "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-thredup-to-equalweight-from-overweight-price-target-is-2-ce7851d3db88f022"
+    },
+    {
+      "time": "2026-12-07T11:32:47Z",
+      "symbols": [
+        "WFC"
+      ],
+      "headline": "Wells Fargo Downgrades Carter's to Underweight",
+      "summary": "Wells Fargo research analysts downgraded Carter's, Inc. from Equalweight to Underweight, setting a price target of $30.",
+      "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-carter-s-to-underweight-from-equalweight-price-target-is-30-ce7851d3db88f123"
+    },
+    {
+      "time": "2026-12-07T11:32:09Z",
+      "symbols": [
+        "LLY"
+      ],
+      "headline": "William Blair Initiates Coverage of Eli Lilly and Company with Outperform Rating",
+      "summary": "Investment firm William Blair has initiated research coverage on Eli Lilly and Company, assigning the stock an Outperform rating.",
+      "url": "https://www.marketscreener.com/news/william-blair-initiates-eli-lilly-and-co-at-outperform-ce7851d3db8bf322"
+    },
+    {
+      "time": "2026-12-07T11:32:05Z",
+      "symbols": [
+        "META"
+      ],
+      "headline": "Meta to Launch Anti-Grooming Measures on Facebook and Instagram in the UK",
+      "summary": "Meta is introducing new safety protections on its platforms in the United Kingdom aimed at preventing the grooming of minors.",
+      "url": "https://www.marketscreener.com/news/meta-to-launch-anti-grooming-measures-on-facebook-instagram-in-uk-ce7851d3db88f224"
+    },
+    {
+      "time": "2026-12-07T11:31:53Z",
+      "symbols": [
+        "AAPL"
+      ],
+      "headline": "Apple Explores Potential App Store for AI Agents",
+      "summary": "Apple has reportedly held internal discussions regarding the creation of an App Store specifically for artificial intelligence agents.",
+      "url": "https://www.marketscreener.com/news/apple-held-internal-talks-to-create-app-store-for-ai-agents-ce7851d3d88afe27"
+    },
+    {
+      "time": "2026-12-07T11:31:51Z",
+      "symbols": [
+        "KO"
+      ],
+      "headline": "RBC Capital Markets Raises Price Target for The Coca-Cola Company",
+      "summary": "RBC Capital Markets has increased its price target for The Coca-Cola Company from $96 to $105 while maintaining an 'Outperform' rating.",
+      "url": "https://www.finanzen.ch/analyse/coca-cola-outperform-1124828"
+    },
+    {
+      "time": "2026-12-07T11:31:39Z",
+      "symbols": [
+        "PEP"
+      ],
+      "headline": "PepsiCo India and the^delta prize Announce Winners of the rapid re.gen Challenge",
+      "summary": "PepsiCo India and the^delta prize have selected ten organizations for the rapid re.gen Challenge, an initiative focused on accelerating soil regeneration across India.",
+      "url": "https://www.prnewswire.com/in/news-releases/pepsico-india-and-thedelta-prize-select-ten-organisations-for-the-rapid-regen-challenge-to-accelerate-soil-regeneration-in-india-302959053.html"
+    },
+    {
+      "time": "2026-12-07T11:31:35Z",
+      "symbols": [
+        "JPM"
+      ],
+      "headline": "JPMorgan Chase Withdraws Major Holdings Notification for Bodycote Plc",
+      "summary": "JPMorgan Chase & Co. has formally withdrawn a previous regulatory notification regarding its major holdings in Bodycote Plc.",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70319815-bodycote-plc-holding-s-in-company-disregard-008.htm"
+    },
+    {
+      "time": "2026-12-07T11:31:35Z",
+      "symbols": [
+        "JPM"
+      ],
+      "headline": "JPMorgan Chase Strategic Investment Group Participates in Blue Origin Funding Round",
+      "summary": "JPMorgan Chase's Strategic Investment Group joined a funding round for space company Blue Origin, which is scaling manufacturing and satellite constellation deployment.",
+      "url": "https://michaelwest.com.au/blue-origins-first-fundraising-tops-us10-billion/"
+    },
+    {
+      "time": "2026-12-07T11:31:29Z",
+      "symbols": [
+        "MCD"
+      ],
+      "headline": "RBC Capital Markets Maintains Sector Perform Rating for McDonald's",
+      "summary": "RBC Capital Markets has maintained its 'Sector Perform' rating for McDonald's with a price target of $300.",
+      "url": "https://www.finanzen.ch/analyse/mcdonalds-sector-perform-1124829"
+    },
+    {
+      "time": "2026-12-07T11:31:23Z",
+      "symbols": [
+        "MSFT"
+      ],
+      "headline": "Microsoft Addresses December 2026 Exchange Server Vulnerability",
+      "summary": "Microsoft has issued a security advisory regarding a vulnerability in its Exchange Server software, identified as CVE-2026-145693.",
+      "url": "https://natlawreview.com/press-releases/epc-group-launches-exchange-zero-day-response-consulting-after-microsoft"
+    },
+    {
+      "time": "2026-12-07T02:01:36Z",
+      "symbols": [
+        "AMZN"
+      ],
+      "headline": "Bank of America Reaffirms Buy Rating on Amazon",
+      "summary": "Bank of America has reiterated its buy rating on Amazon, citing a strengthened position in artificial intelligence.",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F8_9a11c001-aded-49c3-9354-da32f19f3f6b"
+    },
+    {
+      "time": "2026-12-07T02:01:26Z",
+      "symbols": [
+        "JPM"
+      ],
+      "headline": "JPMorgan Chase CEO Jamie Dimon Criticizes Rising Costs of AI-Driven Cybersecurity",
+      "summary": "JPMorgan Chase CEO Jamie Dimon has expressed frustration over the increasing financial burden of paying technology companies to defend against AI-powered cyber threats.",
+      "url": "https://www.pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections/"
+    },
+    {
+      "time": "2026-12-07T02:01:23Z",
+      "symbols": [
+        "TSLA"
+      ],
+      "headline": "Tesla Expands Robotaxi Service Area in Austin",
+      "summary": "Tesla has significantly expanded the geofenced area for its robotaxi service in Austin, Texas, increasing the coverage by 56%.",
+      "url": "https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/"
+    },
+    {
+      "time": "2026-12-07T14:32:19Z",
+      "symbols": [
+        "PANW"
+      ],
+      "headline": "Wedbush Raises Price Target on Palo Alto Networks to $525 From $400",
+      "summary": "Wedbush Securities has increased its price target for Palo Alto Networks, Inc. to $525 from $400 while maintaining an 'Outperform' rating.",
+      "url": "https://www.marketscreener.com/news/wedbush-raises-price-target-on-palo-alto-networks-to-525-from-400-keeps-outperform-rating-ce7851d3da88f524"
+    },
+    {
+      "time": "2026-12-07T14:31:50Z",
+      "symbols": [
+        "SPGI"
+      ],
+      "headline": "OpenZeppelin, Part of S&P Global, Announces New Partnership",
+      "summary": "OpenZeppelin, a security standard for onchain finance and a part of S&P Global, has announced a new partnership to advance its security initiatives.",
+      "url": "https://www.prnewswire.com/news-releases/openzeppelin-now-a-part-of-sp-global-and-bitmine-to-launch-open-source-solutions-for-tokenized-deposits-and-funds-on-ethereum-302958478.html"
+    },
+    {
+      "time": "2026-12-07T14:31:49Z",
+      "symbols": [
+        "BMY"
+      ],
+      "headline": "Bristol Myers Squibb Launches Educational Initiative for Cardiomyopathy Patients in Poland",
+      "summary": "Bristol Myers Squibb has introduced an educational portal to support patients and families affected by cardiomyopathy.",
+      "url": "https://www.pap.pl/mediaroom/nowa-strona-edukacyjna-o-kardiomiopatii-wwwrozpoznajkardiomiopatiepl"
+    },
+    {
+      "time": "2026-12-07T13:02:50Z",
+      "symbols": [
+        "MDLZ"
+      ],
+      "headline": "RBC Raises Price Target on Mondelez International to $72 From $66",
+      "summary": "RBC Capital Markets has increased its price target for Mondelez International, Inc. from $66 to $72 while maintaining an 'Outperform' rating.",
+      "url": "https://www.marketscreener.com/news/rbc-raises-price-target-on-mondelez-international-to-72-from-66-keeps-outperform-rating-ce7851d3db80fe27"
+    },
+    {
+      "time": "2026-12-07T13:02:19Z",
+      "symbols": [
+        "HON"
+      ],
+      "headline": "JPMorgan Adjusts Price Target on Honeywell International to $260 From $241",
+      "summary": "JPMorgan has updated its price target for Honeywell International Inc., raising it from $241 to $260.",
+      "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-price-target-on-honeywell-international-to-260-from-241-ce7851d3db8ef52c"
+    },
+    {
+      "time": "2026-12-07T13:01:57Z",
+      "symbols": [
+        "BLK"
+      ],
+      "headline": "BlackRock Appoints Former Mps CEO to European Leadership Role",
+      "summary": "BlackRock has announced the appointment of the former CEO of Monte dei Paschi di Siena as a new vice president and head of its Financial & Strategic Investors Group for Europe.",
+      "url": "https://www.milanofinanza.it/news/marco-morelli-da-mps-a-blackrock-sara-vice-presidente-e-guidera-il-business-in-europa-del-colosso-202612071331008090"
+    },
+    {
+      "time": "2026-12-07T13:01:54Z",
+      "symbols": [
+        "BSX"
+      ],
+      "headline": "Merit Medical Systems to Acquire Boston Scientific's Peripheral Embolization Coil Portfolio",
+      "summary": "Merit Medical Systems, Inc. has announced an agreement to acquire Boston Scientific's peripheral embolization coil portfolio for $750 million.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416174/8028/en/merit-medical-announces-definitive-agreement-to-acquire-portfolio-of-peripheral-embolization-coils-from-boston-scientific.html"
+    },
+    {
+      "time": "2026-12-07T12:32:20Z",
+      "symbols": [
+        "TJX"
+      ],
+      "headline": "Wells Fargo Adjusts Price Target on The TJX Companies, Inc.",
+      "summary": "Wells Fargo has revised its price target for The TJX Companies, Inc. from $135 to $130.",
+      "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-price-target-on-tjx-companies-inc-to-130-from-135-ce7851d3db8cfe24"
+    },
+    {
+      "time": "2026-12-07T12:32:19Z",
+      "symbols": [
+        "COP"
+      ],
+      "headline": "BMO Capital Adjusts Price Target on ConocoPhillips to $160 From $153",
+      "summary": "BMO Capital has updated its price target for ConocoPhillips, raising it from $153 to $160.",
+      "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-price-target-on-conocophillips-to-160-from-153-ce7851d3db8ff723"
+    },
+    {
+      "time": "2026-12-07T12:31:44Z",
+      "symbols": [
+        "GS"
+      ],
+      "headline": "Goldman Sachs Head of Execution Services Outlines 2027 Investment Themes",
+      "summary": "John Flood, head of execution services at Goldman Sachs, identified key investment themes for 2027, including a shift toward AI monetization beneficiaries and a continued trend in corporate share buybacks.",
+      "url": "https://www.morningstar.com/news/marketwatch/2026120725/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead"
+    },
+    {
+      "time": "2026-12-07T11:32:57Z",
+      "symbols": [
+        "MS"
+      ],
+      "headline": "Morgan Stanley Upgrades American Assets Trust to Equalweight",
+      "summary": "Morgan Stanley has upgraded the rating of American Assets Trust, Inc. from Underweight to Equalweight.",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-upgrades-american-assets-trust-to-equalweight-from-underweight-ce7851d3db8af32c"
+    },
+    {
+      "time": "2026-12-07T11:31:45Z",
+      "symbols": [
+        "UNP"
+      ],
+      "headline": "Department of Justice Delays Comment on Union Pacific-Norfolk Southern Merger",
+      "summary": "The U.S. Department of Justice has postponed its formal position on the proposed Union Pacific-Norfolk Southern merger until January 2027.",
+      "url": "https://www.trains.com/pro/regulatory/"
+    },
+    {
+      "time": "2026-12-07T11:31:34Z",
+      "symbols": [
+        "SPGI"
+      ],
+      "headline": "S&P Global Ratings Named Rating Agency of the Year at 2026 SLF European Awards",
+      "summary": "S&P Global Ratings received the 'Rating Agency of the Year' award at the 2026 Specialist Lender Finance (SLF) European Awards for its contributions to structured finance and specialist lending.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261207ny12120/sp-global-ratings-wins-rating-agency-of-the-year-at-the-2026-dealcatalyst-specialist-lender-finance-european-awards"
+    },
+    {
+      "time": "2026-12-07T11:31:32Z",
+      "symbols": [
+        "PFE"
+      ],
+      "headline": "Pfizer Hosts APAC Academic Symposium & Innovation Summit",
+      "summary": "Pfizer held its APAC Academic Symposium & Innovation Summit at the Pfizer China R&D Center in Shanghai, featuring presentations from biotech companies and academic researchers.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261207cn13452/sn-bioscience-showcases-proprietary-obesity-delivery-platforms-at-pfizer-apac-innovation-summit"
+    },
+    {
+      "time": "2026-12-07T11:31:24Z",
+      "symbols": [
+        "MU"
+      ],
+      "headline": "Bernstein Downgrades Micron Technology to Market-Perform",
+      "summary": "Bernstein analyst Mark Li downgraded Micron Technology, Inc. (MU) stock to market-perform from outperform and reduced the price target to $760.00 from $1300.00.",
+      "url": "https://www.morningstar.com/news/marketwatch/2026120720/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip"
+    },
+    {
+      "time": "2026-12-07T02:01:26Z",
+      "symbols": [
+        "BLK"
+      ],
+      "headline": "BlackRock CEO Larry Fink Participates in Abu Dhabi Financial Forum",
+      "summary": "BlackRock Chairman and CEO Larry Fink participated in a major financial forum in Abu Dhabi, joining other global financial leaders to discuss the future of the global financial system.",
+      "url": "https://www.prnewswire.com/kr/news-releases/u0061u0064u0066u0077u002Cu002DuC6B4uC6A9u002DuC790uC0B0u002Du0037u0031uC870u002DuB2ECuB7ECu002DuC774uC0C1uC744u002DuB300uD45CuD558uB294u002D-302958601.html"
+    },
+    {
+      "time": "2026-12-07T13:02:05Z",
+      "symbols": [
+        "CRWD"
+      ],
+      "headline": "Wedbush Raises Price Target on CrowdStrike Holdings to $300 From $250",
+      "summary": "Wedbush has increased its price target for CrowdStrike Holdings, Inc. from $250 to $300 while maintaining an 'Outperform' rating.",
+      "url": "https://www.marketscreener.com/news/wedbush-raises-price-target-on-crowdstrike-holdings-to-300-from-250-keeps-outperform-rating-ce7851d3da88f322"
+    },
+    {
+      "time": "2026-12-07T12:31:48Z",
+      "symbols": [
+        "INTC"
+      ],
+      "headline": "Reply S.p.A. and Intel Announce Strategic Collaboration for AWS Cloud Solutions",
+      "summary": "Reply S.p.A. and Intel have partnered to help organizations migrate enterprise applications and develop AI solutions on Amazon Web Services.",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/reply-intel-collaborate-on-aws-cloud-modernization-and-ai-solutions-1036828117"
+    },
+    {
+      "time": "2026-12-07T14:33:23Z",
+      "symbols": [
+        "IR"
+      ],
+      "headline": "JPMorgan Initiates Coverage on Ingersoll Rand with Overweight Rating",
+      "summary": "JPMorgan has initiated coverage on Ingersoll Rand Inc. with an 'Overweight' rating and established a price target for the company's stock.",
+      "url": "https://www.moomoo.com/ja/news/post/1006852500"
+    },
+    {
+      "time": "2026-12-07T14:33:00Z",
+      "symbols": [
+        "ATO"
+      ],
+      "headline": "JPMorgan Adjusts Atmos Energy Price Target to $183 From $180",
+      "summary": "JPMorgan Chase has updated its price target for Atmos Energy Corporation, raising it from $180 to $183.",
+      "url": "https://www.marketscreener.com/news/jpmorgan-adjusts-atmos-energy-price-target-to-183-from-180-ce7851d3da8af620"
+    },
+    {
+      "time": "2026-12-07T14:32:56Z",
+      "symbols": [
+        "TTD"
+      ],
+      "headline": "The Trade Desk Reports Third-Quarter Results and Increases Share Repurchase Authorization",
+      "summary": "The Trade Desk announced third-quarter revenue of $736 million, exceeding expectations, and raised its share repurchase authorization to $1 billion.",
+      "url": "https://kalkinemedia.com/us/stocks/communication/the-trade-desk-nasdaqttd-stock-surges-as-streaming-deals-and-ai-tools-beat-expectations"
+    },
+    {
+      "time": "2026-12-07T14:32:54Z",
+      "symbols": [
+        "ATEN"
+      ],
+      "headline": "B. Riley Initiates Coverage of A10 Networks with Buy Rating",
+      "summary": "B. Riley has initiated coverage on A10 Networks, Inc. with a 'Buy' rating and a price target of $45.00 per share.",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/a10-networks-inc-b-riley-bekraeftigt-seine-kaufempfehlung-ce7851d3da8dff25"
+    },
+    {
+      "time": "2026-12-07T14:32:52Z",
+      "symbols": [
+        "CRC"
+      ],
+      "headline": "BMO Capital Initiates Coverage on California Resources Corporation",
+      "summary": "BMO Capital Markets has initiated coverage on California Resources Corporation with an \"Outperform\" rating and a price target of $60.",
+      "url": "https://www.marketscreener.com/news/bmo-capital-initiates-california-resources-at-outperform-with-60-price-target-ce7851d3da89fe23"
+    },
+    {
+      "time": "2026-12-07T14:32:47Z",
+      "symbols": [
+        "BOH"
+      ],
+      "headline": "Bank of Hawaii CISO Ryan Field Named to C100 Trust List",
+      "summary": "Ryan Field, Chief Information Security Officer (CISO) at Bank of Hawaii, has been recognized as one of the top 100 trusted CISO peers by CISOs Connect.",
+      "url": "https://www.prnewswire.com/news-releases/after-two-weeks-of-outages-and-breaches-cisos-name-the-100-peers-they-trust-most-302959200.html"
+    },
+    {
+      "time": "2026-12-07T14:32:43Z",
+      "symbols": [
+        "DRI"
+      ],
+      "headline": "Gordon Haskett Adjusts Price Target on Darden Restaurants to $250",
+      "summary": "Gordon Haskett has revised its price target for Darden Restaurants, Inc. from $230 to $250.",
+      "url": "https://www.marketscreener.com/news/gordon-haskett-adjusts-price-target-on-darden-restaurants-to-250-from-230-ce7851d3db8ef122"
+    },
+    {
+      "time": "2026-12-07T14:32:43Z",
+      "symbols": [
+        "CRWV"
+      ],
+      "headline": "CoreWeave Announces $3 Billion Equity Offering and Reaffirms 2026 Revenue Guidance",
+      "summary": "CoreWeave has initiated a $3 billion equity offering consisting of Class A common stock and warrants, while simultaneously reaffirming its 2026 revenue guidance.",
+      "url": "https://www.marketscreener.com/news/coreweave-secures-additional-capital-to-fund-backlog-through-next-year-reaffirms-2026-revenue-guida-ce7851d3dd8bf025"
+    },
+    {
+      "time": "2026-12-07T14:32:42Z",
+      "symbols": [
+        "BBWI"
+      ],
+      "headline": "JPMorgan Downgrades Bath & Body Works to Underweight",
+      "summary": "JPMorgan has downgraded Bath & Body Works, Inc. from Neutral to Underweight, setting a price target of $16.",
+      "url": "https://www.marketscreener.com/news/jpmorgan-downgrades-bath-body-works-to-underweight-from-neutral-price-target-is-16-ce7851d3da89fe20"
+    },
+    {
+      "time": "2026-12-07T14:32:41Z",
+      "symbols": [
+        "EXR"
+      ],
+      "headline": "Morgan Stanley Adjusts Price Target on Extra Space Storage to $184 From $155",
+      "summary": "Morgan Stanley has updated its price target for Extra Space Storage Inc. (NYSE: EXR), increasing it to $184 from the previous target of $155.",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-extra-space-storage-to-184-from-155-ce7851d3da80f520"
+    },
+    {
+      "time": "2026-12-07T14:32:41Z",
+      "symbols": [
+        "QLYS"
+      ],
+      "headline": "Wedbush Raises Price Target on Qualys to $245 From $185",
+      "summary": "Wedbush Securities has increased its price target for Qualys, Inc. from $185 to $245 while maintaining a Neutral rating on the stock.",
+      "url": "https://www.marketscreener.com/news/wedbush-raises-price-target-on-qualys-to-245-from-185-keeps-neutral-rating-ce7851d3da8bf325"
+    },
+    {
+      "time": "2026-12-07T14:32:40Z",
+      "symbols": [
+        "MFC"
+      ],
+      "headline": "Manulife Bank Research Highlights Mortgage Holder Perspectives on Financial Security",
+      "summary": "New research from Manulife Bank indicates that while Canadian mortgage holders prioritize paying off debt, few view their home equity as a source of financial flexibility.",
+      "url": "https://www.newswire.ca/news-releases/manulife-bank-research-canadians-prioritize-paying-down-their-mortgages-but-few-see-the-financial-flexibility-of-the-equity-they-re-building-826697537.html"
+    },
+    {
+      "time": "2026-12-07T14:32:40Z",
+      "symbols": [
+        "RSG"
+      ],
+      "headline": "BMO Capital Adjusts Republic Services Price Target to $286",
+      "summary": "BMO Capital has increased its price target for Republic Services, Inc. from $258 to $286.",
+      "url": "https://www.marketscreener.com/news/bmo-capital-adjusts-republic-services-price-target-to-286-from-258-ce7851d3da80f622"
+    },
+    {
+      "time": "2026-12-07T14:32:39Z",
+      "symbols": [
+        "SPG"
+      ],
+      "headline": "Morgan Stanley Adjusts Price Target on Simon Property Group",
+      "summary": "Morgan Stanley has revised its price target for Simon Property Group, Inc. to $257 from $207.",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-simon-property-group-to-257-from-207-ce7851d3da80f62c"
+    },
+    {
+      "time": "2026-12-07T14:32:39Z",
+      "symbols": [
+        "MX"
+      ],
+      "headline": "Scotiabank Downgrades Methanex to Sector Perform",
+      "summary": "Scotiabank downgraded Methanex Corporation from Sector Outperform to Sector Perform and reduced its price target to $70.00.",
+      "url": "https://www.quantisnow.com/insight/methanex-downgraded-by-scotiabank-with-a-new-price-target-6818277"
+    },
+    {
+      "time": "2026-12-07T14:32:38Z",
+      "symbols": [
+        "BVN"
+      ],
+      "headline": "BofA Securities Initiates Coverage of Buenaventura with Neutral Rating",
+      "summary": "BofA Securities has initiated coverage on Compa\u00f1\u00eda de Minas Buenaventura S.A.A. with a Neutral rating and a price target of $27.00.",
+      "url": "https://quantisnow.com/insight/bofa-securities-initiated-coverage-on-buenaventura-sa-with-a-new-6818290"
+    },
+    {
+      "time": "2026-12-07T14:32:37Z",
+      "symbols": [
+        "1120"
+      ],
+      "headline": "JPMorgan Downgrades Al Rajhi Banking and Investment Corporation to Neutral",
+      "summary": "JPMorgan has updated its investment rating for Al Rajhi Banking and Investment Corporation, shifting its stance to neutral.",
+      "url": "https://ch.marketscreener.com/boerse-nachrichten/al-rajhi-banking-and-investment-corporation-jpmorgan-senkt-seine-meinung-und-wechselt-zu-neutral-ce7851d3dd89ff22"
+    },
+    {
+      "time": "2026-12-07T14:32:35Z",
+      "symbols": [
+        "ARQT"
+      ],
+      "headline": "Health Canada Approves Expanded Indication for ZORYVE (roflumilast) Cream 0.3% for Children Aged 2 to 11",
+      "summary": "Arcutis Biotherapeutics' Canadian subsidiary announced that Health Canada has approved the expansion of ZORYVE cream 0.3% to treat plaque psoriasis in children aged 2 to 11 years.",
+      "url": "https://www.newswire.ca/news-releases/health-canada-approves-przoryve-r-cream-0-3-for-children-down-to-2-years-of-age-living-with-plaque-psoriasis-853593089.html"
+    },
+    {
+      "time": "2026-12-07T14:32:32Z",
+      "symbols": [
+        "DNLI"
+      ],
+      "headline": "Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa in MPS IIIA",
+      "summary": "Denali Therapeutics reported that its pivotal Phase 1/2 study of zafinofusp alfa for Sanfilippo syndrome type A met its primary endpoint, with significant reductions in key biomarkers.",
+      "url": "https://pluang.com/en/news-feed/denali-therapeutics-hasil-positif-uji-zafinofusp"
+    },
+    {
+      "time": "2026-12-07T14:32:31Z",
+      "symbols": [
+        "CDW"
+      ],
+      "headline": "Morgan Stanley Adjusts Price Target on CDW to $205 From $193",
+      "summary": "Morgan Stanley has updated its price target for CDW Corporation, raising it from $193 to $205.",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-cdw-to-205-from-193-ce7851d3da80f425"
+    },
+    {
+      "time": "2026-12-07T14:32:30Z",
+      "symbols": [
+        "TENB"
+      ],
+      "headline": "Wedbush Upgrades Tenable Holdings to Neutral From Underperform",
+      "summary": "Wedbush has upgraded Tenable Holdings, Inc. from Underperform to Neutral and increased its price target for the company's stock.",
+      "url": "https://www.marketscreener.com/news/wedbush-upgrades-tenable-holdings-to-neutral-from-underperform-raises-price-target-to-55-from-35-ce7851d3da8bf32d"
+    },
+    {
+      "time": "2026-12-07T14:32:30Z",
+      "symbols": [
+        "NNI"
+      ],
+      "headline": "Nelnet, Inc. Named a 2027 CSO Award Winner",
+      "summary": "Nelnet, Inc. has been recognized as one of the winners of the 2027 CSO Awards, which honor organizations for excellence in security and risk management.",
+      "url": "https://www.newswire.com/newsroom/en/publishing-and-media/2027-cso-award-winners-and-hall-of-fame-inductees-to-be-recognized-at-the-cso-cybers-1548867"
+    },
+    {
+      "time": "2026-12-07T14:32:29Z",
+      "symbols": [
+        "ACHR"
+      ],
+      "headline": "Archer Aviation Subsidiary Insitu Secures $80 Million Defense Contract",
+      "summary": "Archer Aviation's subsidiary, Insitu, has been awarded an $80 million multi-year contract to provide upgrades for ScanEagle uncrewed aircraft systems to a defense client in the Middle East.",
+      "url": "https://www.moomoo.com/hans/news/post/1006856980/archer-aviation-unit-insitu-wins-80-million-contract-for-scaneagle"
+    },
+    {
+      "time": "2026-12-07T14:32:28Z",
+      "symbols": [
+        "ABNB"
+      ],
+      "headline": "Citic Securities Adjusts Price Target on Airbnb",
+      "summary": "Citic Securities has revised its price target for Airbnb, Inc. from $195 to $187.",
+      "url": "https://www.marketscreener.com/news/citic-securities-adjusts-price-target-on-airbnb-to-187-from-195-ce7851d3da8afe25"
+    },
+    {
+      "time": "2026-12-07T14:32:28Z",
+      "symbols": [
+        "IRON"
+      ],
+      "headline": "Disc Medicine Announces Late-Breaking Oral Presentation of Bitopertin Phase 3 APOLLO Data at ASH Annual Meeting",
+      "summary": "Disc Medicine, Inc. announced it will present topline results from its pivotal Phase 3 APOLLO trial of bitopertin at the 68th American Society of Hematology (ASH) Annual Meeting.",
+      "url": "https://www.streetinsider.com/FDA/Disc+Medicine+to+present+Phase+3+bitopertin+trial+data+at+ASH+meeting/27442961.html"
+    },
+    {
+      "time": "2026-12-07T14:32:26Z",
+      "symbols": [
+        "BR"
+      ],
+      "headline": "BofA Securities Initiates Coverage on Broadridge Financial Solutions With Buy Rating",
+      "summary": "BofA Securities has initiated coverage of Broadridge Financial Solutions, Inc. with a 'Buy' rating and a price target of $256.00.",
+      "url": "https://www.marketscreener.com/news/bofa-securities-initiates-coverage-on-broadridge-financial-solutions-with-buy-rating-256-price-tar-ce7851d3dd8af52c"
+    },
+    {
+      "time": "2026-12-07T14:32:26Z",
+      "symbols": [
+        "BR"
+      ],
+      "headline": "DTCC and Broadridge Announce Collaboration for On-Chain Asset Servicing",
+      "summary": "The Depository Trust & Clearing Corporation (DTCC) and Broadridge are partnering to enable on-chain proxy voting for tokenized equities.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261207ny13209/dtcc-and-broadridge-to-enable-on-chain-asset-servicing-and-governance-starting-with-proxy-voting-for-dtc-tokenized-equities"
+    },
+    {
+      "time": "2026-12-07T14:32:23Z",
+      "symbols": [
+        "MCO"
+      ],
+      "headline": "Moody's to Acquire Minority Stake in Saudi Credit Rating Agency",
+      "summary": "Moody's Corporation has announced plans to secure a minority interest in a Saudi-based credit rating agency.",
+      "url": "https://www.marketscreener.com/news/moody-s-to-secure-minority-stake-in-saudi-credit-rating-agency-ce7851d3dd89f420"
+    },
+    {
+      "time": "2026-12-07T14:32:23Z",
+      "symbols": [
+        "MCO"
+      ],
+      "headline": "Moody's Maintains Credit Ratings for Experian",
+      "summary": "Moody's Investors Service has affirmed the credit ratings of Experian, citing the company's strong business profile and liquidity.",
+      "url": "https://in.marketscreener.com/news/moody-s-keeps-experian-ratings-on-strong-business-profile-liquidity-ce7851d3d88ef322"
+    },
+    {
+      "time": "2026-12-07T14:32:23Z",
+      "symbols": [
+        "DIR.UN"
+      ],
+      "headline": "Dream Industrial REIT Completes Offering of C$300 Million Senior Unsecured Debentures",
+      "summary": "Dream Industrial REIT has closed a private placement of C$300 million in Series J senior unsecured debentures maturing in 2031.",
+      "url": "https://www.businesswire.com/news/home/20261206228913/en/Dream-Industrial-Real-Estate-Investment-Trust-Completes-Offering-of-C%24300-Million-Senior-Unsecured-Debentures-Series-J"
+    },
+    {
+      "time": "2026-12-07T14:32:20Z",
+      "symbols": [
+        "ZS"
+      ],
+      "headline": "Wedbush Raises Price Target on Zscaler to $285 From $260",
+      "summary": "Wedbush has increased its price target for Zscaler, Inc. from $260 to $285 while maintaining a neutral rating on the stock.",
+      "url": "https://www.marketscreener.com/news/wedbush-raises-price-target-on-zscaler-to-285-from-260-keeps-neutral-rating-ce7851d3da88fe21"
+    },
+    {
+      "time": "2026-12-07T14:32:20Z",
+      "symbols": [
+        "Z"
+      ],
+      "headline": "Zillow Releases November 2026 Housing Market Data",
+      "summary": "Zillow Group reported that newly pending listings decreased by 16% in November 2026.",
+      "url": "https://www.prnewswire.com/news-releases/newly-pending-listings-were-down-16-in-november-but-the-worst-of-the-dip-may-be-in-the-rearview-302958551.html"
+    },
+    {
+      "time": "2026-12-07T14:32:17Z",
+      "symbols": [
+        "ABM"
+      ],
+      "headline": "JAN-PRO Systems International Appoints New Leadership with Industry Experience",
+      "summary": "JAN-PRO Systems International has appointed a new leader who brings over 30 years of experience, including previous senior roles at ABM Industries.",
+      "url": "https://www.prnewswire.com/news-releases/jan-pro-names-brad-lurie-ceo-to-lead-next-phase-of-growth-302958691.html"
+    },
+    {
+      "time": "2026-12-07T14:32:17Z",
+      "symbols": [
+        "DLB"
+      ],
+      "headline": "Dolby Laboratories CISO Yaron Levi Named C100 Honoree",
+      "summary": "Yaron Levi, Chief Information Security Officer at Dolby Laboratories, has been recognized as one of the top 100 CISOs by the C100 program.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261207ph13600/after-two-weeks-of-outages-and-breaches-cisos-name-the-100-peers-they-trust-most"
+    },
+    {
+      "time": "2026-12-07T14:32:17Z",
+      "symbols": [
+        "CHRW"
+      ],
+      "headline": "Wells Fargo Maintains Bullish Rating on C.H. Robinson Worldwide",
+      "summary": "Wells Fargo analyst Christian Wetherbee has maintained a bullish rating and a $200 price target for C.H. Robinson Worldwide, Inc.",
+      "url": "https://www.moomoo.com/ja/news/post/1006846137/wells-fargo-maintains-ch-robinson-worldwide-chrwus-with-buy-rating"
+    },
+    {
+      "time": "2026-12-07T14:32:16Z",
+      "symbols": [
+        "SLG"
+      ],
+      "headline": "SL Green Acquires 350 Madison Avenue in Joint Venture with Mori Building",
+      "summary": "SL Green Realty Corp. announced the acquisition of 350 Madison Avenue in partnership with Tokyo-based Mori Building Co., Ltd. to facilitate a new 1.8 million-square-foot office tower development.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416206/0/en/sl-green-and-mori-building-acquire-350-madison-avenue-unveil-plans-for-1-8-million-square-foot-world-class-midtown-office-tower.html"
+    },
+    {
+      "time": "2026-12-07T14:32:16Z",
+      "symbols": [
+        "COO"
+      ],
+      "headline": "BNP Paribas Adjusts Price Target on Cooper Companies to $79 From $75",
+      "summary": "BNP Paribas has increased its price target for The Cooper Companies, Inc. from $75 to $79.",
+      "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-cooper-companies-to-79-from-75-ce7851d3da80f526"
+    },
+    {
+      "time": "2026-12-07T14:32:16Z",
+      "symbols": [
+        "ARIS"
+      ],
+      "headline": "BofA Securities Initiates Coverage of Aris Mining with Buy Rating",
+      "summary": "BofA Securities has initiated coverage on Aris Mining Corporation, assigning the stock a Buy rating and establishing a price target of $26.00.",
+      "url": "https://www.quantisnow.com/insight/bofa-securities-initiated-coverage-on-aris-mining-with-a-new-6818288"
+    },
+    {
+      "time": "2026-12-07T14:32:15Z",
+      "symbols": [
+        "G"
+      ],
+      "headline": "Genpact Named a Winner of the 2027 CSO Awards",
+      "summary": "Genpact has been recognized as a winner of the 2027 CSO Awards, which honor organizations for excellence in security and risk management.",
+      "url": "https://www.newswire.com/newsroom/en/publishing-and-media/2027-cso-award-winners-and-hall-of-fame-inductees-to-be-recognized-at-the-cso-cybers-1548867"
+    },
+    {
+      "time": "2026-12-07T14:32:14Z",
+      "symbols": [
+        "GFS"
+      ],
+      "headline": "GlobalFoundries Highlights Industry-Aligned Semiconductor Manufacturing Credentials",
+      "summary": "GlobalFoundries emphasizes the importance of industry-aligned credentials for semiconductor manufacturing technicians to strengthen the talent pipeline.",
+      "url": "https://www.newswire.ca/news-releases/semi-foundation-launches-industry-validated-semiconductor-credentials-to-strengthen-u-s-workforce-readiness-891639389.html"
+    },
+    {
+      "time": "2026-12-07T14:32:14Z",
+      "symbols": [
+        "RGTI"
+      ],
+      "headline": "Anderon and Rigetti Computing Sign Manufacturing Agreement to Accelerate Commercial Production of Quantum Processors",
+      "summary": "Rigetti Computing has entered into a manufacturing agreement with quantum foundry Anderon, successfully completing its first quantum processor tapeout using Anderon's design kit.",
+      "url": "https://www.prnewswire.co.uk/news-releases/anderon-and-rigetti-computing-sign-manufacturing-agreement-to-accelerate-commercial-production-of-quantum-processors-302958262.html"
+    },
+    {
+      "time": "2026-12-07T14:32:13Z",
+      "symbols": [
+        "OPCH"
+      ],
+      "headline": "Option Care Health Recognized in 2027 C100 Awards",
+      "summary": "Option Care Health was honored as one of the 100 organizations recognized in the 2027 C100 awards, which celebrate chief information security officers for their leadership in risk management and technology adoption.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261207ph13600/after-two-weeks-of-outages-and-breaches-cisos-name-the-100-peers-they-trust-most"
+    },
+    {
+      "time": "2026-12-07T14:32:13Z",
+      "symbols": [
+        "CNS"
+      ],
+      "headline": "Cohen & Steers Named a 'Best Place to Work in Money Management' for Seventh Consecutive Year",
+      "summary": "Cohen & Steers, Inc. has been recognized by Pensions & Investments as one of the 'Best Places to Work in Money Management' for the seventh year in a row.",
+      "url": "https://www.prnewswire.com/news-releases/cohen--steers-named-a-best-place-to-work-in-money-management-by-pensions--investments-for-seventh-consecutive-year-302958704.html"
+    },
+    {
+      "time": "2026-12-07T14:32:13Z",
+      "symbols": [
+        "BWA"
+      ],
+      "headline": "BorgWarner Unveils 2026 Indianapolis 500 Winner's Image on Borg-Warner Trophy",
+      "summary": "BorgWarner has officially added the likeness of 2026 Indianapolis 500 winner Felix Rosenqvist to the historic Borg-Warner Trophy.",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261207de13585/borgwarner-unveils-newest-addition-to-borg-warner-trophy-2026-indianapolis-500-winner-felix-rosenqvist"
+    },
+    {
+      "time": "2026-12-07T14:32:13Z",
+      "symbols": [
+        "SLS"
+      ],
+      "headline": "SELLAS Life Sciences CEO to Present at 45th Annual J.P. Morgan Healthcare Conference",
+      "summary": "SELLAS Life Sciences Group, Inc. announced that its President and CEO, Dr. Angelos Stergiou, will present at the 45th Annual J.P. Morgan Healthcare Conference in January 2027.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416319/0/en/sellas-life-sciences-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference.html"
+    },
+    {
+      "time": "2026-12-07T14:32:12Z",
+      "symbols": [
+        "EVR"
+      ],
+      "headline": "Evercore Acts as Financial Advisor to Verizon in $1.5 Billion Spectrum Transaction",
+      "summary": "Evercore served as the financial advisor to Verizon in its $1.5 billion agreement to acquire mid-band spectrum licenses from Array Digital Infrastructure.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416360/0/en/verizon-meets-customer-demand-for-converged-connectivity-with-acquisition-of-fidium-and-array-digital-infrastructure-spectrum.html"
+    },
+    {
+      "time": "2026-12-07T14:32:12Z",
+      "symbols": [
+        "OKLO"
+      ],
+      "headline": "Oklo Signs First Major Isotope Supply Contracts with Zeno Power",
+      "summary": "Oklo Inc. has entered into multi-million-dollar commercial agreements to supply americium-241 (Am-241) to Zeno Power for use in space nuclear batteries.",
+      "url": "https://www.businesswire.com/newsroom/industry/energy"
+    }
+  ],
+  "filings": {
+    "TSLA": [
+      {
+        "form": "8-K",
+        "accepted": "2026-12-07T11:45:20+00:00",
+        "items": "8.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+        "excerpt": "tsla-20261207 FALSE 0001318605 0001318605 2026-12-07 2026-12-07 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 7, 2026 Tesla, Inc. (Exact Name of Registrant as Specified in Charter) Texas 001-34756 91-2197729 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 1 Tesla Road Austin , Texas 78725 (Address of Principal Executive Offices, and Zip Code) ( 512 ) 516-8177 Registrant\u2019s Telephone Number, Including Area Code Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): o Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425) o Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) o Pre-commencement communication pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) o Pre-commencement communication pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock TSLA The Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR \u00a7230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR \u00a7240.12b-2). Emerging growth company o If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o Item 8.01 Other Events. As previously disclosed, the Board of Directors of Tesla, Inc. (\u201cTesla\u201d) had formed a special committee (the \u201cTesla Special Committee\u201d) to explore deepening Tesla\u2019s relationship with SpaceX, which could be through certain arrangements including without limitation a business combination. The special committees of both companies have been negotiating the terms of a potential business combination but have been unable to reach agreement on the terms, including among other things, with respect to valuation. Accordingly, the companies have terminated discussions regarding a potential business combination, the Tesla Special Committee has been dissolved and the engagements of advisors to the Tesla Special Committee have been terminated . SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. TESLA, INC. By: /s/ Brandon Ehrhart Brandon Ehrhart General Counsel and Corporate Secretary Date: December 7, 2026"
+      }
+    ],
+    "ACN": [
+      {
+        "form": "8-K",
+        "accepted": "2026-12-07T11:31:53+00:00",
+        "items": "5.02,9.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm",
+        "excerpt": "acn-20261206 0001467373 false 0001467373 2026-12-06 2026-12-06 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported): December 6, 2026 Accenture plc (Exact name of Registrant as specified in its charter) Ireland 001-34448 98-0627530 (State or other jurisdiction of incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 1 Grand Canal Square Grand Canal Harbour Dublin 2 , Ireland (Address of principal executive offices) Registrant\u2019s telephone number, including area code: ( 353 ) ( 1 ) 646-2000 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below): \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Class A ordinary shares, par value $0.0000225 per share ACN New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 5.02 Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers On December 6, 2026, Accenture plc (the \u201cCompany\u201d or \u201cAccenture\u201d) terminated John Walsh from his role as Chief Executive Officer\u2014Americas, effective immediately. This termination is the result of findings from an independent review conducted by outside counsel that determined that Mr. Walsh violated certain Company policies by engaging in an undisclosed personal relationship with an employee. His departure is unrelated to Accenture\u2019s business operations, client engagements or financial performance. His termination is for cause, and he is therefore not entitled to any severance benefits and will forfeit his outstanding equity awards. Accenture appointed Manish Sharma, Chief Strategy and Reinvention Services Officer, to succeed Mr. Walsh as Chief Executive Officer\u2014Americas, effective immediately. Mr. Sharma will also retain his current responsibilities. Item 9.01 Financial Statements and Exhibits (d) Exhibits Exhibit No. Description 99 News Release of Accenture, dated December 7 , 2026 104 The cover page from this Current Report on Form 8-K, formatted in Inline XBRL Signatures Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, hereunto duly authorized. Date: December 7, 2026 ACCENTURE PLC By: /s/ Joel Unruch Name: Joel Unruch Title: General Counsel, Corporate Secretary & Chief Risk Officer"
+      }
+    ],
+    "BSX": [
+      {
+        "form": "8-K",
+        "accepted": "2026-12-07T12:09:31+00:00",
+        "items": "8.01",
+        "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000081/bsx-20261207.htm",
+        "excerpt": "bsx-20261207 0000885725 false 0000885725 2026-12-07 2026-12-07 0000885725 us-gaap:CommonStockMember 2026-12-07 2026-12-07 0000885725 bsx:SeniorNotedue2027Member 2026-12-07 2026-12-07 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 _____________________________________________________________________ FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 _____________________________________________________________________ Date of Report (Date of earliest event reported): December 7, 2026 BOSTON SCIENTIFIC CORPORATION (Exact name of registrant as specified in its charter) Delaware 1-11083 04-2695240 (State or other jurisdiction of incorporation) (Commission File Number) (IRS Employer Identification No.) 300 Boston Scientific Way , Marlborough , Massachusetts 01752-1234 (Address of principal executive offices) (Zip Code) ( 508 ) 683-4000 (Registrant's telephone number, including area code) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol Name of each exchange on which registered Common Stock, $0.01 par value per share BSX New York Stock Exchange 0.625% Senior Notes due 2027 BSX27 New York Stock Exchange Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging growth company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 8.01 Other Events. On December 7, 2026, Boston Scientific Corporation (the \u201cCompany\u201d) announced that it has entered into a definitive agreement with Merit Medical Systems, Inc. (\u201cMerit Medical\u201d) to sell the Company\u2019s portfolio of peripheral embolization coils used in interventional procedures for $750 million in cash. The Company\u2019s peripheral embolization coils portfolio includes the EMBOLD\u2122, IDC\u2122, INTERLOCK\u2122 and VortX\u2122 product families and certain related assets. These devices are expected to generate approximately $240 million in revenue for the full year 2026 with an operating margin accretive to the Company. The Company will transition manufacturing to Merit Medical over time and will continue to provide support for certain key business processes during the transition period. The sale of the peripheral embolization coils portfolio will result in a pre-tax cash payment of $750 million to the Company and is expected to close in early 2027, subject to customary regulatory approvals and other closing conditions. The transaction is also contingent upon, and is expected to close concurrent with, the close of the Company\u2019s acquisition of Penumbra, Inc. Cautionary Statement Regarding Forward-Looking Statements This Form 8-K contains forward-looking statements within the meaning of Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. Forward-looking statements may be identified by words like \u201canticipate,\u201d \u201cexpect,\u201d \u201cproject,\u201d \u201cbelieve,\u201d \u201cplan,\u201d \u201cestimate,\u201d \u201cintend,\u201d \u201caim,\u201d \u201cgoal,\u201d \u201ctarget,\u201d \u201ccontinue,\u201d \u201chope,\u201d \u201cmay\u201d and similar words. These forward-looking statements are based on our beliefs, assumptions and estimates using information available to us at the time and are not intended to be guarantees of future events or performance. These forward-looking statements include, among other things, statements regarding statements regarding the financial and business impact of the transaction, financial results and impacts of the Company\u2019s peripheral embolization coils portfolio for the full year 2026, the closing of the transaction and the timing thereof, and business plans and strategy. If our underlying assumptions turn out to be incorrect, or if certain risks or uncertainties materialize, actual results could vary materially from the expectations and projections expressed or implied by our forward-looking statements. These risks and uncertainties, in some cases, have affected and in the future could affect our ability to implement our business strategy and may cause actual results to differ materially from those contemplated by the forward-looking statements expressed in this press release. As a result, readers are cautioned not to place undue reliance on any of our forward-looking statements. Risks and uncertainties that may cause such differences include, among other things: economic conditions, including the impact of foreign currency fluctuations; future U.S. and global political, competitive, reimbursement and regulatory conditions, including changing trade and tariff policies; geopolitical conflicts and tensions; manufacturing, distribution and supply chain disruptions and cost increases; disruptions caused by cybersecurity events, including the impacts of the cybersecurity incident first reported on August 26, 2026 on our operations and financial results; disruptions caused by public health emergencies or extreme weather or other climate change-related events; labor shortages and increases in labor costs; variations in outcomes of ongoing and future clinical trials and market studies; new product introductions and the market acceptance of those products; market competition for o"
+      }
+    ]
+  }
+}
