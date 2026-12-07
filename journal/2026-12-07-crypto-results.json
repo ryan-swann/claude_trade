@@ -1,0 +1,159 @@
+{
+  "entries": 0,
+  "exits": 2,
+  "wins": 1,
+  "losses": 1,
+  "realized_pl": 83.48,
+  "unrealized_pl": 0,
+  "day_pl": 83.48,
+  "est_fees": 25.0,
+  "open": [],
+  "news_scored": 0,
+  "news_calls": [],
+  "date": "2026-12-07",
+  "equity": 97115.91,
+  "cap_pct": 0.1,
+  "params": {
+    "crypto_enabled": true,
+    "crypto_symbols": [
+      "BTC/USD",
+      "ETH/USD",
+      "SOL/USD",
+      "XRP/USD",
+      "DOGE/USD",
+      "LINK/USD",
+      "AVAX/USD",
+      "LTC/USD"
+    ],
+    "crypto_position_pct": 0.04,
+    "crypto_max_positions": 2,
+    "crypto_max_entries_per_day": 6,
+    "crypto_stop_pct": 0.025,
+    "crypto_tp_pct": 0.05,
+    "crypto_max_hold_hours": 24,
+    "crypto_breakout_bars": 24,
+    "crypto_min_vol_mult": 1.5,
+    "crypto_ema_bars": 96,
+    "crypto_news_min_score": 0.7,
+    "crypto_news_confirm_pct": 0.005,
+    "crypto_max_spread_pct": 0.004,
+    "crypto_cooldown_hours": 4,
+    "crypto_max_llm_calls": 96
+  },
+  "rows": [
+    {
+      "time": "2026-12-07T05:16:03.580084+00:00",
+      "symbol": "LTC/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 10.9x, 4h +1.58%, score 12.6",
+      "features": {
+        "last": 35.79305,
+        "prior_high": 35.7735,
+        "ema": 34.149843,
+        "vol_mult": 10.880757,
+        "mom_4h": 0.015837
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "result": "skipped: spread too wide",
+      "spread_pct": 0.00598
+    },
+    {
+      "time": "2026-12-07T05:21:03.519649+00:00",
+      "symbol": "DOGE/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 30.1x, 4h +2.56%, score 37.7",
+      "features": {
+        "last": 0.050135,
+        "prior_high": 0.049994,
+        "ema": 0.048194,
+        "vol_mult": 30.055532,
+        "mom_4h": 0.025552
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "result": "skipped: spread too wide",
+      "spread_pct": 0.00349
+    },
+    {
+      "time": "2026-12-07T06:41:03.451371+00:00",
+      "symbol": "DOGE/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 8.3x, 4h +1.76%, score 9.8",
+      "features": {
+        "last": 0.050292,
+        "prior_high": 0.050223,
+        "ema": 0.048369,
+        "vol_mult": 8.302385,
+        "mom_4h": 0.017552
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "result": "skipped: spread too wide",
+      "spread_pct": 0.00321
+    },
+    {
+      "time": "2026-12-07T08:41:03.030804+00:00",
+      "symbol": "SOL/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 2.1x, 4h +2.01%, score 2.6",
+      "features": {
+        "last": 62.6295,
+        "prior_high": 62.551574,
+        "ema": 60.923491,
+        "vol_mult": 2.14167,
+        "mom_4h": 0.020132
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "result": "rejected: max crypto positions reached"
+    },
+    {
+      "time": "2026-12-07T09:11:03.406852+00:00",
+      "symbol": "ETH/USD",
+      "action": "exit",
+      "qty": "3.465404775",
+      "entry": 1437.5,
+      "price": 1511.4,
+      "pl": 230.55,
+      "result": "target",
+      "opened_at": "2026-12-06T12:36:04.090384+00:00",
+      "headlines": [],
+      "dry_run": false
+    },
+    {
+      "time": "2026-12-07T09:31:03.226926+00:00",
+      "symbol": "XRP/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 2.0x, 4h +4.20%, score 2.8",
+      "features": {
+        "last": 0.814087,
+        "prior_high": 0.811895,
+        "ema": 0.775933,
+        "vol_mult": 1.973528,
+        "mom_4h": 0.041964
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "result": "skipped: spread too wide",
+      "spread_pct": 0.00391
+    },
+    {
+      "time": "2026-12-07T13:16:03.686274+00:00",
+      "symbol": "BTC/USD",
+      "action": "exit",
+      "qty": 0.102731527,
+      "entry": 47558.2,
+      "price": 46361.4,
+      "pl": -147.07,
+      "result": "stop (resting order filled)",
+      "order_id": "2a4c8dae-16e1-45ad-b7e9-4b9ebb7bcddb",
+      "filled_at": "2026-12-07T13:15:54.656897Z"
+    }
+  ]
+}
