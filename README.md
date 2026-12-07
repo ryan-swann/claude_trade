@@ -82,8 +82,8 @@ An agent proposes 1-3 crypto strategy plugins a night (`LAB.md`); code backtests
 walk-forward folds, a random-entry baseline and a deflated Sharpe that rises with every idea tried,
 then runs a once-only locked holdout. Survivors go to shadow (signals only), then paper, then
 promotion, and are retired when the edge fades. Ideas that miss the strict bar but pass a basic screen
-get a **trial**: small real paper orders (1% of equity each, inside the crypto caps) placed by `crypto-tick`,
+get a **trial**: small real paper orders (0.5% of equity each for crypto, 2% for stocks, 8 slots per asset, inside the caps) placed by `crypto-tick`,
 judged on their real fills. Stop lab orders with `"lab_orders_enabled": false` in `params.json`.
 The lab covers stocks too (intraday plugins, long or short, flat by the close, traded by `tick`), and
-research runs hourly on Haiku as well as nightly on Sonnet, working through `docs/strategy-ideas.md`. Everything is logged in `lablog/research.jsonl`
+research runs hourly on Haiku as well as nightly on Sonnet, inventing ideas beyond `docs/strategy-ideas.md`, whose ideas are all coded in `lab/strategies/` and backtested by code in one batch (`python -m lab batch`) at the start of every lab run. Everything is logged in `lablog/research.jsonl`
 (hash-chained, append-only). See [`docs/lab.md`](docs/lab.md).

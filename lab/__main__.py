@@ -14,6 +14,12 @@ b.add_argument("--note", default="", help="one line: what this version tries")
 s = sub.add_parser("submit", help="submit a backtested strategy to the gates (names are single use)")
 s.add_argument("name")
 sub.add_parser("brief", help="write runs/lab-brief.md for the research agent")
+sub.add_parser("batch", help="backtest every untested file in lab/strategies/ and submit all that pass the trial screen")
+ar = sub.add_parser("agent-status", help="log how the research agent's run ended (from scripts/goku_lab.sh)")
+ar.add_argument("--mode", required=True)
+ar.add_argument("--exit", type=int, required=True)
+ar.add_argument("--seconds", type=int, required=True)
+ar.add_argument("--error", default="")
 e = sub.add_parser("evaluate", help="gate submissions, advance or retire live-stage strategies")
 e.add_argument("--quick", action="store_true", help="hourly: gate submissions only, no reviews of live strategies")
 sub.add_parser("shadow-tick", help="log entry signals for live-stage strategies (no orders)")
@@ -43,6 +49,24 @@ elif a.cmd == "submit":
 elif a.cmd == "brief":
     from .loop import brief
     print(brief())
+elif a.cmd == "batch":
+    # Plain code, no model calls: the idea backlog (docs/strategy-ideas.md) lives as files in lab/strategies/.
+    from .guard import check_protected
+    from .ledger import Ledger
+    from .loop import auto_submit, results_tsv
+    if check_protected():
+        show({"refused": check_protected()})
+        sys.exit(2)
+    led = Ledger()
+    show({"batch": auto_submit(led, by="batch")})
+    results_tsv(led)
+elif a.cmd == "agent-status":
+    from .ledger import Ledger
+    from .loop import log_agent_run
+    r = log_agent_run(Ledger(), a.mode, a.exit, a.seconds, a.error)
+    show(r)
+    if not r["ok"]:
+        print("research agent did nothing this run; if it ends within seconds every time, run `claude` then /login on goku")
 elif a.cmd == "evaluate":
     from .guard import check_protected
     from .ledger import Ledger

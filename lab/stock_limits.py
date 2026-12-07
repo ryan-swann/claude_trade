@@ -11,6 +11,7 @@ exposure and 4% daily loss hard limits), sized by the caps below. The research a
 from agent import config
 
 from . import limits as L
+from . import trial_limits as T
 
 STOCK_TIMEFRAMES = {"5Min": 5, "15Min": 15}
 BASE_TF = "5Min"
@@ -38,10 +39,11 @@ LAST_EXIT_BAR = (15, 40)                # exit at the close of the last bar star
 
 # Capital per strategy as a fraction of equity (each position is half). The stock sleeve trades 20%
 # positions, so these are small next to it; all lab stock strategies together at most 20%.
-STOCK_STAGE_CAP_PCT = {"shadow": 0.0, "trial": 0.04, "paper": 0.06, "promoted": 0.10}
+STOCK_STAGE_CAP_PCT = {"shadow": 0.0, "trial": 0.02, "paper": 0.06, "promoted": 0.10}   # trial 4% -> 2% (2026-12-06): 8 trial slots x 2% = 16%
 STOCK_LAB_TOTAL_CAP_PCT = 0.20
 STOCK_POSITIONS_PER_STRATEGY = 2
 STOCK_LAB_MAX_ENTRIES_PER_DAY = 10
 
 assert STOCK_LAB_TOTAL_CAP_PCT <= config.MAX_GROSS_EXPOSURE
 assert set(STOCK_SYMBOLS) and L.MIN_RESEARCH_TRADES > 0
+assert STOCK_STAGE_CAP_PCT["trial"] * T.MAX_IN_TRIAL <= STOCK_LAB_TOTAL_CAP_PCT

@@ -11,7 +11,7 @@ There are two routes out of a submission, and code picks the route:
   is the bar for real money.
 - **Trial lane.** A version that misses the strict gate but passes the *trial screen* (at least 50
   trades, at least +0.10% mean per trade after costs, 2 of 4 folds positive, random-entry p <= 0.20,
-  no lookahead) gets small real paper orders (1% of equity per strategy, 4 slots). Its real fills
+  no lookahead) gets small real paper orders (0.5% of equity per crypto strategy, 2% per stock strategy, 8 slots each). Its real fills
   then decide: graduate to paper if they pass the holdout thresholds, retired on losses, no signals,
   or after 120 days. The brief shows which past versions passed the screen and how live ones fill.
 
@@ -23,7 +23,9 @@ This file is the "research org code": humans edit it to change how research is d
   have a specific reason it failed that you now fix, and say so in the hypothesis.
 - `lab/plugin.py` (the interface and its rules), `lab/limits.py` (the fixed evaluation protocol) and
   `lab/trial_limits.py` (the trial screen and trial-lane sizes).
-- **`docs/strategy-ideas.md`**: the backlog of concrete ideas for stocks and crypto. Work through it.
+- **`docs/strategy-ideas.md`**: the human backlog. Every idea in it is already coded in `lab/strategies/` and
+  backtested by code in one batch (`python -m lab batch`, no model calls); the brief shows how each did. Your job is
+  to invent ideas that are NOT in that list. A backlog idea that failed is only worth revisiting with a specific new angle.
 - Idea sources: `docs/books/*/index.md` and each book's `suggested-changes.md` and `applies-to-*.md`
   (Paleologo, Narang, Wilmott), any trading-advice notes under `docs/`, and recent
   `journal/*-crypto.md` / `journal/*-review.md` for what the live sleeve is seeing.
@@ -35,10 +37,10 @@ This file is the "research org code": humans edit it to change how research is d
 Nothing else. Edits anywhere else are reverted automatically and logged as violations in the recap.
 
 ## Tonight's targets
-- Nightly run: use at least 6 backtests, unless you have submitted 3 strategies before that. The day's budget (48 backtests, 8 submissions) is shared with the hourly runs.
+- Nightly run: use at least 6 backtests, unless you have submitted 3 strategies before that. The day's budget (96 backtests, 30 submissions) is shared with the hourly runs and the backlog batch.
 - Test at least 2 different idea families (see below). If last night's ideas were all one family (the
   brief's history shows it), lead with a different one tonight.
-- Submit every version you'd be willing to see traded with 1% of the paper account: anything that
+- Submit every version you'd be willing to see traded with a small slice of the paper account: anything that
   passes the trial screen is a candidate. Don't hold back a decent idea because it misses the deflated
   Sharpe bar; that's what the trial lane is for.
 - Code backstops you: after your run, any strategy file you left in `lab/strategies/` unsubmitted is

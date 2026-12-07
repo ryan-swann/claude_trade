@@ -2,6 +2,6 @@
 __pycache__/
 runs/
 logs/
-.venv/
+.venv
 backtest/results/
 data/
