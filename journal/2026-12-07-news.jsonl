@@ -219,3 +219,4 @@
 {"seen_at": "2026-12-07T20:03:07.533766+00:00", "stage": "new", "id": "n138620525", "symbols": ["MDT"], "headline": "Needham Analyst Commentary on Medtronic's Long-Term Financial Targets", "created_at": "2026-12-07T20:02:04Z", "src": "alpaca-news"}
 {"seen_at": "2026-12-07T20:03:07.534028+00:00", "stage": "new", "id": "n138620526", "symbols": ["FTNT"], "headline": "Mizuho Adjusts Price Target on Fortinet", "created_at": "2026-12-07T20:02:25Z", "src": "alpaca-news"}
 {"seen_at": "2026-12-07T20:03:07.534212+00:00", "stage": "new", "id": "n138620527", "symbols": ["WFC"], "headline": "Wells Fargo Adjusts Price Target on The TJX Companies", "created_at": "2026-12-07T20:02:54Z", "src": "alpaca-news"}
+{"seen_at": "2026-12-07T20:19:41.239839+00:00", "stage": "new", "id": "eber=0001437749-26-039034", "symbols": ["ZNOGW"], "headline": "8-K - ZION OIL & GAS INC (0001131312) (Filer)", "created_at": "2026-12-07T15:18:35-05:00", "src": "edgar-8k"}
