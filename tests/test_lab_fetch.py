@@ -60,3 +60,19 @@ def test_resumes_from_cache_after_being_cut_off():
     assert len(kept) == 12                  # the 3 pages fetched before the cut were saved
     out = data.fetch(FakeAPI(), ["BTC/USD"], start="2026-01-01", now=NOW, sleep=lambda s: None)
     assert out["BTC/USD"] == 12 and len(data.load_symbol("BTC/USD")) == 24
+
+
+def test_save_replaces_the_cache_atomically(tmp_path, monkeypatch):
+    # A reader must never see a half-written gzip (5 batch backtests crashed that way on 2026-12-07).
+    import os
+    from lab import data
+    monkeypatch.setenv("LAB_DATA_DIR", str(tmp_path / "crypto"))
+    (tmp_path / "crypto").mkdir()
+    seen = []
+    real = os.replace
+    monkeypatch.setattr(data.os, "replace", lambda a, b: (seen.append((str(a), str(b))), real(a, b)))
+    rows = [{"t": "2026-01-01T00:00:00Z", "o": 1, "h": 1, "l": 1, "c": 1, "v": 1}]
+    data._save("BTC/USD", data._frame([]), rows, data.pd.Timestamp("2026-01-02", tz="UTC"))
+    assert len(seen) == 1 and seen[0][1] == str(data.cache_path("BTC/USD"))
+    assert len(data.load_symbol("BTC/USD")) == 1
+    assert [p.name for p in (tmp_path / "crypto").iterdir()] == ["BTCUSD_15Min.csv.gz"]

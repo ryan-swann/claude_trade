@@ -139,7 +139,16 @@ def _save(sym, have, rows, now, asset="crypto"):
     df = df[~df.index.duplicated(keep="last")].sort_index()
     out = df.reset_index().rename(columns={"index": "t"})
     out["t"] = out["t"].dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-    out.to_csv(cache_path(sym, asset), index=False)
+    # Write a temp file and rename it into place: readers (a lab batch or backtest running while the
+    # 15-minute shadow fetch saves) then see the old file or the new one, never a half-written gzip.
+    path = cache_path(sym, asset)
+    tmp = path.with_name(path.name + f".tmp{os.getpid()}.gz")
+    try:
+        out.to_csv(tmp, index=False)
+        os.replace(tmp, path)
+    finally:
+        if tmp.exists():
+            tmp.unlink()
     return df, len(new)
 
 
