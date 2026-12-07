@@ -14,3 +14,34 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-04T07:01:24Z	quiet_range_breakout_4h	ef312b3dd48f3ee6	286	-0.00393	0.000	0.403	discard	v1: 7d high breakout only after 7d vol <0.7x 90d vol, 4/12 bracket, 72h; fixes weekly_high_trend by requiring compression
 2026-12-05T07:00:58Z	confirmed_selloff_turn_1h	3e6bc3bc3368ec51	285	0.00263	0.031	0.005	discard	v1: 24h fall >2.5 daily sd, enter on hourly close above prior high, 3/6 bracket, 48h
 2026-12-06T01:30:12Z	selloff_reversal_trial_1h	5376d54fd0c09094	400	0.00708	0.190	0.005	trial	auto: backtested by the evaluator
+2026-12-07T19:30:07Z	alt_wick_reversion	60af8bb26d866796	70	-0.00716	0.000	0.721	discard	auto: backtested by the batch
+2026-12-07T19:30:20Z	asia_session_drift	5e6de138087a930f	5662	-0.00531	0.000	0.229	discard	auto: backtested by the batch
+2026-12-07T19:30:45Z	first_half_hour_predicts_last_long	66d5326706035bcc	7929	-0.00112	0.000	0.995	discard	auto: backtested by the batch
+2026-12-07T19:31:10Z	first_half_hour_predicts_last_short	edb208f973e3723c	7492	-0.00096	0.000	0.269	discard	auto: backtested by the batch
+2026-12-07T19:31:28Z	gap_and_go	0b6281db4658427c	643	-0.00030	0.000	0.035	discard	auto: backtested by the batch
+2026-12-07T19:31:46Z	gap_fade_down	2be51f0fdc7f71f4	651	-0.00067	0.000	0.209	discard	auto: backtested by the batch
+2026-12-07T19:32:03Z	gap_fade_up	bd13648f1e6fc7d8	654	-0.00076	0.000	0.249	discard	auto: backtested by the batch
+2026-12-07T19:32:10Z	high_volume_up_bar_continuation	add964a734d1cd83	754	-0.00191	0.000	0.100	discard	auto: backtested by the batch
+2026-12-07T19:32:43Z	midday_range_breakout_long	3472f5bf42f38b05	13891	-0.00089	0.000	0.214	discard	auto: backtested by the batch
+2026-12-07T19:32:46Z	midday_range_breakout_short	-	0	0	0	1	crash	EmptyDataError: No columns to parse from file
+2026-12-07T19:32:52Z	month_start_flow	ced6877384eb0b8f	371	-0.00928	0.000	0.925	discard	auto: backtested by the batch
+2026-12-07T19:32:58Z	orb_30_with_trend	-	0	0	0	1	crash	EOFError: Compressed file ended before the end-of-stream marker was reached
+2026-12-07T19:33:06Z	orb_fail_reversal	-	0	0	0	1	crash	EOFError: Compressed file ended before the end-of-stream marker was reached
+2026-12-07T19:33:15Z	power_hour_momentum	-	0	0	0	1	crash	EOFError: Compressed file ended before the end-of-stream marker was reached
+2026-12-07T19:33:28Z	quiet_drop_reversion	-	0	0	0	1	crash	EOFError: Compressed file ended before the end-of-stream marker was reached
+2026-12-07T19:34:18Z	rsi2_oversold_intraday	a1fc5d95c58012be	25799	-0.00094	0.000	0.179	discard	auto: backtested by the batch
+2026-12-07T19:34:24Z	selloff_rebound_quiet_1h	063557f2b287e079	45	0.02097	0.771	0.005	discard	auto: backtested by the batch
+2026-12-07T19:34:30Z	trend_filter_breakout	64177c642c70d583	648	-0.00515	0.000	0.443	discard	auto: backtested by the batch
+2026-12-07T19:34:35Z	uptrend_pullback_1h	5bf66ed3009abd4c	90	0.00346	0.009	0.040	trial	auto: backtested by the batch
+2026-12-07T19:34:43Z	vol_compression_breakout_1h	272fb28cbd5be04c	1472	-0.00435	0.000	0.194	discard	auto: backtested by the batch
+2026-12-07T19:35:02Z	volume_spike_continuation	bce9e6fc3c851a4d	1719	-0.00080	0.000	0.189	discard	auto: backtested by the batch
+2026-12-07T19:35:23Z	vwap_reversion_long	eadf755b7f85f68e	3855	-0.00134	0.000	1.000	discard	auto: backtested by the batch
+2026-12-07T19:35:43Z	vwap_reversion_short	3d0815c889fa1a9a	3535	-0.00129	0.000	1.000	discard	auto: backtested by the batch
+2026-12-07T19:35:49Z	weekend_low_vol_breakout	ea0c20cc7b02d6f5	719	-0.00821	0.000	0.995	discard	auto: backtested by the batch
+2026-12-07T19:36:44Z	late_selloff_bounce	09b5bd16aaa5b1d6	1646	-0.00114	0.000	0.861	discard	v1: stock down >1.5% on the day at 2:30 PM with first green 5Min bar, long, 1%/1% bracket, 60 min hold (end-of-day bounce, weakness mirror of power_hour_momentum)
+2026-12-07T19:36:55Z	mtf_rsi_dip_15m	2a2427e53f0ccccf	3080	-0.00578	0.000	0.647	discard	v1: 15Min RSI(14) crosses above 30, gated by completed 4Hour close above its 50-bar mean; 2%/3% bracket, 24h hold (multi-timeframe dip in a 4h uptrend)
+2026-12-07T19:37:39Z	midday_range_breakout_short	e12520d13f590f34	12718	-0.00107	0.000	0.856	discard	auto: backtested by the evaluator
+2026-12-07T19:38:09Z	orb_30_with_trend	4186b04719650006	10072	-0.00098	0.000	0.910	discard	auto: backtested by the evaluator
+2026-12-07T19:38:54Z	orb_fail_reversal	afafeedc9db64ad6	21658	-0.00108	0.000	0.925	discard	auto: backtested by the evaluator
+2026-12-07T19:39:17Z	power_hour_momentum	eb65c57eab87a44d	5888	-0.00107	0.000	0.985	discard	auto: backtested by the evaluator
+2026-12-07T19:39:37Z	quiet_drop_reversion	119ce645ff1ae85d	1942	-0.00120	0.000	0.940	discard	auto: backtested by the evaluator
