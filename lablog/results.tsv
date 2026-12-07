@@ -45,3 +45,4 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-07T19:38:54Z	orb_fail_reversal	afafeedc9db64ad6	21658	-0.00108	0.000	0.925	discard	auto: backtested by the evaluator
 2026-12-07T19:39:17Z	power_hour_momentum	eb65c57eab87a44d	5888	-0.00107	0.000	0.985	discard	auto: backtested by the evaluator
 2026-12-07T19:39:37Z	quiet_drop_reversion	119ce645ff1ae85d	1942	-0.00120	0.000	0.940	discard	auto: backtested by the evaluator
+2026-12-07T20:31:02Z	intraday_vwap_trend_pullback	ea9f4acd9c1e91ba	13759	-0.00088	0.000	0.015	discard	v1: stock long; up >0.5% from session open, 5Min bar dips to session VWAP and closes back above it and above its open, after first 30 min; 1%/1.5% bracket, 60 min hold
