@@ -103,3 +103,4 @@
 {"seen_at": "2026-12-07T17:33:21.564914+00:00", "stage": "new", "id": "n138454813", "symbols": ["FSTA"], "headline": "Fuller, Smith & Turner PLC: Transaction in own shares", "created_at": "2026-12-07T17:32:27Z", "src": "alpaca-news"}
 {"seen_at": "2026-12-07T17:35:45.053843+00:00", "stage": "new", "id": "eber=0001654954-26-010403", "symbols": ["MXF"], "headline": "8-K - MEXICO FUND INC (0000065433) (Filer)", "created_at": "2026-12-07T12:35:06-05:00", "src": "edgar-8k"}
 {"seen_at": "2026-12-07T17:40:01.929558+00:00", "stage": "new", "id": "eber=0000059478-26-000127", "symbols": ["LLY"], "headline": "8-K - ELI LILLY & Co (0000059478) (Filer)", "created_at": "2026-12-07T12:38:49-05:00", "src": "edgar-8k"}
+{"seen_at": "2026-12-07T17:50:29.769994+00:00", "stage": "new", "id": "eber=0001193125-26-489271", "symbols": ["PSIX"], "headline": "8-K - POWER SOLUTIONS INTERNATIONAL, INC. (0001137091) (Filer)", "created_at": "2026-12-07T12:49:48-05:00", "src": "edgar-8k"}
