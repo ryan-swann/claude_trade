@@ -1,20 +1,11 @@
 {
-  "last_tick": "2026-12-07T19:12:04.046317+00:00",
+  "last_tick": "2026-12-07T19:14:03.516899+00:00",
   "market_open": true,
-  "equity": 99865.02,
-  "day_pl": 11.54,
-  "day_pl_pct": 0.0001,
-  "positions": [
-    {
-      "symbol": "ELRY",
-      "side": "long",
-      "qty": "2610",
-      "avg_entry_price": "7.65",
-      "unrealized_pl": "0",
-      "asset_class": "us_equity"
-    }
-  ],
-  "stock_positions": 1,
+  "equity": 97115.91,
+  "day_pl": -2737.57,
+  "day_pl_pct": -0.0274,
+  "positions": [],
+  "stock_positions": 0,
   "crypto_positions": 0,
   "note": ""
 }
