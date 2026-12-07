@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-07",
+  "trials_total": 15,
+  "tried": 0,
+  "crashes": 0,
+  "submitted": [],
+  "moves": [],
+  "roster": {
+    "shadow": [],
+    "trial": [
+      "selloff_reversal_trial_1h"
+    ],
+    "paper": [],
+    "promoted": []
+  },
+  "allocations": {
+    "selloff_reversal_trial_1h": {
+      "stage": "trial",
+      "cap_pct": 0.01,
+      "hash": "5376d54fd0c09094",
+      "asset": "crypto"
+    }
+  },
+  "violations": [
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ]
+  ],
+  "holdout_used": "0/40",
+  "auto_submitted": [],
+  "idle_nights": 1,
+  "fills": {
+    "selloff_reversal_trial_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    }
+  }
+}
