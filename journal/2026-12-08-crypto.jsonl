@@ -1,0 +1,1 @@
+{"time": "2026-12-08T05:51:03.088102+00:00", "symbol": "XRP/USD", "action": "buy", "signal": "breakout above 24-bar high, vol 9.4x, 4h +1.68%, score 11.0", "features": {"last": 0.797478, "prior_high": 0.7947, "ema": 0.788393, "vol_mult": 9.408255, "mom_4h": 0.016783}, "catalyst": null, "headlines": [], "dry_run": false, "result": "skipped: spread too wide", "spread_pct": 0.00439}
