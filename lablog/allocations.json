@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T17:31:17Z",
-  "total_cap_pct": 0.01,
+  "updated": "2026-12-08T18:31:04Z",
+  "total_cap_pct": 0.015,
   "stock_total_cap_pct": 0.0,
   "live_orders": true,
   "strategies": {
@@ -14,6 +14,12 @@
       "stage": "trial",
       "cap_pct": 0.005,
       "hash": "5bf66ed3009abd4c",
+      "asset": "crypto"
+    },
+    "weekend_drawdown_deep_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "b34ec9f17b60d64f",
       "asset": "crypto"
     }
   }
