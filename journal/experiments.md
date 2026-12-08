@@ -11,3 +11,7 @@ One running experiment per sleeve. The judging rule is fixed at the start and no
 - Stocks, 11-27 to 12-07: 14 trades, 2 targets, 5 stops, 7 flattens. Mean return per trade -0.96% (+0.02% without ELRY).
   S1 uses the figure without ELRY, because the filter added on 12-07 would now block that entry.
 - Crypto, 11-29 to 12-07: 12 closed trades, 5 wins, net -$188 after estimated fees, mean -0.64% per trade.
+
+## Notes
+- 2026-12-08: outside any experiment, `max_candidates` 40 -> 60 (live from 12-09). S1 trades from 12-09 on come from a
+  wider candidate list. S1's judging rule is unchanged.
