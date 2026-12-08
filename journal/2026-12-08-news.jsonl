@@ -1,2 +1,4 @@
 {"seen_at": "2026-12-08T15:00:11.911722+00:00", "stage": "new", "id": "eber=0000824142-26-000094", "symbols": ["AAON"], "headline": "8-K - AAON, INC. (0000824142) (Filer)", "created_at": "2026-12-08T09:58:57-05:00", "src": "edgar-8k"}
 {"seen_at": "2026-12-08T15:00:11.912058+00:00", "stage": "new", "id": "eber=0001493152-26-055794", "symbols": ["NTRP"], "headline": "8-K - NextTrip, Inc. (0000788611) (Filer)", "created_at": "2026-12-08T09:53:11-05:00", "src": "edgar-8k"}
+{"seen_at": "2026-12-08T15:02:18.843899+00:00", "stage": "new", "id": "n139158254", "symbols": ["AZN"], "headline": "AstraZeneca Supports Lung Cancer Research Foundation and OUCH-International Initiative", "created_at": "2026-12-08T15:01:38Z", "src": "alpaca-news"}
+{"seen_at": "2026-12-08T15:02:18.844189+00:00", "stage": "new", "id": "n139158255", "symbols": ["PDD"], "headline": "PDD Holdings Upgrades Merchant Payment Services", "created_at": "2026-12-08T15:01:41Z", "src": "alpaca-news"}
