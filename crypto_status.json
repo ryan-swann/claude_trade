@@ -1,25 +1,25 @@
 {
-  "last_tick": "2026-12-08T13:31:06.477670+00:00",
-  "equity": 97093.21,
-  "exposure": 5606.35,
-  "exposure_pct": 0.0577,
+  "last_tick": "2026-12-08T14:01:06.897354+00:00",
+  "equity": 97105.3,
+  "exposure": 5618.44,
+  "exposure_pct": 0.0579,
   "cap_pct": 0.1,
-  "day_pl": -7.84,
+  "day_pl": 4.25,
   "loss_limit_hit": false,
   "positions": [
     {
       "symbol": "LINKUSD",
       "qty": "231.04494",
       "avg_entry_price": "7.57872",
-      "market_value": "1739.67598",
-      "unrealized_pl": "-11.348928"
+      "market_value": "1725.905702",
+      "unrealized_pl": "-25.119206"
     },
     {
       "symbol": "XRPUSD",
       "qty": "4843.868383987",
       "avg_entry_price": "0.797537234",
-      "market_value": "3866.676064",
-      "unrealized_pl": "3.510671"
+      "market_value": "3892.532633",
+      "unrealized_pl": "29.36724"
     }
   ],
   "note": ""
