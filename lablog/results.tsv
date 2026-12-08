@@ -68,3 +68,4 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-08T08:02:19Z	crash_basing_breakout_4h	c751104abfab9c06	158	-0.01298	0.000	0.970	discard	retry after cache read error
 2026-12-08T08:02:58Z	weekly_loser_turn_long	146cd83a97c65661	1285	-0.00041	0.000	0.035	discard	v1: down >8% over prior 5 sessions, above open at 10:00, long to close
 2026-12-08T08:30:37Z	breakout_retest_4h	4ae486342230600b	804	-0.00806	0.000	0.970	discard	v1: 4H close above prior 30-bar high; retest within 6 bars to within 0.5% of that level, green bar closes back above it; 3%/6% bracket, 48h. Breakout-retest family (new)
+2026-12-08T09:31:28Z	round_level_break_15m	2f32ac744435faf2	32539	-0.00099	0.000	0.547	discard	v1: stock long; 15Min close crosses up through the next 5-dollar round level (from prior close) on a green bar, 10:00-3:00 ET; 1pct/1.5pct bracket, 8 bars (2h). Round-price limit clustering (new famil
