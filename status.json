@@ -1,16 +1,16 @@
 {
-  "last_tick": "2026-12-08T18:24:03.559479+00:00",
+  "last_tick": "2026-12-08T18:26:07.130320+00:00",
   "market_open": true,
-  "equity": 97699.93,
-  "day_pl": 584.81,
-  "day_pl_pct": 0.006,
+  "equity": 97692.78,
+  "day_pl": 577.66,
+  "day_pl_pct": 0.0059,
   "positions": [
     {
       "symbol": "CMCSA",
       "side": "long",
       "qty": "715",
       "avg_entry_price": "27.085733",
-      "unrealized_pl": "110.300905",
+      "unrealized_pl": "103.150905",
       "asset_class": "us_equity"
     },
     {
