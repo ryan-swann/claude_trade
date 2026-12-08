@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-08",
+  "trials_total": 61,
+  "tried": 46,
+  "crashes": 7,
+  "submitted": [
+    "uptrend_pullback_1h"
+  ],
+  "moves": [
+    {
+      "strategy": "uptrend_pullback_1h",
+      "from": "submitted",
+      "to": "trial",
+      "reasons": [
+        "failed the strict research gate, passed the trial screen: 90 trades < 100; only 2/4 walk-forward folds positive (need 3); deflated Sharpe 0.01 < 0.95 after 41 trials"
+      ]
+    }
+  ],
+  "roster": {
+    "shadow": [],
+    "trial": [
+      "selloff_reversal_trial_1h",
+      "uptrend_pullback_1h"
+    ],
+    "paper": [],
+    "promoted": []
+  },
+  "allocations": {
+    "selloff_reversal_trial_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "5376d54fd0c09094",
+      "asset": "crypto"
+    },
+    "uptrend_pullback_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "5bf66ed3009abd4c",
+      "asset": "crypto"
+    }
+  },
+  "violations": [
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ],
+    [
+      ".venv"
+    ]
+  ],
+  "holdout_used": "0/40",
+  "auto_submitted": [],
+  "batch_submitted": [
+    "uptrend_pullback_1h"
+  ],
+  "agent_runs": [
+    {
+      "ts": "2026-12-07T19:37:06Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 75,
+      "error": "- I did not spend the third backtest on tuning. Both ideas have clearly negative means, so a tweak would be data mining rather than a real retest.  **Next family:** the brief shows almost nothing on s"
+    },
+    {
+      "ts": "2026-12-07T20:31:11Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 67,
+      "error": "**Cleanup problem:** the file `lab/strategies/intraday_vwap_trend_pullback.py` is still in the worktree. I tried to delete it, but both the `rm` inside a compound command and the standalone `rm` were "
+    },
+    {
+      "ts": "2026-12-07T21:30:57Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 53,
+      "error": "Nothing was submitted, so nothing enters the trial lane from this run. Both failures came from the same cause: the crypto 0.30%-per-side costs swamp any small mean-reversion edge on 1-hour and 4-hour "
+    },
+    {
+      "ts": "2026-12-07T22:31:10Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 67,
+      "error": "**Cleanup still needed:** I tried to delete `lab/strategies/prior_day_low_reclaim.py` and the command was denied for approval. Please remove that file, along with `lablog/attempts/c4b8f6339cd97411.py`"
+    },
+    {
+      "ts": "2026-12-07T23:30:45Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 41,
+      "error": "**Cleanup needed:** the strategy file is still at `lab/strategies/us_open_momentum_1h.py`. My attempt to delete it was blocked by a permission prompt, so it remains. The backstop will backtest it and "
+    },
+    {
+      "ts": "2026-12-08T00:31:08Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 64,
+      "error": "**Cleanup needed:** I tried to delete `lab/strategies/first_hour_range_expansion.py` (my own failed file) and the command was denied, so it's still there. The backstop will backtest it, and it should "
+    },
+    {
+      "ts": "2026-12-08T01:30:59Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 56,
+      "error": "- Next family to try: a volume-and-price divergence idea sized for multi-percent moves, or a stock idea (VWAP or gap-based) on the next hourly run.  **Action needed:** please delete `lab/strategies/em"
+    },
+    {
+      "ts": "2026-12-08T02:31:59Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 115,
+      "error": "**Why not more backtests:** a v2 would be tuning a signal whose random-entry comparison already shows no edge, which the brief's rules count as data mining. Crypto was not tested this run because the "
+    },
+    {
+      "ts": "2026-12-08T03:30:40Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 37,
+      "error": "**Not done:** No stock idea was tested. The brief shows last night's run was stock, so this hourly run was crypto. The per-run stock-and-crypto rule is met by the hourly alternation, not within this r"
+    },
+    {
+      "ts": "2026-12-08T04:31:46Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 102,
+      "error": "**Expected route:** None. The idea is dead at the costs involved. Stock intraday breakouts keep landing near \u22120.1% per trade.  **Next family:** Stock mean reversion on the open-gap or post-first-hour "
+    },
+    {
+      "ts": "2026-12-08T05:30:48Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 44,
+      "error": "**Next family:** a multi-timeframe filter the brief shows little of, such as a 1-day trend gate with a 1-hour volatility-expansion entry. Alternatively, a day-of-week seasonality variant that avoids t"
+    },
+    {
+      "ts": "2026-12-08T06:30:56Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 53,
+      "error": "**Cleanup:** I tried to delete `lab/strategies/morning_spike_fade.py` and the shell command was declined, so the file is still there. It fails the trial screen, so the backstop should not submit it, b"
+    },
+    {
+      "ts": "2026-12-08T07:30:47Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 44,
+      "error": "**Family choice:** the last run was stock-heavy, so I went crypto. Stop-run reclaims are a new family for crypto. The brief shows little of it; the nearest is the stock-side `prior_day_low_reclaim`.  "
+    },
+    {
+      "ts": "2026-12-08T08:03:07Z",
+      "mode": "night",
+      "exit": 0,
+      "seconds": 184,
+      "error": "**Next:** I would try time-of-week effects in crypto held over several days, since short-hold time-of-day tests have mostly lost to costs. For stocks, I'd try multi-day context filters on a single ses"
+    }
+  ],
+  "waiting": [],
+  "idle_nights": 1,
+  "fills": {
+    "selloff_reversal_trial_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "uptrend_pullback_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    }
+  }
+}
