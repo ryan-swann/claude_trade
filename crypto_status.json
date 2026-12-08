@@ -1,18 +1,18 @@
 {
-  "last_tick": "2026-12-08T19:26:08.416987+00:00",
-  "equity": 97631.97,
-  "exposure": 3868.69,
-  "exposure_pct": 0.0396,
+  "last_tick": "2026-12-08T19:31:09.066396+00:00",
+  "equity": 97596.83,
+  "exposure": 3840.7,
+  "exposure_pct": 0.0394,
   "cap_pct": 0.1,
-  "day_pl": -48.41,
+  "day_pl": -76.39,
   "loss_limit_hit": false,
   "positions": [
     {
       "symbol": "XRPUSD",
       "qty": "4843.868383987",
       "avg_entry_price": "0.797537234",
-      "market_value": "3868.686269",
-      "unrealized_pl": "5.520876"
+      "market_value": "3840.703242",
+      "unrealized_pl": "-22.462151"
     }
   ],
   "note": ""
