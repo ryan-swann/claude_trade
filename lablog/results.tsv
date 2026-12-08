@@ -60,3 +60,11 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-08T05:30:39Z	flat_stoch_reversion_4h	1daac7dddc963a8c	2585	-0.00648	0.000	0.900	discard	v1: 4H Stochastic %K(14) crosses above 20 in a flat regime (14d efficiency ratio < 0.2); 4/6 bracket, 18 bars (72h); range/oscillator reversion, new oscillator angle vs flat_range_zscore_1h
 2026-12-08T06:30:49Z	morning_spike_fade	a6c5db9a1f08fcb6	1597	-0.00143	0.000	1.000	discard	v1: stock short; after 10:00 ET, session high >= 1.5% above the open and a 15Min bar closes red below the open; first such bar per session; 1%/1.5% bracket, 2h hold (failed morning push, open as resis
 2026-12-08T07:30:37Z	failed_breakdown_reclaim_4h	7c20a6d19ca71da6	1150	-0.00319	0.000	0.030	discard	v1: 4H close below prior 42-bar low, next 4H close back above it (failed breakdown / stop-run reclaim); long, 4/6 bracket, 12 bars (48h)
+2026-12-08T08:01:03Z	earnings_gap_drift_long	98368e3b9dd1aada	252	-0.00279	0.000	1.000	discard	v1: gap >4%, holds above open at 10:00, long to close
+2026-12-08T08:01:29Z	earnings_gap_drift_short	8c8363aaa2c737ba	266	0.00031	0.000	0.010	discard	v1: gap < -4%, below open at 10:00, short to close
+2026-12-08T08:01:36Z	upside_shock_momentum_1h	4df01e813b314c92	359	-0.00884	0.000	0.910	discard	v1: 24h rise >2.5 daily sd above 90d mean, 5/12 bracket, 72h
+2026-12-08T08:02:09Z	deep_gap_down_short	36a5193d1a8f4175	119	-0.00172	0.000	0.781	discard	v1: gap < -6%, below open at 10:00, short to close
+2026-12-08T08:02:11Z	crash_basing_breakout_4h	-	0	0	0	1	crash	EOFError: Compressed file ended before the end-of-stream marker was reached
+2026-12-08T08:02:19Z	crash_basing_breakout_4h	c751104abfab9c06	158	-0.01298	0.000	0.970	discard	retry after cache read error
+2026-12-08T08:02:58Z	weekly_loser_turn_long	146cd83a97c65661	1285	-0.00041	0.000	0.035	discard	v1: down >8% over prior 5 sessions, above open at 10:00, long to close
+2026-12-08T08:30:37Z	breakout_retest_4h	4ae486342230600b	804	-0.00806	0.000	0.970	discard	v1: 4H close above prior 30-bar high; retest within 6 bars to within 0.5% of that level, green bar closes back above it; 3%/6% bracket, 48h. Breakout-retest family (new)
