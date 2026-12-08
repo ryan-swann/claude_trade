@@ -1,11 +1,20 @@
 {
-  "last_tick": "2026-12-07T21:58:02.342823+00:00",
-  "market_open": false,
-  "equity": 97115.91,
-  "day_pl": -2737.57,
-  "day_pl_pct": -0.0274,
-  "positions": [],
+  "last_tick": "2026-12-08T15:00:09.850104+00:00",
+  "market_open": true,
+  "equity": 97017.8,
+  "day_pl": -97.32,
+  "day_pl_pct": -0.001,
+  "positions": [
+    {
+      "symbol": "XRPUSD",
+      "side": "long",
+      "qty": "4843.868383987",
+      "avg_entry_price": "0.797537234",
+      "unrealized_pl": "-33.685394",
+      "asset_class": "crypto"
+    }
+  ],
   "stock_positions": 0,
-  "crypto_positions": 0,
+  "crypto_positions": 1,
   "note": ""
 }
