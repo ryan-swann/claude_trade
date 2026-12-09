@@ -1,9 +1,9 @@
 {
-  "last_tick": "2026-12-09T16:06:10.072874+00:00",
+  "last_tick": "2026-12-09T16:08:07.108513+00:00",
   "market_open": true,
-  "equity": 99280.29,
-  "day_pl": 1632.28,
-  "day_pl_pct": 0.0167,
+  "equity": 99244.69,
+  "day_pl": 1596.68,
+  "day_pl_pct": 0.0164,
   "positions": [
     {
       "symbol": "DOGEUSD",
@@ -18,7 +18,7 @@
       "side": "long",
       "qty": "682",
       "avg_entry_price": "28.61",
-      "unrealized_pl": "17.05",
+      "unrealized_pl": "23.87",
       "asset_class": "us_equity"
     },
     {
@@ -34,7 +34,7 @@
       "side": "long",
       "qty": "1525",
       "avg_entry_price": "13",
-      "unrealized_pl": "-58.865",
+      "unrealized_pl": "-99.125",
       "asset_class": "us_equity"
     },
     {
@@ -42,7 +42,7 @@
       "side": "short",
       "qty": "-236",
       "avg_entry_price": "82.706059",
-      "unrealized_pl": "338.909924",
+      "unrealized_pl": "379.029924",
       "asset_class": "us_equity"
     },
     {
@@ -50,15 +50,15 @@
       "side": "long",
       "qty": "141",
       "avg_entry_price": "136.961915",
-      "unrealized_pl": "195.719985",
+      "unrealized_pl": "166.109985",
       "asset_class": "us_equity"
     },
     {
       "symbol": "VZ",
       "side": "short",
-      "qty": "-364",
+      "qty": "-414",
       "avg_entry_price": "47.9",
-      "unrealized_pl": "-1.82",
+      "unrealized_pl": "-14.49",
       "asset_class": "us_equity"
     }
   ],
