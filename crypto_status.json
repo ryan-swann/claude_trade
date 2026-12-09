@@ -1,18 +1,18 @@
 {
-  "last_tick": "2026-12-09T21:01:09.765634+00:00",
-  "equity": 98279.26,
-  "exposure": 4145.99,
-  "exposure_pct": 0.0422,
+  "last_tick": "2026-12-09T21:26:09.746430+00:00",
+  "equity": 98318.12,
+  "exposure": 4184.85,
+  "exposure_pct": 0.0426,
   "cap_pct": 0.1,
-  "day_pl": -99.61,
+  "day_pl": -60.75,
   "loss_limit_hit": false,
   "positions": [
     {
       "symbol": "DOGEUSD",
       "qty": "50275.781535",
       "avg_entry_price": "0.04889",
-      "market_value": "2421.734121",
-      "unrealized_pl": "-36.248838"
+      "market_value": "2460.592272",
+      "unrealized_pl": "2.609313"
     },
     {
       "symbol": "LINKUSD",
