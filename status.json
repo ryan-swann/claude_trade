@@ -1,9 +1,9 @@
 {
-  "last_tick": "2026-12-09T19:44:07.493146+00:00",
+  "last_tick": "2026-12-09T19:46:15.151723+00:00",
   "market_open": true,
-  "equity": 98573.2,
-  "day_pl": 925.19,
-  "day_pl_pct": 0.0095,
+  "equity": 98608.02,
+  "day_pl": 960.01,
+  "day_pl_pct": 0.0098,
   "positions": [
     {
       "symbol": "DOGEUSD",
@@ -26,7 +26,7 @@
       "side": "long",
       "qty": "141",
       "avg_entry_price": "136.961915",
-      "unrealized_pl": "106.904085",
+      "unrealized_pl": "150.599985",
       "asset_class": "us_equity"
     },
     {
@@ -34,7 +34,7 @@
       "side": "short",
       "qty": "-414",
       "avg_entry_price": "47.9",
-      "unrealized_pl": "72.45",
+      "unrealized_pl": "60.03",
       "asset_class": "us_equity"
     }
   ],
