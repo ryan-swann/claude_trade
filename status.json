@@ -1,9 +1,9 @@
 {
-  "last_tick": "2026-12-09T15:12:08.266283+00:00",
+  "last_tick": "2026-12-09T15:14:08.087427+00:00",
   "market_open": true,
-  "equity": 97937.47,
-  "day_pl": 289.46,
-  "day_pl_pct": 0.003,
+  "equity": 97973.18,
+  "day_pl": 325.17,
+  "day_pl_pct": 0.0033,
   "positions": [
     {
       "symbol": "DOGEUSD",
@@ -18,7 +18,7 @@
       "side": "long",
       "qty": "682",
       "avg_entry_price": "28.61",
-      "unrealized_pl": "6.82",
+      "unrealized_pl": "-20.5282",
       "asset_class": "us_equity"
     },
     {
@@ -34,7 +34,7 @@
       "side": "long",
       "qty": "1476",
       "avg_entry_price": "13.273286",
-      "unrealized_pl": "24.669864",
+      "unrealized_pl": "91.089864",
       "asset_class": "us_equity"
     },
     {
@@ -42,7 +42,15 @@
       "side": "short",
       "qty": "-236",
       "avg_entry_price": "82.706059",
-      "unrealized_pl": "-49.310076",
+      "unrealized_pl": "-28.070076",
+      "asset_class": "us_equity"
+    },
+    {
+      "symbol": "SNDK",
+      "side": "long",
+      "qty": "202",
+      "avg_entry_price": "91.329059",
+      "unrealized_pl": "-4.859918",
       "asset_class": "us_equity"
     },
     {
@@ -50,11 +58,11 @@
       "side": "long",
       "qty": "141",
       "avg_entry_price": "136.961915",
-      "unrealized_pl": "240.134985",
+      "unrealized_pl": "220.394985",
       "asset_class": "us_equity"
     }
   ],
-  "stock_positions": 4,
+  "stock_positions": 5,
   "crypto_positions": 2,
   "note": ""
 }
