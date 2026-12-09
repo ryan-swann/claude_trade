@@ -1,9 +1,9 @@
 {
-  "last_tick": "2026-12-09T19:14:07.915528+00:00",
+  "last_tick": "2026-12-09T19:16:14.415335+00:00",
   "market_open": true,
-  "equity": 98603.95,
-  "day_pl": 955.94,
-  "day_pl_pct": 0.0098,
+  "equity": 98542.09,
+  "day_pl": 894.08,
+  "day_pl_pct": 0.0092,
   "positions": [
     {
       "symbol": "DOGEUSD",
@@ -12,14 +12,6 @@
       "avg_entry_price": "0.04889",
       "unrealized_pl": "22.825205",
       "asset_class": "crypto"
-    },
-    {
-      "symbol": "IBIT",
-      "side": "long",
-      "qty": "682",
-      "avg_entry_price": "28.61",
-      "unrealized_pl": "-334.18",
-      "asset_class": "us_equity"
     },
     {
       "symbol": "LINKUSD",
@@ -34,7 +26,7 @@
       "side": "long",
       "qty": "1525",
       "avg_entry_price": "13",
-      "unrealized_pl": "-274.195",
+      "unrealized_pl": "-312.625",
       "asset_class": "us_equity"
     },
     {
@@ -42,7 +34,7 @@
       "side": "long",
       "qty": "141",
       "avg_entry_price": "136.961915",
-      "unrealized_pl": "2.549985",
+      "unrealized_pl": "17.354985",
       "asset_class": "us_equity"
     },
     {
@@ -50,11 +42,11 @@
       "side": "short",
       "qty": "-414",
       "avg_entry_price": "47.9",
-      "unrealized_pl": "47.61",
+      "unrealized_pl": "43.47",
       "asset_class": "us_equity"
     }
   ],
-  "stock_positions": 4,
+  "stock_positions": 3,
   "crypto_positions": 2,
   "note": ""
 }
