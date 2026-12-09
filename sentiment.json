@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08T15:12:49.797729+00:00",
+  "updated": "2026-12-09T19:04:34.322439+00:00",
   "symbols": {
-    "DRMA": {
-      "bias": "short",
+    "CHWY": {
+      "bias": "long",
       "score": 0.7,
-      "reason": "8-K Item 1.03 bankruptcy filing plus Item 5.02 officer departure, filed today; strongly negative.",
-      "source": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055796/0001493152-26-055796-index.htm",
-      "headline": "8-K - Dermata Therapeutics, Inc. (0001853816) (Filer)",
+      "reason": "Q3 beat, raised full-year sales outlook, and new $1.25B buyback authorization.",
+      "source": "https://www.marketscreener.com/news/chewy-raises-full-year-sales-outlook-following-fiscal-third-quarter-beat-ce7850dbd88ef525",
+      "headline": "Chewy Raises Full-Year Sales Outlook and Authorizes $1.25 Billion Share Buyback",
       "via": "news-fast",
-      "expires": "2026-12-08T16:42:49.797729+00:00"
+      "expires": "2026-12-09T20:34:34.322439+00:00"
     }
   }
 }
