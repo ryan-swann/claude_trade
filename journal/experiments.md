@@ -15,3 +15,5 @@ One running experiment per sleeve. The judging rule is fixed at the start and no
 ## Notes
 - 2026-12-08: outside any experiment, `max_candidates` 40 -> 60 (live from 12-09). S1 trades from 12-09 on come from a
   wider candidate list. S1's judging rule is unchanged.
+- 2026-12-09 progress: S1 9 of 12 trades (4 targets, mean +0.76%). C1 1 of 6 (mean -2.16%). No changes outside
+  the experiments.
