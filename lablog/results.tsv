@@ -96,3 +96,10 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-09T06:30:30Z	ma_pullback_reclaim_4h	456d8e395911cb81	1296	-0.00523	0.000	0.453	discard	v1: 4H uptrend (close above 100-bar mean, mean rising over 10 bars); bar dips to 20-bar mean and closes green above it; 3%/6% bracket, 72h cap. Pullback-in-uptrend family, moving-average version
 2026-12-09T06:30:52Z	ma_quiet_pullback_reclaim_4h	fc42d7c280f84db0	953	-0.00594	0.000	0.706	discard	v2 of the 4H MA pullback (v1 lost 0.52%/trade, random p 0.45): same 4H uptrend and 20-bar mean reclaim, plus pullback bar volume below its 20-bar mean (sellers exhausted); 3%/6%, 72h
 2026-12-09T07:31:12Z	session_low_zone_reversal	2a9d05823b2e2bec	15194	-0.00112	0.000	1.000	discard	v1: stock long; after 11 AM ET, session low at least 1% below session open, close in bottom 15% of session range-to-date (range >= 2% of open), green 15Min bar; 1%/1.5% bracket, 2h cap
+2026-12-09T08:00:44Z	month_end_flow_1h	9020fab8ca938814	379	-0.00704	0.000	0.831	discard	v1 turn-of-month long
+2026-12-09T08:01:05Z	gap_down_reclaim_long	911bb4b192a4519a	895	-0.00030	0.000	0.005	discard	v1 gap down 1-3% reclaim open at 10:00
+2026-12-09T08:01:44Z	gap_down_reclaim_deep	4a50c896381d7da0	316	0.00191	0.000	0.005	trial	v2 deeper gap 2-8%, wider exits
+2026-12-09T08:01:51Z	vol_spike_capitulation_1h	9fcbee0c66e9d771	153	0.01676	0.179	0.005	trial	v1 vol spike 3x with 10% drawdown from 7d high
+2026-12-09T08:02:29Z	gap_up_fail_short	e106d279292e4f5c	301	-0.00115	0.000	0.572	discard	v1 mirror: gap up 2-8% fails below open
+2026-12-09T08:02:35Z	vol_spike_capitulation_4h	69aaea8cb8a189a4	43	0.00728	0.040	0.050	discard	v1 4H restatement of vol spike capitulation
+2026-12-09T08:30:51Z	selling_exhaustion_5m	54a1285722091c2c	3264	-0.00103	0.000	0.816	discard	v1 stock long: session down >1% after 10:00, three red 5Min bars with shrinking volume, green bar; 0.8%/1.2% bracket, 1h hold (volume-price exhaustion)
