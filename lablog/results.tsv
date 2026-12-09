@@ -120,3 +120,4 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-09T22:30:53Z	uptrend_morning_dip_bounce	c2222cf9c0f22e64	1051	-0.00026	0.000	0.005	discard	v1 stock long 15Min: prior close above 20-session mean, 10:00 ET bar closes green and below prior close by 1%; 1%/1.5% bracket, 20 bars
 2026-12-09T22:31:04Z	uptrend_morning_dip_bounce	-	0	0	0	1	crash	PluginError: invalid settings: max_hold_bars must be >= 1 and fit inside one session (390 minutes)
 2026-12-09T22:31:31Z	uptrend_morning_dip_bounce	3f272b3cf716d2db	1051	0.00000	0.000	0.005	discard	v2 stock long 15Min: same entry as v1; 1.5% stop / 3% target, 24 bars (6h, wider exits so the bounce can run)
+2026-12-09T23:30:31Z	money_flow_absorption_1h	00c3b9351e0d3e63	1087	-0.00611	0.000	0.856	discard	v1 crypto long 1H: 48-bar return below -4% while 24-bar money flow (CLV-weighted volume share) above +0.15 (buying absorbed at lows); green bar; 3%/6% bracket, 48h cap
