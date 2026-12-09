@@ -1,8 +1,8 @@
 {
-  "last_tick": "2026-12-09T17:36:11.025670+00:00",
-  "equity": 99011.87,
+  "last_tick": "2026-12-09T17:41:10.445067+00:00",
+  "equity": 99145.1,
   "exposure": 4218.3,
-  "exposure_pct": 0.0426,
+  "exposure_pct": 0.0425,
   "cap_pct": 0.1,
   "day_pl": -27.31,
   "loss_limit_hit": false,
