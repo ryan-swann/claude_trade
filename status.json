@@ -1,9 +1,9 @@
 {
-  "last_tick": "2026-12-09T20:48:02.736886+00:00",
-  "market_open": true,
-  "equity": 98258.03,
-  "day_pl": 610.02,
-  "day_pl_pct": 0.0062,
+  "last_tick": "2026-12-09T21:00:03.428921+00:00",
+  "market_open": false,
+  "equity": 98279.26,
+  "day_pl": 631.25,
+  "day_pl_pct": 0.0065,
   "positions": [
     {
       "symbol": "DOGEUSD",
@@ -18,27 +18,11 @@
       "side": "long",
       "qty": "232.946388",
       "avg_entry_price": "7.315",
-      "unrealized_pl": "-6.522499",
+      "unrealized_pl": "20.257018",
       "asset_class": "crypto"
-    },
-    {
-      "symbol": "SPCX",
-      "side": "long",
-      "qty": "141",
-      "avg_entry_price": "136.961915",
-      "unrealized_pl": "130.859985",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "VZ",
-      "side": "short",
-      "qty": "-414",
-      "avg_entry_price": "47.9",
-      "unrealized_pl": "-211.14",
-      "asset_class": "us_equity"
     }
   ],
-  "stock_positions": 2,
+  "stock_positions": 0,
   "crypto_positions": 2,
   "note": ""
 }
