@@ -103,3 +103,4 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-09T08:02:29Z	gap_up_fail_short	e106d279292e4f5c	301	-0.00115	0.000	0.572	discard	v1 mirror: gap up 2-8% fails below open
 2026-12-09T08:02:35Z	vol_spike_capitulation_4h	69aaea8cb8a189a4	43	0.00728	0.040	0.050	discard	v1 4H restatement of vol spike capitulation
 2026-12-09T08:30:51Z	selling_exhaustion_5m	54a1285722091c2c	3264	-0.00103	0.000	0.816	discard	v1 stock long: session down >1% after 10:00, three red 5Min bars with shrinking volume, green bar; 0.8%/1.2% bracket, 1h hold (volume-price exhaustion)
+2026-12-09T09:30:54Z	funding_clock_dip_1h	0c8e439e241aa1e9	5618	-0.00609	0.000	0.871	discard	v1 crypto long: 1H bar at 06/14/22 UTC (one hour before 08/16/00 UTC funding) after 3-hour drop >1%; 2%/3% bracket, 8h cap. Funding-clock seasonality, new angle
