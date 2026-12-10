@@ -139,3 +139,5 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-10T08:02:30Z	dead_cat_gap_fail_short	58872b89cb688d8a	54	-0.00353	0.000	0.970	discard	v1
 2026-12-10T08:30:39Z	rsi2_uptrend_dip_1h	e3b0bf1119250f14	5600	-0.00566	0.000	0.642	discard	v1 crypto long 1H: RSI(2) under 5 while close above 200-bar mean (Connors RSI-2 oscillator dip in uptrend); 3%/4% bracket, 48h cap
 2026-12-10T09:31:38Z	round_number_hold_15m	0ed3781dbbd28796	33234	-0.00097	0.000	0.433	discard	v1 stock long 15Min: bar low touches within 0.2% above the whole-dollar (<$100) or $5 (>=$100) level just below its open and closes green above it, 10:00-2:30 ET; 1%/1.5% bracket, 8 bars. New family: 
+2026-12-10T10:30:27Z	obv_bullish_divergence_4h	3282083a7e95c12b	14	-0.01205	0.001	0.726	discard	v1 crypto long 4H: new 30-bar closing low while OBV above its level 30 bars earlier, green bar; 3%/6% bracket, 18 bars (72h cap)
+2026-12-10T10:30:40Z	obv_bullish_divergence_4h	7d136145ae47121a	1181	-0.00716	0.000	0.965	discard	v2 of obv_bullish_divergence_4h: 15-bar (was 30) closing low and OBV above its 15-bar-ago level; green-bar filter dropped to get enough trades; same 3%/6% bracket, 18 bars
