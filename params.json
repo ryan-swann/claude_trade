@@ -15,7 +15,7 @@
   "require_bias": false,
   "allow_shorts": true,
   "max_candidates": 60,
-  "news_min_score": 0.7,
+  "news_min_score": 0.6,
   "news_confirm_pct": 0.003,
   "news_vol_mult": 3.0,
   "news_stop_pct": 0.015,
