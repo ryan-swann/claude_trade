@@ -1,16 +1,16 @@
 {
-  "last_tick": "2026-12-10T15:18:08.173551+00:00",
+  "last_tick": "2026-12-10T15:20:16.107496+00:00",
   "market_open": true,
-  "equity": 98027.17,
-  "day_pl": -251.47,
-  "day_pl_pct": -0.0026,
+  "equity": 98075.45,
+  "day_pl": -203.19,
+  "day_pl_pct": -0.0021,
   "positions": [
     {
       "symbol": "SPCX",
       "side": "long",
       "qty": "136",
       "avg_entry_price": "142.930808",
-      "unrealized_pl": "-255.789888",
+      "unrealized_pl": "-207.509888",
       "asset_class": "us_equity"
     }
   ],
