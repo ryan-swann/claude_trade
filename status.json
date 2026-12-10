@@ -1,8 +1,8 @@
 {
-  "last_tick": "2026-12-10T18:04:09.973981+00:00",
+  "last_tick": "2026-12-10T18:06:20.389836+00:00",
   "market_open": true,
-  "equity": 99118.06,
-  "day_pl": 839.42,
+  "equity": 99116.61,
+  "day_pl": 837.97,
   "day_pl_pct": 0.0085,
   "positions": [
     {
@@ -10,7 +10,7 @@
       "side": "long",
       "qty": "45",
       "avg_entry_price": "432.864889",
-      "unrealized_pl": "-14.170005",
+      "unrealized_pl": "-24.520005",
       "asset_class": "us_equity"
     },
     {
@@ -18,7 +18,7 @@
       "side": "short",
       "qty": "-140",
       "avg_entry_price": "140.05",
-      "unrealized_pl": "296.45",
+      "unrealized_pl": "315",
       "asset_class": "us_equity"
     },
     {
@@ -26,19 +26,11 @@
       "side": "long",
       "qty": "413",
       "avg_entry_price": "47.426417",
-      "unrealized_pl": "435.088479",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "TQQQ",
-      "side": "short",
-      "qty": "-424",
-      "avg_entry_price": "46.277171",
-      "unrealized_pl": "486.400504",
+      "unrealized_pl": "416.957779",
       "asset_class": "us_equity"
     }
   ],
-  "stock_positions": 4,
+  "stock_positions": 3,
   "crypto_positions": 0,
   "note": ""
 }
