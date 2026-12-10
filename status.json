@@ -1,16 +1,16 @@
 {
-  "last_tick": "2026-12-10T15:42:10.157173+00:00",
+  "last_tick": "2026-12-10T15:44:09.983143+00:00",
   "market_open": true,
-  "equity": 97883.49,
-  "day_pl": -395.15,
-  "day_pl_pct": -0.004,
+  "equity": 97863.89,
+  "day_pl": -414.75,
+  "day_pl_pct": -0.0042,
   "positions": [
     {
       "symbol": "KLAC",
       "side": "short",
       "qty": "-140",
       "avg_entry_price": "140.05",
-      "unrealized_pl": "-30.8",
+      "unrealized_pl": "-50.4",
       "asset_class": "us_equity"
     }
   ],
