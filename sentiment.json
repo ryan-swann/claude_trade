@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-09T19:04:34.322439+00:00",
+  "updated": "2026-12-10T16:03:25.433897+00:00",
   "symbols": {
-    "CHWY": {
+    "HUM": {
       "bias": "long",
       "score": 0.7,
-      "reason": "Q3 beat, raised full-year sales outlook, and new $1.25B buyback authorization.",
-      "source": "https://www.marketscreener.com/news/chewy-raises-full-year-sales-outlook-following-fiscal-third-quarter-beat-ce7850dbd88ef525",
-      "headline": "Chewy Raises Full-Year Sales Outlook and Authorizes $1.25 Billion Share Buyback",
+      "reason": "Humana guides 2027 adjusted EPS to at least $20, above FactSet consensus of $19.41.",
+      "source": "https://www.marketscreener.com/news/hum-humana-expects-2027-adjusted-eps-at-least-20-vs-factset-est-of-19-41-ce7850d8d889f724",
+      "headline": "Humana Forecasts 2027 Adjusted EPS of at Least $20",
       "via": "news-fast",
-      "expires": "2026-12-09T20:34:34.322439+00:00"
+      "expires": "2026-12-10T17:33:25.433897+00:00"
     }
   }
 }
