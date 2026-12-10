@@ -1,16 +1,16 @@
 {
-  "last_tick": "2026-12-10T16:54:10.596159+00:00",
+  "last_tick": "2026-12-10T16:56:19.417938+00:00",
   "market_open": true,
-  "equity": 98060.23,
-  "day_pl": -218.41,
-  "day_pl_pct": -0.0022,
+  "equity": 98013.07,
+  "day_pl": -265.57,
+  "day_pl_pct": -0.0027,
   "positions": [
     {
       "symbol": "HUM",
       "side": "long",
       "qty": "45",
       "avg_entry_price": "432.864889",
-      "unrealized_pl": "-0.670005",
+      "unrealized_pl": "2.479995",
       "asset_class": "us_equity"
     },
     {
@@ -18,7 +18,7 @@
       "side": "short",
       "qty": "-140",
       "avg_entry_price": "140.05",
-      "unrealized_pl": "142.8",
+      "unrealized_pl": "152.6",
       "asset_class": "us_equity"
     },
     {
@@ -26,7 +26,7 @@
       "side": "long",
       "qty": "413",
       "avg_entry_price": "47.426417",
-      "unrealized_pl": "-2.650221",
+      "unrealized_pl": "-23.300221",
       "asset_class": "us_equity"
     },
     {
@@ -34,7 +34,7 @@
       "side": "short",
       "qty": "-424",
       "avg_entry_price": "46.277171",
-      "unrealized_pl": "-5.439496",
+      "unrealized_pl": "-32.999496",
       "asset_class": "us_equity"
     }
   ],
