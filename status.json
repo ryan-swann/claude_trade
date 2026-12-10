@@ -1,32 +1,32 @@
 {
-  "last_tick": "2026-12-10T16:00:24.525392+00:00",
+  "last_tick": "2026-12-10T16:02:12.204699+00:00",
   "market_open": true,
-  "equity": 98111.92,
-  "day_pl": -166.72,
-  "day_pl_pct": -0.0017,
+  "equity": 98193.37,
+  "day_pl": -85.27,
+  "day_pl_pct": -0.0009,
   "positions": [
     {
       "symbol": "KLAC",
       "side": "short",
       "qty": "-140",
       "avg_entry_price": "140.05",
-      "unrealized_pl": "207.2",
+      "unrealized_pl": "166.6",
       "asset_class": "us_equity"
     },
     {
       "symbol": "SQQQ",
       "side": "long",
-      "qty": "231",
-      "avg_entry_price": "47.407403",
-      "unrealized_pl": "-0.555093",
+      "qty": "413",
+      "avg_entry_price": "47.426417",
+      "unrealized_pl": "55.169779",
       "asset_class": "us_equity"
     },
     {
       "symbol": "TQQQ",
       "side": "short",
-      "qty": "-402",
-      "avg_entry_price": "46.277563",
-      "unrealized_pl": "-5.401674",
+      "qty": "-424",
+      "avg_entry_price": "46.277171",
+      "unrealized_pl": "57.312504",
       "asset_class": "us_equity"
     }
   ],
