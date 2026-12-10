@@ -1,16 +1,16 @@
 {
-  "last_tick": "2026-12-10T19:38:09.285256+00:00",
+  "last_tick": "2026-12-10T19:40:13.107645+00:00",
   "market_open": true,
-  "equity": 99501.01,
-  "day_pl": 1222.37,
-  "day_pl_pct": 0.0124,
+  "equity": 99438.91,
+  "day_pl": 1160.27,
+  "day_pl_pct": 0.0118,
   "positions": [
     {
       "symbol": "HUM",
       "side": "long",
       "qty": "45",
       "avg_entry_price": "432.864889",
-      "unrealized_pl": "86.629995",
+      "unrealized_pl": "24.529995",
       "asset_class": "us_equity"
     }
   ],
