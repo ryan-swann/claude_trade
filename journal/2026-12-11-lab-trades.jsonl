@@ -1,0 +1,1 @@
+{"time": "2026-12-11T21:01:12.040082+00:00", "strategy": "weekend_momentum_carry_1h", "stage": "trial", "symbol": "LTC/USD", "action": "buy", "bar": "2026-12-11T20:00:00+00:00", "signal": "weekend_momentum_carry_1h signal on the 1Hour bar closing 21:00 UTC", "equity": 99348.68, "dry_run": false, "result": "skipped: spread too wide"}
