@@ -20,3 +20,4 @@ One running experiment per sleeve. The judging rule is fixed at the start and no
   the experiments.
 - 2026-12-10: S1 judged and kept (counted in order of exit; counting by entry gives the same result). S2 started.
   C1 2 of 6 (XRP -2.16%, DOGE -0.58%; mean -1.37%).
+- 2026-12-11: S2 1 of 6 (MBX short, +0.15%). C1 stays at 2 of 6 (no qualifying entry). No changes outside the experiments.
