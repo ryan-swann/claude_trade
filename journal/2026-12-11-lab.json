@@ -1,0 +1,342 @@
+{
+  "date": "2026-12-11",
+  "trials_total": 166,
+  "tried": 37,
+  "crashes": 0,
+  "submitted": [
+    "big_gap_down_drift_short",
+    "blowoff_gap_fade_short"
+  ],
+  "moves": [
+    {
+      "strategy": "big_gap_down_drift_short",
+      "from": "submitted",
+      "to": "trial",
+      "reasons": [
+        "failed the strict research gate, passed the trial screen: 81 trades < 100; deflated Sharpe 0.01 < 0.95 after 166 trials"
+      ]
+    },
+    {
+      "strategy": "blowoff_gap_fade_short",
+      "from": "submitted",
+      "to": "trial",
+      "reasons": [
+        "failed the strict research gate, passed the trial screen: 95 trades < 100; deflated Sharpe 0.00 < 0.95 after 166 trials"
+      ]
+    }
+  ],
+  "roster": {
+    "shadow": [],
+    "trial": [
+      "selloff_reversal_trial_1h",
+      "uptrend_pullback_1h",
+      "weekend_drawdown_deep_1h",
+      "gap_down_reclaim_deep",
+      "vol_spike_capitulation_1h",
+      "weekend_momentum_carry_1h",
+      "down_day_streak_1h",
+      "second_day_capitulation_long",
+      "big_gap_down_drift_short",
+      "blowoff_gap_fade_short"
+    ],
+    "paper": [],
+    "promoted": []
+  },
+  "allocations": {
+    "selloff_reversal_trial_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "5376d54fd0c09094",
+      "asset": "crypto"
+    },
+    "uptrend_pullback_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "5bf66ed3009abd4c",
+      "asset": "crypto"
+    },
+    "weekend_drawdown_deep_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "b34ec9f17b60d64f",
+      "asset": "crypto"
+    },
+    "gap_down_reclaim_deep": {
+      "stage": "trial",
+      "cap_pct": 0.02,
+      "hash": "4a50c896381d7da0",
+      "asset": "stock"
+    },
+    "vol_spike_capitulation_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "9fcbee0c66e9d771",
+      "asset": "crypto"
+    },
+    "weekend_momentum_carry_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "419361d894404ea4",
+      "asset": "crypto"
+    },
+    "down_day_streak_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "e7fc5f885bb27840",
+      "asset": "crypto"
+    },
+    "second_day_capitulation_long": {
+      "stage": "trial",
+      "cap_pct": 0.02,
+      "hash": "ef653e1f7cf9ca81",
+      "asset": "stock"
+    },
+    "big_gap_down_drift_short": {
+      "stage": "trial",
+      "cap_pct": 0.02,
+      "hash": "91570caa24b2d27b",
+      "asset": "stock"
+    },
+    "blowoff_gap_fade_short": {
+      "stage": "trial",
+      "cap_pct": 0.02,
+      "hash": "daa00e74a91d89b3",
+      "asset": "stock"
+    }
+  },
+  "violations": [],
+  "holdout_used": "0/40",
+  "auto_submitted": [],
+  "batch_submitted": [],
+  "agent_runs": [
+    {
+      "ts": "2026-12-10T08:30:48Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 44,
+      "error": "**Expected route:** none. This one should be retired.  **Next family:** volatility compression with a volume-confirmed breakout, or a 4-hour regime filter on the RSI-style oscillator. The crypto famil"
+    },
+    {
+      "ts": "2026-12-10T09:31:50Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 106,
+      "error": "**Cleanup not finished:** I could not delete my failed file `lab/strategies/round_number_hold_15m.py`, because `rm` needed approval that this session cannot give. The backstop will backtest it again, "
+    },
+    {
+      "ts": "2026-12-10T10:30:48Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 45,
+      "error": "v1 was too rare to judge. v2 had enough trades and lost about 0.7% per trade with no positive folds, so the idea has no edge at these settings. I stopped there and did not submit either version.  **Ro"
+    },
+    {
+      "ts": "2026-12-10T11:31:25Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 82,
+      "error": "**Family notes:** the brief's last run was crypto, so this run went to stocks. This stock idea sits close to the existing compression work (`nr7_day_breakout`, `bb_squeeze_breakout_15m`), so it adds l"
+    },
+    {
+      "ts": "2026-12-10T12:30:39Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 35,
+      "error": "**Cleanup problem:** I could not delete `lab/strategies/crypto_low_sweep_reclaim_4h.py`. The shell refused the `rm` and asked for approval, and I did not work around it. The file will be backtested by"
+    },
+    {
+      "ts": "2026-12-10T13:31:09Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 66,
+      "error": "**Cleanup needed from you:** `lab/strategies/open_volume_surge_continuation.py` is still in the working tree. I tried to delete it, but the shell command was blocked pending approval. It will be backt"
+    },
+    {
+      "ts": "2026-12-10T14:30:49Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 45,
+      "error": "**Housekeeping:** I tried to delete the failed file, `lab/strategies/asia_range_breakout_1h.py`, but the shell refused the `rm` without approval. It is still in the tree. The backstop will backtest it"
+    },
+    {
+      "ts": "2026-12-10T15:31:10Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 66,
+      "error": "**Housekeeping problem:** I tried to delete the failed file `lab/strategies/pivot_s1_reclaim_15m.py`, but the `rm` was denied by the permission prompt. It is still in the directory. The backstop shoul"
+    },
+    {
+      "ts": "2026-12-10T16:31:13Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 70,
+      "error": "- The brief shows the crypto history is saturated. Selloff, pullback, weekend, seasonality, volume-divergence and volatility-squeeze ideas have all been run. Both of tonight's failures were negative a"
+    },
+    {
+      "ts": "2026-12-10T17:31:27Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 84,
+      "error": "**Stuck:** I tried to delete both failed files from `lab/strategies/` so the backstop wouldn't re-backtest them. The permission check denied the `rm`, so they're still there. They will be re-run by th"
+    },
+    {
+      "ts": "2026-12-10T18:31:19Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 75,
+      "error": "**Cleanup:** I tried to delete the failed file `lab/strategies/failed_morning_high_fade_short.py` and the shell denied the `rm`. It is still there. It will fail the screen in the backstop pass, so not"
+    },
+    {
+      "ts": "2026-12-10T19:30:49Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 45,
+      "error": "**Cleanup:** I tried to delete `lab/strategies/donchian55_trend_breakout_4h.py`, but the shell command needed approval and was not run. The file is still there, untracked, along with `lablog/attempts/"
+    },
+    {
+      "ts": "2026-12-10T20:31:13Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 69,
+      "error": "- `lablog/attempts/c7e06c670965bb37.py` and the modified `lablog/research.jsonl` came from the backtest run. The rules say not to edit `lablog/` by hand, so I left them alone.  **Next family:** I woul"
+    },
+    {
+      "ts": "2026-12-10T21:32:28Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 144,
+      "error": "**Cleanup still needed:** both files are still in `lab/strategies/` because the `rm` was refused. They are untracked. Please delete them, or let me retry with your approval. Otherwise the backstop wil"
+    },
+    {
+      "ts": "2026-12-10T22:30:50Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 46,
+      "error": "**File left behind:** `lab/strategies/nr7_trend_breakout_4h.py` is still there. I tried to delete it, but the shell `rm` needed approval and was denied. The backstop will backtest it and it should fai"
+    },
+    {
+      "ts": "2026-12-10T23:31:28Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 84,
+      "error": "**Cleanup not done:** I tried to delete both failed plugin files from `lab/strategies/`, but the shell denied the `rm`. They are still there. They fail the trial screen, so the backstop should not sub"
+    },
+    {
+      "ts": "2026-12-11T00:31:49Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 105,
+      "error": "**Routes:** nothing submitted, so no route applies to this run.  **Next family:** I would try a crypto idea next run, since the last run was crypto and this one was stock. A good candidate is a multi-"
+    },
+    {
+      "ts": "2026-12-11T01:31:07Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 64,
+      "error": "**Needs your attention:** I could not delete the failed file `lab/strategies/round_level_reclaim_1h.py`, because the removal command was blocked by the permission prompt. The backstop will backtest it"
+    },
+    {
+      "ts": "2026-12-11T02:31:31Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 87,
+      "error": "Both files stay in `lab/strategies/` unsubmitted. They fail the screen, so the backstop won't auto-submit them.  **Family to try next:** the stock side has mostly produced negative or near-zero means "
+    },
+    {
+      "ts": "2026-12-11T03:31:11Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 67,
+      "error": "**Housekeeping:** I could not delete `lab/strategies/turn_of_month_open_long.py`. The shell refused `rm` without approval. The file is still there and is unsubmitted. The backstop will backtest it and"
+    },
+    {
+      "ts": "2026-12-11T04:30:46Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 43,
+      "error": "**Expected route:** none. It goes nowhere unless someone changes its settings.  **Next family:** crypto volume-and-price divergence in a flat regime, or a 4-hour trend filter gating a 1-hour pullback "
+    },
+    {
+      "ts": "2026-12-11T05:30:54Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 51,
+      "error": "**Stock or crypto:** The brief's history shows last run was crypto, so this run was stock.  **Next family to try:** A stock mean-reversion idea tied to time-of-day volume (a volume-dry-up bounce in th"
+    },
+    {
+      "ts": "2026-12-11T06:31:00Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 56,
+      "error": "**Open issue:** I tried to delete the failed file `lab/strategies/trend_gated_range_thrust_1h.py`, but the shell call was blocked for approval and I did not retry it. The file is still there and unsub"
+    },
+    {
+      "ts": "2026-12-11T07:32:22Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 139,
+      "error": "**Open issue:** the file `lab/strategies/up_volume_dominance_15m.py` is still in the tree because the `rm` was blocked for approval. Please delete it, or leave it for the backstop to reject.  **Next f"
+    },
+    {
+      "ts": "2026-12-11T08:02:56Z",
+      "mode": "night",
+      "exit": 0,
+      "seconds": 172,
+      "error": "- **Leftover files:** removing the five failed drafts from `lab/strategies/` needed approval, so they're still there. They fail the trial screen and shouldn't be auto-submitted, though the end-of-run "
+    }
+  ],
+  "waiting": [],
+  "idle_nights": 0,
+  "fills": {
+    "selloff_reversal_trial_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "uptrend_pullback_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "weekend_drawdown_deep_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "gap_down_reclaim_deep": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "vol_spike_capitulation_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "weekend_momentum_carry_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "down_day_streak_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "second_day_capitulation_long": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "big_gap_down_drift_short": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "blowoff_gap_fade_short": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    }
+  }
+}
