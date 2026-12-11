@@ -1,8 +1,8 @@
 {
-  "last_tick": "2026-12-11T15:22:16.686275+00:00",
+  "last_tick": "2026-12-11T15:24:18.510261+00:00",
   "market_open": true,
-  "equity": 99218.12,
-  "day_pl": -14.91,
+  "equity": 99216.44,
+  "day_pl": -16.59,
   "day_pl_pct": -0.0002,
   "positions": [
     {
@@ -10,11 +10,27 @@
       "side": "long",
       "qty": "83",
       "avg_entry_price": "234.021687",
-      "unrealized_pl": "101.949979",
+      "unrealized_pl": "87.839979",
+      "asset_class": "us_equity"
+    },
+    {
+      "symbol": "MUU",
+      "side": "long",
+      "qty": "1473",
+      "avg_entry_price": "13.486239",
+      "unrealized_pl": "17.029353",
+      "asset_class": "us_equity"
+    },
+    {
+      "symbol": "UBER",
+      "side": "short",
+      "qty": "-330",
+      "avg_entry_price": "59.95",
+      "unrealized_pl": "-1.65",
       "asset_class": "us_equity"
     }
   ],
-  "stock_positions": 1,
+  "stock_positions": 3,
   "crypto_positions": 0,
   "note": ""
 }
