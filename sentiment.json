@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-10T16:03:25.433897+00:00",
+  "updated": "2026-12-11T17:32:25.472584+00:00",
   "symbols": {
-    "HUM": {
-      "bias": "long",
-      "score": 0.7,
-      "reason": "Humana guides 2027 adjusted EPS to at least $20, above FactSet consensus of $19.41.",
-      "source": "https://www.marketscreener.com/news/hum-humana-expects-2027-adjusted-eps-at-least-20-vs-factset-est-of-19-41-ce7850d8d889f724",
-      "headline": "Humana Forecasts 2027 Adjusted EPS of at Least $20",
+    "NSCL": {
+      "bias": "short",
+      "score": 0.65,
+      "reason": "Halted data center construction and terminated Anyscale acquisition amid significant financial constraints; substantive negative.",
+      "source": "https://www.lefiltech.fr/news/selon-des-sources-nscale-negocie-une-levee-de-fonds-urgente-261210p45",
+      "headline": "Nscale plc Suspends Data Center Construction and Terminates Anyscale Acquisition",
       "via": "news-fast",
-      "expires": "2026-12-10T17:33:25.433897+00:00"
+      "expires": "2026-12-11T19:02:25.472584+00:00"
     }
   }
 }
