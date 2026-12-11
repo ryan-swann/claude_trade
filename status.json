@@ -1,16 +1,16 @@
 {
-  "last_tick": "2026-12-11T16:48:07.780282+00:00",
+  "last_tick": "2026-12-11T16:50:20.600279+00:00",
   "market_open": true,
-  "equity": 99763.07,
-  "day_pl": 530.04,
-  "day_pl_pct": 0.0053,
+  "equity": 99693.01,
+  "day_pl": 459.98,
+  "day_pl_pct": 0.0046,
   "positions": [
     {
       "symbol": "CRWD",
       "side": "long",
       "qty": "83",
       "avg_entry_price": "234.021687",
-      "unrealized_pl": "287.031679",
+      "unrealized_pl": "226.864979",
       "asset_class": "us_equity"
     },
     {
@@ -18,7 +18,7 @@
       "side": "short",
       "qty": "-330",
       "avg_entry_price": "59.95",
-      "unrealized_pl": "-102.3",
+      "unrealized_pl": "-112.2",
       "asset_class": "us_equity"
     }
   ],
