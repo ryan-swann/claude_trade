@@ -1,0 +1,128 @@
+{
+  "entries": 1,
+  "exits": 1,
+  "wins": 0,
+  "losses": 1,
+  "realized_pl": -119.18,
+  "unrealized_pl": 0,
+  "day_pl": -119.18,
+  "est_fees": 19.53,
+  "open": [],
+  "news_scored": 0,
+  "news_calls": [],
+  "date": "2026-12-11",
+  "equity": 99348.68,
+  "cap_pct": 0.1,
+  "params": {
+    "crypto_enabled": true,
+    "crypto_symbols": [
+      "BTC/USD",
+      "ETH/USD",
+      "SOL/USD",
+      "XRP/USD",
+      "DOGE/USD",
+      "LINK/USD",
+      "AVAX/USD",
+      "LTC/USD"
+    ],
+    "crypto_position_pct": 0.04,
+    "crypto_max_positions": 2,
+    "crypto_max_entries_per_day": 6,
+    "crypto_stop_pct": 0.025,
+    "crypto_tp_pct": 0.05,
+    "crypto_max_hold_hours": 24,
+    "crypto_breakout_bars": 24,
+    "crypto_min_vol_mult": 1.5,
+    "crypto_ema_bars": 96,
+    "crypto_news_min_score": 0.7,
+    "crypto_news_confirm_pct": 0.005,
+    "crypto_max_spread_pct": 0.004,
+    "crypto_cooldown_hours": 4,
+    "crypto_max_llm_calls": 96
+  },
+  "rows": [
+    {
+      "time": "2026-12-11T10:56:03.497405+00:00",
+      "symbol": "ETH/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 2.3x, 4h +0.98%, score 2.5",
+      "features": {
+        "last": 1461.624,
+        "prior_high": 1460.5,
+        "ema": 1456.903339,
+        "vol_mult": 2.281642,
+        "mom_4h": 0.009785
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "qty": 2.708534,
+      "price": 1461.832,
+      "limit": "1463.29",
+      "spread_pct": 0.00015,
+      "target": "1534.92",
+      "stop": "1425.29",
+      "est_fees": 19.8,
+      "result": "submitted",
+      "order_id": "1448db89-b4b8-49ba-b21d-1e2143555e11",
+      "client_order_id": "agent-crypto-entry-ETHUSD-1796986563"
+    },
+    {
+      "time": "2026-12-11T10:56:06.649163+00:00",
+      "symbol": "ETH/USD",
+      "action": "stop",
+      "qty": "2.702575225",
+      "stop": "1426.07",
+      "result": "placed",
+      "dry_run": false
+    },
+    {
+      "time": "2026-12-11T13:11:03.859473+00:00",
+      "symbol": "LTC/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 3.1x, 4h +2.60%, score 4.0",
+      "features": {
+        "last": 37.261,
+        "prior_high": 37.185,
+        "ema": 36.311272,
+        "vol_mult": 3.144425,
+        "mom_4h": 0.026009
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "result": "skipped: spread too wide",
+      "spread_pct": 0.00585
+    },
+    {
+      "time": "2026-12-11T14:36:08.352358+00:00",
+      "symbol": "ETH/USD",
+      "action": "exit",
+      "qty": 2.702575225,
+      "entry": 1462.64,
+      "price": 1425.762,
+      "pl": -119.18,
+      "result": "stop (resting order filled)",
+      "order_id": "f4a089ef-2d80-4dc2-be45-6d022ba55cd1",
+      "filled_at": "2026-12-11T14:35:09.536559Z"
+    },
+    {
+      "time": "2026-12-11T17:51:03.126144+00:00",
+      "symbol": "LTC/USD",
+      "action": "buy",
+      "signal": "breakout above 24-bar high, vol 2.8x, 4h +7.07%, score 4.7",
+      "features": {
+        "last": 39.9396,
+        "prior_high": 39.91845,
+        "ema": 36.881023,
+        "vol_mult": 2.775784,
+        "mom_4h": 0.070651
+      },
+      "catalyst": null,
+      "headlines": [],
+      "dry_run": false,
+      "result": "skipped: spread too wide",
+      "spread_pct": 0.00581
+    }
+  ]
+}
