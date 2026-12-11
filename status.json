@@ -1,44 +1,11 @@
 {
-  "last_tick": "2026-12-11T20:48:03.503362+00:00",
+  "last_tick": "2026-12-11T20:50:03.701821+00:00",
   "market_open": true,
-  "equity": 99419.0,
-  "day_pl": 185.97,
-  "day_pl_pct": 0.0019,
-  "positions": [
-    {
-      "symbol": "CRWD",
-      "side": "long",
-      "qty": "83",
-      "avg_entry_price": "234.021687",
-      "unrealized_pl": "-219.160421",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "HBAN",
-      "side": "short",
-      "qty": "-1549",
-      "avg_entry_price": "12.82",
-      "unrealized_pl": "209.115",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "MBX",
-      "side": "short",
-      "qty": "-251",
-      "avg_entry_price": "78.93",
-      "unrealized_pl": "85.34",
-      "asset_class": "us_equity"
-    },
-    {
-      "symbol": "UBER",
-      "side": "short",
-      "qty": "-330",
-      "avg_entry_price": "59.95",
-      "unrealized_pl": "-234.63",
-      "asset_class": "us_equity"
-    }
-  ],
-  "stock_positions": 4,
+  "equity": 99348.68,
+  "day_pl": 115.65,
+  "day_pl_pct": 0.0012,
+  "positions": [],
+  "stock_positions": 0,
   "crypto_positions": 0,
   "note": ""
 }
