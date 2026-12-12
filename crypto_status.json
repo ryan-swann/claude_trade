@@ -1,25 +1,25 @@
 {
-  "last_tick": "2026-12-12T17:01:14.703873+00:00",
-  "equity": 99336.76,
-  "exposure": 7918.79,
-  "exposure_pct": 0.0797,
+  "last_tick": "2026-12-12T17:31:14.545971+00:00",
+  "equity": 99317.11,
+  "exposure": 7899.14,
+  "exposure_pct": 0.0795,
   "cap_pct": 0.1,
-  "day_pl": 7.6,
+  "day_pl": -12.06,
   "loss_limit_hit": false,
   "positions": [
     {
       "symbol": "SOLUSD",
       "qty": "68.956000316",
       "avg_entry_price": "57.389244",
-      "market_value": "3987.725498",
-      "unrealized_pl": "30.392771"
+      "market_value": "3981.105722",
+      "unrealized_pl": "23.772995"
     },
     {
       "symbol": "XRPUSD",
       "qty": "5016.877953276",
       "avg_entry_price": "0.7881117",
-      "market_value": "3931.065024",
-      "unrealized_pl": "-22.795188"
+      "market_value": "3918.031175",
+      "unrealized_pl": "-35.829037"
     }
   ],
   "note": ""
