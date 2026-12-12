@@ -201,3 +201,12 @@ ts	strategy	hash	trades	mean_net	dsr	random_p	status	note
 2026-12-12T05:30:56Z	late_weak_day_volume_bid_15m	d60582bd8c85ab3d	497	-0.00077	0.000	0.075	discard	v1 stock long 15Min: 2:30 PM ET bar green, top 30% of range, volume >1.5x 20-bar mean, session down >1% from open at 2:15; 1%/1.5% bracket, 4-bar cap
 2026-12-12T06:30:57Z	crypto_pivot_s1_reclaim_1h	b698d1d17eaef7c1	3363	-0.00498	0.000	0.378	discard	v1 crypto long 1Hour: prior UTC day floor pivot S1 (2P-H); bar trades through S1 and closes back above it, green bar; enter next open; 3%/6% bracket, 24-bar cap. Crypto version of the stock pivot idea
 2026-12-12T07:31:15Z	close_surge_carry_long	86ea9827cb553542	8305	-0.00103	0.000	0.876	discard	v1 stock long 15Min: prior session's last 15Min bar volume >2x session mean and green; long at 10:00 ET bar if price above today's open (enter next open); 1.5%/2.5% bracket, 12-bar cap
+2026-12-12T08:01:02Z	big_gap_up_drift_long	b391492b721c0542	148	-0.00213	0.000	0.965	discard	v1
+2026-12-12T08:01:09Z	hammer_capitulation_1h	9e1818c06a5cfceb	577	-0.00503	0.000	0.453	discard	v1
+2026-12-12T08:01:16Z	extreme_zscore_floor_4h	35098ed94c39cde7	325	-0.00311	0.000	0.119	discard	v1
+2026-12-12T08:01:26Z	extreme_zscore_floor_4h	35098ed94c39cde7	325	-0.00311	0.000	0.119	discard	v1
+2026-12-12T08:01:47Z	big_gap_up_drift_long	b391492b721c0542	148	-0.00213	0.000	0.965	discard	v1
+2026-12-12T08:01:54Z	hammer_capitulation_1h	9e1818c06a5cfceb	577	-0.00503	0.000	0.453	discard	v1
+2026-12-12T08:02:25Z	gap_up_fail_short	762162e8b7c80e02	214	-0.00053	0.000	0.204	discard	v1
+2026-12-12T08:02:32Z	rsi_washout_turn_4h	36d13dfbb7e1eadf	203	0.00630	0.001	0.005	trial	v1
+2026-12-12T08:31:11Z	session_low_volume_divergence_long	f3d8805c2e7d3b66	5286	-0.00110	0.000	0.990	discard	v1 stock long 15Min: bar sets a new session low on volume under 0.5x the volume of the bar that set the previous session low; green bar closing in its upper half; enter next open; stop 1%, target 1.5%
