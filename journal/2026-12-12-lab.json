@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-12",
+  "trials_total": 198,
+  "tried": 35,
+  "crashes": 0,
+  "submitted": [
+    "wide_range_bottom_bounce_4h",
+    "rsi_washout_turn_4h"
+  ],
+  "moves": [
+    {
+      "strategy": "big_gap_down_drift_short",
+      "from": "submitted",
+      "to": "trial",
+      "reasons": [
+        "failed the strict research gate, passed the trial screen: 81 trades < 100; deflated Sharpe 0.01 < 0.95 after 166 trials"
+      ]
+    },
+    {
+      "strategy": "blowoff_gap_fade_short",
+      "from": "submitted",
+      "to": "trial",
+      "reasons": [
+        "failed the strict research gate, passed the trial screen: 95 trades < 100; deflated Sharpe 0.00 < 0.95 after 166 trials"
+      ]
+    },
+    {
+      "strategy": "wide_range_bottom_bounce_4h",
+      "from": "submitted",
+      "to": "trial",
+      "reasons": [
+        "failed the strict research gate, passed the trial screen: only 2/4 walk-forward folds positive (need 3); deflated Sharpe 0.00 < 0.95 after 170 trials"
+      ]
+    },
+    {
+      "strategy": "rsi_washout_turn_4h",
+      "from": "submitted",
+      "to": "trial",
+      "reasons": [
+        "failed the strict research gate, passed the trial screen: only 2/4 walk-forward folds positive (need 3); deflated Sharpe 0.00 < 0.95 after 198 trials"
+      ]
+    }
+  ],
+  "roster": {
+    "shadow": [],
+    "trial": [
+      "selloff_reversal_trial_1h",
+      "uptrend_pullback_1h",
+      "weekend_drawdown_deep_1h",
+      "gap_down_reclaim_deep",
+      "vol_spike_capitulation_1h",
+      "weekend_momentum_carry_1h",
+      "down_day_streak_1h",
+      "second_day_capitulation_long",
+      "big_gap_down_drift_short",
+      "blowoff_gap_fade_short",
+      "wide_range_bottom_bounce_4h",
+      "rsi_washout_turn_4h"
+    ],
+    "paper": [],
+    "promoted": []
+  },
+  "allocations": {
+    "selloff_reversal_trial_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "5376d54fd0c09094",
+      "asset": "crypto"
+    },
+    "uptrend_pullback_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "5bf66ed3009abd4c",
+      "asset": "crypto"
+    },
+    "weekend_drawdown_deep_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "b34ec9f17b60d64f",
+      "asset": "crypto"
+    },
+    "gap_down_reclaim_deep": {
+      "stage": "trial",
+      "cap_pct": 0.02,
+      "hash": "4a50c896381d7da0",
+      "asset": "stock"
+    },
+    "vol_spike_capitulation_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "9fcbee0c66e9d771",
+      "asset": "crypto"
+    },
+    "weekend_momentum_carry_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "419361d894404ea4",
+      "asset": "crypto"
+    },
+    "down_day_streak_1h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "e7fc5f885bb27840",
+      "asset": "crypto"
+    },
+    "second_day_capitulation_long": {
+      "stage": "trial",
+      "cap_pct": 0.02,
+      "hash": "ef653e1f7cf9ca81",
+      "asset": "stock"
+    },
+    "big_gap_down_drift_short": {
+      "stage": "trial",
+      "cap_pct": 0.02,
+      "hash": "91570caa24b2d27b",
+      "asset": "stock"
+    },
+    "blowoff_gap_fade_short": {
+      "stage": "trial",
+      "cap_pct": 0.02,
+      "hash": "daa00e74a91d89b3",
+      "asset": "stock"
+    },
+    "wide_range_bottom_bounce_4h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "75f4ec9371142aad",
+      "asset": "crypto"
+    },
+    "rsi_washout_turn_4h": {
+      "stage": "trial",
+      "cap_pct": 0.005,
+      "hash": "36d13dfbb7e1eadf",
+      "asset": "crypto"
+    }
+  },
+  "violations": [],
+  "holdout_used": "0/40",
+  "auto_submitted": [],
+  "batch_submitted": [],
+  "agent_runs": [
+    {
+      "ts": "2026-12-11T08:02:56Z",
+      "mode": "night",
+      "exit": 0,
+      "seconds": 172,
+      "error": "- **Leftover files:** removing the five failed drafts from `lab/strategies/` needed approval, so they're still there. They fail the trial screen and shouldn't be auto-submitted, though the end-of-run "
+    },
+    {
+      "ts": "2026-12-11T08:30:39Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 35,
+      "error": "**Cleanup problem:** the file `lab/strategies/band_walk_continuation_4h.py` is still in the tree. I tried to delete it, but the shell refused `rm` without approval. It's harmless (it fails the trial s"
+    },
+    {
+      "ts": "2026-12-11T09:31:02Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 59,
+      "error": "**Open item:** I could not delete the failed file `lab/strategies/friday_afternoon_weakness_short.py`. The permission prompt for `rm` was denied. It is unsubmitted and will fail the trial screen, so t"
+    },
+    {
+      "ts": "2026-12-11T10:31:28Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 85,
+      "error": "**Needs your action:** the permission system denied my `rm` of `lab/strategies/afternoon_range_floor_long.py`. That file is still in the folder. It fails the trial screen, so the backstop should not s"
+    },
+    {
+      "ts": "2026-12-11T11:31:01Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 58,
+      "error": "**Why stock this run:** the last lab commit (`d7d9eda`) was crypto (`wide_range_bottom_bounce_4h`), so this hourly run alternated to stock.  **Next family I would try:** a stock intraday oscillator or"
+    },
+    {
+      "ts": "2026-12-11T12:30:56Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 53,
+      "error": "**Expected route:** none. This version fails the strict gate and the trial screen.  **Next family:** the brief shows little use of Stochastic, Aroon, CCI, Williams %R, MFI, Supertrend or Heikin-Ashi. "
+    },
+    {
+      "ts": "2026-12-11T13:31:41Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 97,
+      "error": "- I did not use my other two backtests. This was a single-idea hour, and a second stock idea would need its own hypothesis.  **Next family:** a stock idea outside the brief's history, such as a bar-co"
+    },
+    {
+      "ts": "2026-12-11T14:31:01Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 57,
+      "error": "**Family rotation:** this was the first 15-minute crypto idea and the first multi-timeframe filter in the brief. Most crypto tests so far are 1-hour and 4-hour trend, reversal, or seasonality, and nea"
+    },
+    {
+      "ts": "2026-12-11T15:31:38Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 94,
+      "error": "**Cleanup problem:** I created `funding_window_dip_1h.py` by mistake as a crypto draft and then tried to delete it, but the delete needed approval, so it is still in `lab/strategies/`. The backstop wi"
+    },
+    {
+      "ts": "2026-12-11T16:30:45Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 41,
+      "error": "**Open issue:** I tried to delete the failed file, `lab/strategies/er_regime_shift_4h.py`, and the delete was blocked for approval. It is still in `lab/strategies/`. The backstop will backtest it, and"
+    },
+    {
+      "ts": "2026-12-11T17:30:55Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 51,
+      "error": "**Cleanup problem:** I tried to delete the failed file `lab/strategies/climax_bar_rejection_short.py`, but the shell denied the `rm`. It is still in `lab/strategies/` unsubmitted. The backstop should "
+    },
+    {
+      "ts": "2026-12-11T18:30:43Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 39,
+      "error": "**Budget:** 1 of 3 backtests used, no submissions.  **Next family to try:** volume and price divergence on 4H bars. The brief has OBV and RSI divergence, but not a volume-exhaustion version on selloff"
+    },
+    {
+      "ts": "2026-12-11T19:31:02Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 59,
+      "error": "**Open item:** `lab/strategies/stock_vwap_trend_pullback_15m.py` should be deleted. I left it in place because the permission check rejected `rm`. It does not meet the trial screen, so the backstop sh"
+    },
+    {
+      "ts": "2026-12-11T20:30:41Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 38,
+      "error": "**Working tree:** `lablog/research.jsonl` and `lablog/attempts/b2397da863978c0a.py` are modified or added. I did not touch them by hand, so they are probably written by the lab tooling. The `lablog/` "
+    },
+    {
+      "ts": "2026-12-11T21:31:03Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 59,
+      "error": "**Cleanup needed:** I created `lab/strategies/first_hour_low_breakdown_short.py` and tried to delete it because I would not trade it, but the shell refused the `rm` without approval. The file is still"
+    },
+    {
+      "ts": "2026-12-11T22:30:43Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 40,
+      "error": "**Open issue:** I tried to delete the failed file `lab/strategies/flat_regime_band_reversion_4h.py`, because the run rules say to leave nothing I wouldn't trade. The shell denied the `rm` as needing a"
+    },
+    {
+      "ts": "2026-12-11T23:31:01Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 58,
+      "error": "**Not done:** I tried to delete `lab/strategies/opening_drive_roundtrip_short.py` and the shell denied the `rm` call, so the file is still there. The backstop will backtest it and it should fail the t"
+    },
+    {
+      "ts": "2026-12-12T00:31:04Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 60,
+      "error": "**Asset rotation:** The last run was stock, so this hourly run is crypto, as the brief's rotation requires. Stock was not tested this hour.  **Next family:** I'd try a stock idea next hour. Crypto fam"
+    },
+    {
+      "ts": "2026-12-12T01:31:07Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 64,
+      "error": "**Cleanup needed:** I could not delete `lab/strategies/quiet_morning_expansion_long.py`. The `rm` was blocked for approval. It is an unsubmitted failed file that you would not trade, so please delete "
+    },
+    {
+      "ts": "2026-12-12T02:30:39Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 36,
+      "error": "**Cleanup needed:** I meant to delete `lab/strategies/volume_dryup_breakout_4h.py` so no failed file is left behind, but the shell removal was blocked for approval. The file is still there. It fails t"
+    },
+    {
+      "ts": "2026-12-12T03:31:34Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 90,
+      "error": "**Route:** neither version gets a route. Both fail the strict gate and the trial screen.  **Next family:** the brief shows several stock support and reclaim ideas already tried. Next I'd look at a sto"
+    },
+    {
+      "ts": "2026-12-12T04:30:51Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 47,
+      "error": "**Cleanup needed:** the failed file `lab/strategies/us_open_volume_surge_1h.py` is still in the worktree. I tried to delete it, but the shell refused both times with \"requires approval\", so it is stil"
+    },
+    {
+      "ts": "2026-12-12T05:31:05Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 61,
+      "error": "- `lab/strategies/late_weak_day_volume_bid_15m.py` is still in the working tree. I wanted to delete it because I wouldn't trade it. The shell asked for approval for the `rm` and I didn't retry it. Ple"
+    },
+    {
+      "ts": "2026-12-12T06:31:06Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 62,
+      "error": "**Cleanup problem:** I tried to delete the strategy file, but the shell denied the `rm`. `lab/strategies/crypto_pivot_s1_reclaim_1h.py` is still in the tree. The backstop will backtest it and it shoul"
+    },
+    {
+      "ts": "2026-12-12T07:31:23Z",
+      "mode": "research",
+      "exit": 0,
+      "seconds": 79,
+      "error": "**Routing:** no route, since nothing was submitted. This is a stock run, following the alternation from the last crypto run.  **Next family:** crypto, using a multi-timeframe filter (a 4-hour trend ga"
+    },
+    {
+      "ts": "2026-12-12T08:02:43Z",
+      "mode": "night",
+      "exit": 0,
+      "seconds": 160,
+      "error": "I expect `rsi_washout_turn_4h` to take the trial lane. It misses the strict gate on folds (2 of 4 positive, 3 needed) and on deflated Sharpe (0.0007 against 0.95), but it clears the trial screen. It i"
+    }
+  ],
+  "waiting": [],
+  "idle_nights": 0,
+  "fills": {
+    "selloff_reversal_trial_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "uptrend_pullback_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "weekend_drawdown_deep_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "gap_down_reclaim_deep": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "vol_spike_capitulation_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "weekend_momentum_carry_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "down_day_streak_1h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "second_day_capitulation_long": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "big_gap_down_drift_short": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "blowoff_gap_fade_short": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "wide_range_bottom_bounce_4h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    },
+    "rsi_washout_turn_4h": {
+      "trades": 0,
+      "mean": 0.0,
+      "pl": 0
+    }
+  }
+}
